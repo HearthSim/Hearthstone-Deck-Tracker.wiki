@@ -3,7 +3,7 @@
 ### Creating a Plugin:
 1. Create new Class Library
 2. Add a reference to `Hearthstone Deck Tracker.exe`
-3. Implement Plugins.IPlugin
+3. Implement Plugins.IPlugin (you can have multiple plugins in a single library)
 4. ?
 5. Profit
 
