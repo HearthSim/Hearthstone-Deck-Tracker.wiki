@@ -21,4 +21,4 @@
 * Depends on what you are looking to do I guess, but none the less:
 * Most of the information you need you will be able to get from the `Hearthstone.Game` class.
 * `Hearthstone.Game.Entities` has information about everything in a game, from card locations (hand, board) to health and what card a card was last affected by. You may want to have a look at `Enums.Hearthstone.GAME_TAG`for this.
-* The Debug Window: access via `options > tracker > logging > debugwindow` (you may have to enable `show log` in `options > tracker > settings`). This window display live the properties of `Game` and contents of `Game.Entities`.
+* The Debug Window: access via `options > tracker > logging > debugwindow` (you may have to enable `show log` in `options > tracker > settings`). This window displays live the properties of `Game` and contents of `Game.Entities`.
