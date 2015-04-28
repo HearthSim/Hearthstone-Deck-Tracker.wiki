@@ -5,7 +5,7 @@
 2. Add a reference to `Hearthstone Deck Tracker.exe`
 3. Implement Plugins.IPlugin (you can have multiple plugins in a single library)
 4. ?
-5. Profit
+5. Profit. (Also: place "YourPlugin.dll" in HDT/Plugins or a subfolder of that)
 
 ### IPlugin: (the maybe not so obvious things)
 * `ButtonText`: Text displayed on the button in "options > tracker > plugins" when your plugin is selected.
