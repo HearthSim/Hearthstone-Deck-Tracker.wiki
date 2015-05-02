@@ -7,7 +7,7 @@
 4. ?
 5. Profit. (Also: place "YourPlugin.dll" in HDT/Plugins or a subfolder of that)
 
-If you want to set the build path directly to HDT/Plugins(/YourPlugin), make sure to set the "Copy Local" of the `System.Windows.Interactivity` reference in your project to "False".
+If you want to set the build path directly to HDT/Plugins(/YourPlugin), make sure to set the "Copy Local" property of the `System.Windows.Interactivity` reference in your project to "False".
 
 ### IPlugin: (the maybe not so obvious things)
 * `ButtonText`: Text displayed on the button in "options > tracker > plugins" when your plugin is selected.
