@@ -5,6 +5,7 @@
 4. Enable Plugin in `options > tracker > plugins`. 
 
 ### [Hearthstone-Collection-Tracker](https://github.com/ko-vasilev/Hearthstone-Collection-Tracker)
+* If this Plugin is not loading, rightclick the `Hearthstone.Collection.Tracker.dll`, go into properties and click "Unblock" at the bottom.
 * Allows to keep track on cards you have in collection and shows which type of pack will give you the biggest probability of opening missing cards.
 * [Github/Readme](https://github.com/ko-vasilev/Hearthstone-Collection-Tracker)
 * [Download](https://github.com/ko-vasilev/Hearthstone-Collection-Tracker/releases)
