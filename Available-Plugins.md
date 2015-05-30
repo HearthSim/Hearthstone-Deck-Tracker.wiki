@@ -3,7 +3,7 @@
 2. Extract/copy `[PLUGINNAME].dll` to `Hearthstone Deck Tracker/Plugins`  
 3. (Re-)Start HDT.
 4. Enable Plugin in `options > tracker > plugins`. 
-5. __If this Plugin does not showw up in that list, rightclick the `[PLUGINNAME].dll`, go into Properties and click "Unblock" at the bottom.__
+5. __If this Plugin does not show up in that list, rightclick the `[PLUGINNAME].dll`, go into Properties and click "Unblock" at the bottom.__
 
 ### [Hearthstone-Collection-Tracker](https://github.com/ko-vasilev/Hearthstone-Collection-Tracker)
 * Allows to keep track on cards you have in collection and shows which type of pack will give you the biggest probability of opening missing cards.
