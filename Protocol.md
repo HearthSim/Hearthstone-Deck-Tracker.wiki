@@ -9,6 +9,8 @@
 * Will sync HDT with HearthStats
 
 ###hdt:import=...
+* Imports a number of decks
+
 Takes:
 * raw json object __url encoded__
 * url to json file: local ("C:/...") or web (starting with "http://...")
