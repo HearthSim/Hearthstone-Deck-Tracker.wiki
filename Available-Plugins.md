@@ -1,6 +1,6 @@
 ### How to install Plugins:
 1. Download chosen Plugin (below)  
-2. Extract/copy `[PLUGINNAME].dll` to `Hearthstone Deck Tracker/Plugins`  
+2. Extract file(s) `Hearthstone Deck Tracker/Plugins`. Make sure to keep the structure of the downloaded archive intact.  
 3. (Re-)Start HDT.
 4. Enable Plugin in `options > tracker > plugins`. 
 5. __If the Plugin does not show up in that list, rightclick the `[PLUGINNAME].dll`, go into Properties and click "Unblock" at the bottom.__
