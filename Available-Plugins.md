@@ -19,6 +19,12 @@
 * __[Github/Readme](https://github.com/ko-vasilev/Hearthstone-Collection-Tracker)__
 * __[Download](https://github.com/ko-vasilev/Hearthstone-Collection-Tracker/releases)__
 
+### [Stats Converter](https://github.com/andburn/hdt-plugin-statsconverter)
+* Import and export game statistics to and from HDT.
+* Created by [@andburn](https://github.com/andburn)
+* __[Github/Readme](https://github.com/andburn/hdt-plugin-statsconverter)__
+* __[Download](https://github.com/andburn/hdt-plugin-statsconverter/releases)__
+
 ### [Twitch.tv chat commands (BETA)](https://github.com/Epix37/HDT-TwitchPlugin)
 * Allows HDT to respond to commands in your twitch.tv channel. Full list of commands [here](https://github.com/Epix37/HDT-TwitchPlugin/wiki/Commands).   (This plugin is intended for streamers, not viewers)
 * Created by [@Epix37](https://github.com/Epix37)
