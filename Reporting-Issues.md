@@ -4,14 +4,26 @@ When reporting an issue it is sometimes useful to upload log or configuration fi
 
 When asked to provide Hearthstone Deck Tracker log files, use the following steps:
 
-1. Try and replicate the [issue](https://github.com/Epix37/Hearthstone-Deck-Tracker/issues) you are having
+- Try and replicate the [issue](https://github.com/Epix37/Hearthstone-Deck-Tracker/issues) you are having
+
 - Then go to options
-![HDT Options](http://imgur.com/lUkaWnI)
+
+![HDT Options](http://i.imgur.com/lUkaWnI.png)
+
 - Click *Settings* then *Open Data Folder*
-![HDT Data Folder](http://imgur.com/rS7O8Ab)
+
+![HDT Data Folder](http://i.imgur.com/rS7O8Ab.png)
+
 - In the newly opened explorer window open the *Logs* folder
+
 - Open the most recent log file `hdt_log.txt`
+
 - Go to [pastebin.com](http://pastebin.com/) and paste the contents of the file and click *Submit*
-![Pastebin paste](http://imgur.com/m94ulOY)
+
+![Pastebin paste](http://i.imgur.com/m94ulOY.png)
+
 - A new page is loaded showing the new paste, copy the address of this page
+
+![Patebin url](http://i.imgur.com/GyBQqdB.png)
+
 - Add this address to the [issue](https://github.com/Epix37/Hearthstone-Deck-Tracker/issues) you are commenting on.
