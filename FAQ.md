@@ -1,8 +1,13 @@
 * [What is the difference between an Active and Selected deck?](#active-deck)
 * [Why are my games and/or stats not being displayed/saved?](#games-stats)
 * [How can I add games manually?](#add-game)
+* [The overlay is only showing the cards that have been played, what about those left in my deck?](#only-drawn)
 
 ***
+#### <a name="only-drawn"></a>The overlay is only showing the cards that have been played, what about those left in my deck?
+- You need to have an *Active* deck for the overlay to show you the cards remaining, see [What is the difference between an Active and Selected deck?](#active-deck) for more.
+- As of version 0.10.7, it seems the auto deck selection feature also needs to have an *Active* deck in order for the auto-detection to work.
+
 #### <a name="active-deck"></a>What is the difference between an Active and Selected deck?
 - Since version 0.10.5 the method of picking a deck has changed.
 - There is a now a difference between an *Active* deck and a *Selected* deck.
