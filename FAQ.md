@@ -2,6 +2,8 @@
 * [Why are my games and/or stats not being displayed/saved?](#games-stats)
 * [How can I add games manually?](#add-game)
 * [The overlay is only showing the cards that have been played, what about those left in my deck?](#only-drawn)
+* [Decks I create are not showing up or disappear when I apply a tag.](#tag-filter)
+* [I'm getting no stats displayed on the deck list screen, even though I have games recorded.](#no-stats)
 
 ***
 #### <a name="only-drawn"></a>The overlay is only showing the cards that have been played, what about those left in my deck?
@@ -14,20 +16,20 @@
 - A *Selected* deck allows you to view the deck without interfering with the deck that you are playing with.
 - To make a deck active you click **USE** to the right of the deck name.
 
-![Decks - Use](http://i.imgur.com/SfgF1Xh.png)
+ ![Decks - Use](http://i.imgur.com/SfgF1Xh.png)
 - It then displays as **ACTIVE**
 
-![Decks - Active](http://i.imgur.com/JIhRIYV.png)
+ ![Decks - Active](http://i.imgur.com/JIhRIYV.png)
 - Clicking elsewhere on a deck makes it *Selected*, it is highlighted with the current theme color.
 
-![Decks - Select](http://i.imgur.com/1OXgKWd.png)
+ ![Decks - Select](http://i.imgur.com/1OXgKWd.png)
 
 ***
 #### <a name="games-stats"></a>Games and/or Stats are not being saved
 - First, make sure you have an [Active](#active-deck), otherwise games will not be associated with any deck.
 - Next, open the options and go to the *Stats* section
 
-![Options - Stats](http://i.imgur.com/LjX6It1.png)
+ ![Options - Stats](http://i.imgur.com/LjX6It1.png)
 - Make sure the *RECORD FOR* section has the game modes checked that you want recorded (e.g. Ranked, Arena).
 - Also, ensure the *DISPLAY* settings are what you want - these will govern the win/loss stats that appear on the deck list and on the in game overlay.
 - If the stats seem to be missing from the `STATS > GAMES & STATISTICS` window, check that the filters are not restricting the games that you are interested in.
@@ -38,4 +40,18 @@
 - Select the *DECK* and *GAMES* tabs
 - Then click on *ADD NEW GAME*
 
-![Add Game](http://i.imgur.com/BSpNRZ1.png)
+ ![Add Game](http://i.imgur.com/BSpNRZ1.png)
+
+***
+#### <a name="tag-filter"></a>Decks I create are not showing up or disappear when I apply a tag.
+- Go to `MAIN > QUICK FILTER` and `MAIN > SORT / FILTER`
+- Make sure you are not filtering out the missing decks.
+
+ ![Filters](http://i.imgur.com/wTlnD2L.png)
+
+***
+#### <a name="no-stats"></a>I'm getting no stats displayed on the deck list screen, even though I have games recorded.
+- Go to `Options > Tracker > Stats` and check the settings in the *Display* group
+- Make sure you are not filtering out stats, for example if *Mode* is set to *Ranked* all Arena decks show *No Stats*.
+
+ ![Imgur](http://i.imgur.com/dtkVP1R.png)
