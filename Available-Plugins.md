@@ -12,6 +12,11 @@
 * __[Github/Readme](https://github.com/rembound/Arena-Helper)__
 * __[Download](https://github.com/rembound/Arena-Helper/releases)__
 
+### [End Game](https://github.com/andburn/hdt-plugin-endgame)
+* Take end game screenshots automatically.
+* Created by [@andburn](https://github.com/andburn)
+* __[Github/Readme](https://github.com/andburn/hdt-plugin-endgame)__
+* __[Download](https://github.com/andburn/hdt-plugin-endgame/releases)__
 
 ### [Hearthstone-Collection-Tracker](https://github.com/ko-vasilev/Hearthstone-Collection-Tracker)
 * Allows to keep track on cards you have in collection and shows which type of pack will give you the biggest probability of opening missing cards.
