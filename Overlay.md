@@ -2,7 +2,7 @@ The ingame overlay:
 
 ![Overlay](http://i.imgur.com/EWd6Ung.jpg "The overlay")
 
-Opponent hand cards can denoted with the following letters
+Opponent hand cards are denoted with the following letters
 * M - mulliganed
 * K - kept
 * S - spare part
