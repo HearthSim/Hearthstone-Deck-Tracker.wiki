@@ -35,3 +35,9 @@
 * Created by [@Epix37](https://github.com/Epix37)
 * __[Github/Readme](https://github.com/Epix37/HDT-TwitchPlugin)__
 * __[Download](https://github.com/Epix37/HDT-TwitchPlugin/releases)__
+
+###[HDT-Voice](https://github.com/topher-au/HDT-Voice)
+* Allows you to play Hearthstone using simple voice commands.
+* Created by [@topher-au](https://github.com/topher-au)
+* __[Github/Readme](https://github.com/Epix37/HDT-TwitchPlugin)__
+* __[Download](https://github.com/topher-au/HDT-Voice)__
