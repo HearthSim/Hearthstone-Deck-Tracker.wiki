@@ -4,6 +4,7 @@
 * [The overlay is only showing the cards that have been played, what about those left in my deck?](#only-drawn)
 * [Decks I create are not showing up or disappear when I apply a tag.](#tag-filter)
 * [I'm getting no stats displayed on the deck list screen, even though I have games recorded.](#no-stats)
+* [Why is my game so choppy / FPS so low after using HDT?](#performance)
 
 ***
 #### <a name="only-drawn"></a>The overlay is only showing the cards that have been played, what about those left in my deck?
