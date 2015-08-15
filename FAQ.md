@@ -55,3 +55,10 @@
 - Make sure you are not filtering out stats, for example if *Mode* is set to *Ranked* all Arena decks show *No Stats*.
 
  ![Imgur](http://i.imgur.com/dtkVP1R.png)
+
+***
+#### <a name="performance"></a>Why is my game so choppy / FPS so low after using HDT?
+- HDT enables Hearthstones debug-logging "feature" (required to obtain any and all information)
+- *A lot* is written to that log, apparently resultung in performance issues in some cases.
+- There is no way around this, if you want to use HDT. The logging was not intednded to be used in this way, so there will most likely never be a fix for it.
+- To fix your FPS issues: Close Hearthstone and HDT, then run the "HDTUninstaller.exe" found in the same folder. Click `Hearthstone Logging: REMOVE`. Your game should be back to normal, but running HDT again will re-enable the logging.
