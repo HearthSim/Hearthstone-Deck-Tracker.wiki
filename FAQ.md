@@ -5,6 +5,7 @@
 * [Decks I create are not showing up or disappear when I apply a tag.](#tag-filter)
 * [I'm getting no stats displayed on the deck list screen, even though I have games recorded.](#no-stats)
 * [Why is my game so choppy / FPS so low after using HDT?](#performance)
+* [It's not detecting cards I or my opponent play.](#not-working)
 
 ***
 #### <a name="only-drawn"></a>The overlay is only showing the cards that have been played, what about those left in my deck?
@@ -63,3 +64,12 @@
 - *A lot* is written to that log, apparently resultung in performance issues in some cases.
 - There is no way around this, if you want to use HDT. The logging was not intednded to be used in this way, so there will most likely never be a fix for it.
 - To fix your FPS issues: Close Hearthstone and HDT, then run the "HDTUninstaller.exe" found in the same folder. Click `Hearthstone Logging: REMOVE`. Your game should be back to normal, but running HDT again will re-enable the logging.
+
+***
+#### <a name="not-working"></a>It's not detecting cards I or my opponent play.
+To fix this try the following:
+- Restart Hearthstone.
+If the problem persists:
+- Copy the `log.config` from `Hearthstone Deck Tracker/Files` to `%LocalAppData%/Blizzard/Hearthstone`. Overwrite the existing one, restart HDT and Hearthstone.
+Problem still persists:
+- Make sure the Hearthstone path is set correctly. `options > tracker > settings > set hearthstone path` (There were user reports of this not working, to manually to this: Close HDT, go to `%AppData%/HearthstoneDeckTracker` (Win+R, paste), open the `config.xml` with any texteditor and look for `<HearthstoneDirectory>...</HearthstoneDirectory>`. Set this to the correct path.
