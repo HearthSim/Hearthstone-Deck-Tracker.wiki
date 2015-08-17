@@ -4,10 +4,11 @@
 
 ####Card Marks
 Opponent hand cards are denoted with the following letters
-* M - mulliganed
+* C - coin
 * K - kept
-* S - spare part
+* M - mulliganed
 * R - returned (e.g. by youthful brewmaster)
+* S - spare part
 
 ####Adjusting positions & deck list
 * Everything in the overlay can be moved around by unlocking it in the options menu: 
