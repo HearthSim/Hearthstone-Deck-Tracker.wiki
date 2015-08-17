@@ -6,6 +6,7 @@
 * [I'm getting no stats displayed on the deck list screen, even though I have games recorded.](#no-stats)
 * [Why is my game so choppy / FPS so low after using HDT?](#performance)
 * [It's not detecting cards I or my opponent play.](#not-working)
+* [Exporting is not working properly / missing cards.](#exporting)
 
 ***
 #### <a name="only-drawn"></a>The overlay is only showing the cards that have been played, what about those left in my deck?
@@ -76,3 +77,15 @@ If the problem persists:
 - Copy the `log.config` from `Hearthstone Deck Tracker/Files` to `%LocalAppData%/Blizzard/Hearthstone`. Overwrite the existing one, restart HDT and Hearthstone.
 Problem still persists:
 - Make sure the Hearthstone path is set correctly. `options > tracker > settings > set hearthstone path` (There were user reports of this not working, to manually to this: Close HDT, go to `%AppData%/HearthstoneDeckTracker` (Win+R, paste), open the `config.xml` with any texteditor and look for `<HearthstoneDirectory>...</HearthstoneDirectory>`. Set this to the correct path.
+
+***
+#### <a name="exporting"></a>Exporting is not working properly / missing cards.
+* If __about half the cards are missing__ every time:
+  * This is a windows 8 (and above?) touchscreen issue, where the search box jumps around:
+  * ![searchbox](https://cloud.githubusercontent.com/assets/8322638/4337749/6776e8a6-4012-11e4-9219-a66306ca85cf.jpg)
+  * To fix this: Find hearthstone.exe in C:\Program Files (x86), right click, and select Properties. Then go to the Compatibility tab. Check the box for "Run this program in compatability mode for" and select Windows 7. Then restart Hearthstone.
+* If the __first few cards are missing__ most of the time or it gets stuck on the 0-mana filter:
+  * Go to `options > tracker > exporting` and set `Wait 0 seconds before starting` to at least `1`.
+  * In addition to that you may want to try lowering the speed.
+* If __a few random cards are missing__ most of the time:
+  * Go to `options > tracker > exporting` and lower the speed setting.
