@@ -42,3 +42,8 @@
 * __[Github/Readme](https://github.com/topher-au/HDT-Voice)__
 * __[Download](https://github.com/topher-au/HDT-Voice/releases)__
 
+###[HDTCompatabilityWindow](https://github.com/stdscatchemall/HDTCompatabilityWindow)
+* Creates an overlay that is capture safe window for OBS, XSplit, and other capture software.
+* Created by [@stdscatchemall](https://github.com/stdscatchemall)
+* __[Github/Readme](https://github.com/stdscatchemall/HDTCompatabilityWindow)__
+* __[Download](https://github.com/stdscatchemall/HDTCompatabilityWindow/releases)__
