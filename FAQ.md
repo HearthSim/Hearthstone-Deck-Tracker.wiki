@@ -67,7 +67,8 @@
   - HDT enables Hearthstones debug-logging "feature" (required to obtain any and all information)
   - *A lot* is written to that log, apparently resultung in performance issues in some cases.
   - There is no way around this, if you want to use HDT. The logging was not intednded to be used in this way, so there will most likely never be a fix for it.
-  - To fix your FPS issues: Close Hearthstone and HDT, then run the "HDTUninstaller.exe" found in the same folder. Click `Hearthstone Logging: REMOVE`. Your game should be back to normal, but running HDT again will re-enable the logging.
+  - **A possible solution** seems to be to set `%USERPROFILE%\AppData\Local\Blizzard` as an exception in Windows Defender. ([source](https://www.reddit.com/r/hearthstone/comments/3hjxg0/does_anyone_experience_problems_with_windows_10/cuafv6n?context=3))
+  - Another "fix" your FPS issues (you will no longer be able to use HDT): Close Hearthstone and HDT, then run the "HDTUninstaller.exe" found in the same folder. Click `Hearthstone Logging: REMOVE`. After restarting, your game should be back to normal, but running HDT again will re-enable the logging. 
 
 ***
 #### <a name="not-working"></a>It's not detecting cards I or my opponent play.
