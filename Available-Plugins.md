@@ -10,7 +10,7 @@
   <td colspan="2">__[Arena Helper](https://github.com/rembound/Arena-Helper)__ by [@rembound](https://github.com/rembound)</td>
 </tr>
 <tr>
-<td>This plugin tries to visually detect the arena heroes and card choices. Detected cards are displayed alongside the value of the card, that is specified in ADWCTA's Arena Tier List. The created deck can be saved to Hearthstone Deck Tracker.
+<td>Tries to visually detect your arena heroes and card choices. Detected cards are displayed alongside the value of the card as specified in ADWCTA's Arena Tier List. The created deck may be then saved to Hearthstone Deck Tracker.
 </td>
   <td>
 * __[Github/Readme](https://github.com/rembound/Arena-Helper)__
@@ -21,7 +21,7 @@
   <td colspan="2">__[End Game](https://github.com/andburn/hdt-plugin-endgame)__ by [@andburn](https://github.com/andburn)</td>
 </tr>
 <tr>
-<td>Take end game screenshots automatically.
+<td>Takes end game screenshots automatically.
 </td>
   <td>
 * __[Github/Readme](https://github.com/andburn/hdt-plugin-endgame)__
@@ -54,7 +54,7 @@
   <td colspan="2">__[Hearthstone-Collection-Tracker](https://github.com/ko-vasilev/Hearthstone-Collection-Tracker)__ by [@ko-vasilev](https://github.com/ko-vasilev)</td>
 </tr>
 <tr>
-<td>Allows to keep track on cards you have in collection and shows which type of pack will give you the biggest probability of opening missing cards.
+<td>Allows you to import your Hearthstone collection to Hearthstone Deck Tracker, shows which type of pack will give you the biggest probability of opening missing cards and warns you when you create a deck that contains missing cards.
 </td>
   <td>
 * __[Github/Readme](https://github.com/ko-vasilev/Hearthstone-Collection-Tracker)__
