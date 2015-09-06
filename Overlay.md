@@ -8,7 +8,7 @@ Opponent hand cards are denoted with the following letters
 * K - kept
 * M - mulliganed
 * R - returned (e.g. by youthful brewmaster)
-* S - spare part
+* S - created cards (e.g. spare parts)
 
 ####Adjusting positions & deck list
 * Everything in the overlay can be moved around by unlocking it in the options menu: 
