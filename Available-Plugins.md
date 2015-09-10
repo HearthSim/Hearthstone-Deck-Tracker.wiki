@@ -40,17 +40,6 @@
 </td>
 </tr>
 <tr>
-  <td colspan="2">__[HDTCompatibilityWindow](https://github.com/stdscatchemall/HDTCompatabilityWindow)__ by [@stdscatchemall](https://github.com/stdscatchemall)</td>
-</tr>
-<tr>
-<td>Creates an overlay that is capture safe window for OBS, XSplit, and other capture software.
-</td>
-  <td>
-* __[Github/Readme](https://github.com/stdscatchemall/HDTCompatabilityWindow)__
-* __[Download](https://github.com/stdscatchemall/HDTCompatabilityWindow/releases)__
-</td>
-</tr>
-<tr>
   <td colspan="2">__[Hearthstone-Collection-Tracker](https://github.com/ko-vasilev/Hearthstone-Collection-Tracker)__ by [@ko-vasilev](https://github.com/ko-vasilev)</td>
 </tr>
 <tr>
