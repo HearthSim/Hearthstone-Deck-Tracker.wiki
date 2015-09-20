@@ -1,6 +1,6 @@
 ###The ingame overlay:
 
-![Overlay](http://i.imgur.com/EWd6Ung.jpg "The overlay")
+![Overlay](https://cloud.githubusercontent.com/assets/3404787/9981562/19d196da-5fc1-11e5-9de2-8fff8e10541e.png "The overlay")
 
 ####Card Marks
 Opponent hand cards are denoted with the following letters
