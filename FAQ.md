@@ -1,3 +1,4 @@
+* [Is Blizzard okay with this?](#blizzard)
 * [What is the difference between an Active and Selected deck?](#active-deck)
 * [Why are my games and/or stats not being displayed/saved?](#games-stats)
 * [How can I add games manually?](#add-game)
@@ -9,6 +10,10 @@
 * [Exporting is not working properly / missing cards.](#exporting)
 
 ***
+#### <a name="blizzard"></a>Is Blizzard okay with this?
+- [any app that duplicates what you can do with a pencil and paper already is fine.](https://twitter.com/bdbrode/status/511151446038179840) -Ben Brode
+- [It's not against the TOS [...]](https://twitter.com/CM_Zeriyah/status/589171381381672960) -Zeriyah
+
 #### <a name="only-drawn"></a>The overlay is only showing the cards that have been played, what about those left in my deck?
 - You need to have an *Active* deck for the overlay to show you the cards remaining, see [What is the difference between an Active and Selected deck?](#active-deck) for more.
 
