@@ -40,6 +40,17 @@
 </td>
 </tr>
 <tr>
+  <td colspan="2">__[Hearth Arena Uploader](https://github.com/riQQ/Hearth-Arena-Uploader)__ by [@riQQ](https://github.com/riQQ)</td>
+</tr>
+<tr>
+<td>Allows you to upload Arena runs to Hearth Arena.
+</td>
+  <td>
+* __[Github/Readme](https://github.com/riQQ/Hearth-Arena-Uploader)__
+* __[Download](https://github.com/riQQ/Hearth-Arena-Uploader/releases)__
+</td>
+</tr>
+<tr>
   <td colspan="2">__[Hearthstone-Collection-Tracker](https://github.com/ko-vasilev/Hearthstone-Collection-Tracker)__ by [@ko-vasilev](https://github.com/ko-vasilev)</td>
 </tr>
 <tr>
