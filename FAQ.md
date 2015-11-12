@@ -8,6 +8,7 @@
 * [Why is my game so choppy / FPS so low after using HDT?](#performance)
 * [It's not detecting cards I or my opponent play.](#not-working)
 * [Exporting is not working properly / missing cards.](#exporting)
+* [How is the probability for my opponent holding a card calculated?](#holdingprobability)
 
 ***
 #### <a name="blizzard"></a>Is Blizzard okay with this?
@@ -95,3 +96,7 @@ Problem still persists:
   * In addition to that you may want to try lowering the speed.
 * If __a few random cards are missing__ most of the time:
   * Go to `options > tracker > exporting` and lower the speed setting.
+
+***
+#### <a name="holdingprobability"></a>How is the probability for my opponent holding a card calculated?
+[See here](https://github.com/Epix37/Hearthstone-Deck-Tracker/issues/1697#issuecomment-153879995).
