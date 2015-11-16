@@ -80,10 +80,8 @@
 #### <a name="not-working"></a>It's not detecting cards I or my opponent play.
 To fix this try the following:
 - Restart Hearthstone.
-If the problem persists:
-- Copy the `log.config` from `Hearthstone Deck Tracker/Files` to `%LocalAppData%/Blizzard/Hearthstone`. Overwrite the existing one, restart HDT and Hearthstone.
-Problem still persists:
-- Make sure the Hearthstone path is set correctly. `options > tracker > settings > set hearthstone path` (There were user reports of this not working, to manually to this: Close HDT, go to `%AppData%/HearthstoneDeckTracker` (Win+R, paste), open the `config.xml` with any texteditor and look for `<HearthstoneDirectory>...</HearthstoneDirectory>`. Set this to the correct path.
+- If the problem persists: Open the `%LocalAppData%/Blizzard/Hearthstone/log.config` file with any text editor, replace the content with [this](https://gist.github.com/Epix37/60b525890b3bd772a60d), save and restart Hearthstone.
+- Problem still persists: Make sure the Hearthstone path is set correctly. `options > tracker > settings > set hearthstone path` (There were user reports of this not working, to manually to this: Close HDT, go to `%AppData%/HearthstoneDeckTracker` (Win+R, paste), open the `config.xml` with any texteditor and look for `<HearthstoneDirectory>...</HearthstoneDirectory>`. Set this to the correct path.
 
 ***
 #### <a name="exporting"></a>Exporting is not working properly / missing cards.
