@@ -94,7 +94,7 @@ To fix this try the following:
   * In addition to that you may want to try lowering the speed.
 * If __a few random cards are missing__ most of the time:
   * Go to `options > tracker > exporting` and lower the speed setting.
-
+* If it just keeps clicking "Deck Helper" check the in-game settings and make sure a resolution is selected.
 ***
 #### <a name="holdingprobability"></a>How is the probability for my opponent holding a card calculated?
 [See here](https://github.com/Epix37/Hearthstone-Deck-Tracker/issues/1697#issuecomment-153879995).
