@@ -95,6 +95,7 @@ To fix this try the following:
 * If __a few random cards are missing__ most of the time:
   * Go to `options > tracker > exporting` and lower the speed setting.
 * If it just keeps clicking "Deck Helper" check the in-game settings and make sure a resolution is selected.
+* In addition to these steps restarting Hearthstone and HDT has also been known to work.
 
 ***
 #### <a name="holdingprobability"></a>How is the probability for my opponent holding a card calculated?
