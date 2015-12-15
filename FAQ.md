@@ -1,4 +1,5 @@
 * [Is Blizzard okay with this?](#blizzard)
+* [I've extracted the program's zip file, where is the exe?](#no-exe)
 * [What is the difference between an Active and Selected deck?](#active-deck)
 * [Why are my games and/or stats not being displayed/saved?](#games-stats)
 * [How can I add games manually?](#add-game)
@@ -14,6 +15,10 @@
 #### <a name="blizzard"></a>Is Blizzard okay with this?
 - [any app that duplicates what you can do with a pencil and paper already is fine.](https://twitter.com/bdbrode/status/511151446038179840) -Ben Brode
 - [It's not against the TOS [...]](https://twitter.com/CM_Zeriyah/status/589171381381672960) -Zeriyah
+
+### <a name="no-exe"></a>I've extracted the program's zip file, where is the exe?
+- You have probably downloaded the program source code accidentally. Get the latest release at https://github.com/Epix37/Hearthstone-Deck-Tracker/releases/latest.
+- If this doesn't solve the problem, your anti-virus software has likely deleted the Hearthstone Deck Tracker exe file for some reason. Check your anti-virus settings. 
 
 #### <a name="only-drawn"></a>The overlay is only showing the cards that have been played, what about those left in my deck?
 - You need to have an *Active* deck for the overlay to show you the cards remaining, see [What is the difference between an Active and Selected deck?](#active-deck) for more.
