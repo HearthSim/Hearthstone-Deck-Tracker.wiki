@@ -1,4 +1,5 @@
 * [Is Blizzard okay with this?](#blizzard)
+* [HDT is not starting / crashing at start up. How do I fix this?](#not-starting)
 * [I've extracted the program's zip file, where is the exe?](#no-exe)
 * [What is the difference between an Active and Selected deck?](#active-deck)
 * [Why are my games and/or stats not being displayed/saved?](#games-stats)
@@ -15,6 +16,10 @@
 #### <a name="blizzard"></a>Is Blizzard okay with this?
 - [any app that duplicates what you can do with a pencil and paper already is fine.](https://twitter.com/bdbrode/status/511151446038179840) -Ben Brode
 - [It's not against the TOS [...]](https://twitter.com/CM_Zeriyah/status/589171381381672960) -Zeriyah
+
+#### <a name="not-starting"></a>HDT is not starting / crashing at start up. How do I fix this?
+- Do you have Windows Vista or higher and .NET Framework 4.5 or higher? 
+- Try reinstalling / repairing your .NET Framework installation
 
 ### <a name="no-exe"></a>I've extracted the program's zip file, where is the exe?
 - You have probably downloaded the program source code accidentally. Get the latest release at https://github.com/Epix37/Hearthstone-Deck-Tracker/releases/latest.
