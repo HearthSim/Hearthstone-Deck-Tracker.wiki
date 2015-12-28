@@ -92,6 +92,7 @@ To fix this try the following:
 - Restart Hearthstone.
 - If the problem persists: Open the `%LocalAppData%/Blizzard/Hearthstone/log.config` file with any text editor, replace the content with [this](https://gist.github.com/Epix37/60b525890b3bd772a60d), save and restart Hearthstone.
 - Problem still persists: Make sure the Hearthstone path is set correctly. `options > tracker > settings > set hearthstone path` (There were user reports of this not working, to manually to this: Close HDT, go to `%AppData%/HearthstoneDeckTracker` (Win+R, paste), open the `config.xml` with any texteditor and look for `<HearthstoneDirectory>...</HearthstoneDirectory>`. Set this to the correct path.
+- Check if the log files are created at `<HearthstoneDir>\Logs` and written to
 
 ***
 #### <a name="exporting"></a>Exporting is not working properly / missing cards.
