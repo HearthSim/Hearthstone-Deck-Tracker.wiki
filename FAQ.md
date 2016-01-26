@@ -21,7 +21,7 @@
 - Do you have Windows Vista or higher and .NET Framework 4.5 or higher? 
 - Try reinstalling / repairing your .NET Framework installation
 
-### <a name="no-exe"></a>I've extracted the program's zip file, where is the exe?
+#### <a name="no-exe"></a>I've extracted the program's zip file, where is the exe?
 - You have probably downloaded the program source code accidentally. Get the latest release at https://github.com/Epix37/Hearthstone-Deck-Tracker/releases/latest.
 - If this doesn't solve the problem, your anti-virus software has likely deleted the Hearthstone Deck Tracker exe file for some reason. Check your anti-virus settings. 
 
