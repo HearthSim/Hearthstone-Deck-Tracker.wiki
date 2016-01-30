@@ -45,7 +45,7 @@
 
 ***
 #### <a name="games-stats"></a>Games and/or Stats are not being saved
-- First, make sure you have an [Active](#active-deck), otherwise games will not be associated with any deck.
+- First, make sure you have an [Active deck](#active-deck), otherwise games will not be associated with any deck.
 - Next, open the options and go to the *Stats* section
 
  ![Options - Stats](http://i.imgur.com/LjX6It1.png)
