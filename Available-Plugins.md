@@ -83,6 +83,9 @@
 * __[Download](https://github.com/Epix37/HDT-TwitchPlugin/releases)__
 </td>
 <tr>
+<tr>
+  <td colspan="2">__[Battlecry](https://github.com/falconmick/BattleCryPluggin__ by [@falconmick](https://github.com/falconmick/)</td>
+</tr>
 <td>Allows the user to bind sound effects to battlecrys ingame. By default when Mysterious Challenger is played, it will play 'AND HIS NAME IS JOHN CENA' after the Challenger says 'Who am I?'
 </td>
   <td>
