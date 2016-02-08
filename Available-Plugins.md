@@ -28,17 +28,7 @@
 * __[Download](https://github.com/andburn/hdt-plugin-endgame/releases)__
 </td>
 </tr>
-<tr>
-  <td colspan="2">__[HDT-Voice](https://github.com/topher-au/HDT-Voice)__ by [@topher-au](https://github.com/topher-au)</td>
-</tr>
-<tr>
-<td>Allows you to play Hearthstone using simple voice commands.
-</td>
-  <td>
-* __[Github/Readme](https://github.com/topher-au/HDT-Voice)__
-* __[Download](https://github.com/topher-au/HDT-Voice/releases)__
-</td>
-</tr>
+
 <tr>
   <td colspan="2">__[Hearth Arena Uploader](https://github.com/riQQ/Hearth-Arena-Uploader)__ by [@riQQ](https://github.com/riQQ)</td>
 </tr>
