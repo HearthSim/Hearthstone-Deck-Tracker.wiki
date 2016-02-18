@@ -11,6 +11,7 @@
 * [It's not detecting cards I or my opponent play.](#not-working)
 * [Exporting is not working properly / missing cards.](#exporting)
 * [How is the probability for my opponent holding a card calculated?](#holdingprobability)
+* [Is HDT available for OSX?](#osx)
 
 ***
 #### <a name="blizzard"></a>Is Blizzard okay with this?
@@ -111,3 +112,7 @@ To fix this try the following:
 ***
 #### <a name="holdingprobability"></a>How is the probability for my opponent holding a card calculated?
 [See here](https://github.com/Epix37/Hearthstone-Deck-Tracker/issues/1697#issuecomment-153879995).
+
+***
+#### <a name="osx"></a>Is HDT available for OSX?
+There are currently no plans for an OSX version. Check out [HSTracker](https://github.com/bmichotte/HSTracker) by [@bmichotte](https://github.com/bmichotte).
