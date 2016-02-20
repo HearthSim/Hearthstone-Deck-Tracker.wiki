@@ -64,10 +64,9 @@
 
 ***
 #### <a name="tag-filter"></a>Decks I create are not showing up or disappear when I apply a tag.
-- Go to `MAIN > QUICK FILTER` and `MAIN > SORT / FILTER`
 - Make sure you are not filtering out the missing decks.
 
- ![Filters](http://i.imgur.com/wTlnD2L.png)
+ ![Filters](http://i.imgur.com/9zLFFfF.png)
 
 ***
 #### <a name="no-stats"></a>I'm getting no stats displayed on the deck list screen, even though I have games recorded.
