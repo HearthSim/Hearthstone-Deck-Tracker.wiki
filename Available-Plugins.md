@@ -84,3 +84,14 @@
 </td>
 </tr>
 <tr>
+  <td colspan="2">__[AnyfinCalculator](https://github.com/ericBG/AnyfinCalculator)__ by [@ericBG](https://github.com/ericBG)</td>
+</tr>
+<tr>
+<td>Tries to visually detect your arena heroes and card choices. Detected cards are displayed alongside the value of the card as specified in ADWCTA's Arena Tier List. The created deck may be then saved to Hearthstone Deck Tracker.
+</td>
+  <td>
+* __[Github/Readme](https://github.com/ericBG/AnyfinCalculator)__
+* __[Download](https://github.com/ericBG/AnyfinCalculator/releases)__
+</td>
+</tr>
+<tr>
