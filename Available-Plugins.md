@@ -87,7 +87,7 @@
   <td colspan="2">__[AnyfinCalculator](https://github.com/ericBG/AnyfinCalculator)__ by [@ericBG](https://github.com/ericBG)</td>
 </tr>
 <tr>
-<td>Tries to visually detect your arena heroes and card choices. Detected cards are displayed alongside the value of the card as specified in ADWCTA's Arena Tier List. The created deck may be then saved to Hearthstone Deck Tracker.
+<td>Automatically keeps track and calculates the damage dealt by Anyfin Can Happen, accounting for pretty much all murloc-related situations!
 </td>
   <td>
 * __[Github/Readme](https://github.com/ericBG/AnyfinCalculator)__
