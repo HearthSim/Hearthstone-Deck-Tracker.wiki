@@ -1,18 +1,26 @@
+### General
 * [Is Blizzard okay with this?](#blizzard)
-* [HDT is not starting / crashing at start up. How do I fix this?](#not-starting)
 * [I've extracted the program's zip file, where is the exe?](#no-exe)
-* [What is the difference between an Active and Selected deck?](#active-deck)
-* [Why are my games and/or stats not being displayed/saved?](#games-stats)
-* [How can I add games manually?](#add-game)
-* [The overlay is only showing the cards that have been played, what about those left in my deck?](#only-drawn)
-* [Decks I create are not showing up or disappear when I apply a tag.](#tag-filter)
-* [I'm getting no stats displayed on the deck list screen, even though I have games recorded.](#no-stats)
+* [HDT is not starting / crashing at start up. How do I fix this?](#not-starting)
 * [Why is my game so choppy / FPS so low after using HDT?](#performance)
-* [It's not detecting cards I or my opponent play.](#not-working)
-* [Exporting is not working properly / missing cards.](#exporting)
-* [How is the probability for my opponent holding a card calculated?](#holdingprobability)
 * [Is HDT available for OSX?](#osx)
+
+### Decks
+* [What is the difference between an Active and Selected deck?](#active-deck)
+* [Decks I create are not showing up or disappear when I apply a tag.](#tag-filter)
+* [Exporting is not working properly / missing cards.](#exporting)
+
+### Stats
 * [Ranked games are recorded as Casual.](#ranked)
+* [How can I add games manually?](#add-game)
+* [Why are my games and/or stats not being displayed/saved?](#games-stats)
+* [I'm getting no stats displayed on the deck list screen, even though I have games recorded.](#no-stats)
+
+### Overlay
+* [It's not detecting cards I or my opponent play.](#not-working)
+* [The overlay is only showing the cards that have been played, what about those left in my deck?](#only-drawn)
+* [How is the probability for my opponent holding a card calculated?](#holdingprobability)
+
 
 ***
 #### <a name="blizzard"></a>Is Blizzard okay with this?
