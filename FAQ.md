@@ -12,6 +12,7 @@
 * [Exporting is not working properly / missing cards.](#exporting)
 * [How is the probability for my opponent holding a card calculated?](#holdingprobability)
 * [Is HDT available for OSX?](#osx)
+* [Ranked games are recorded as Casual.](#ranked)
 
 ***
 #### <a name="blizzard"></a>Is Blizzard okay with this?
@@ -115,3 +116,11 @@ To fix this try the following:
 ***
 #### <a name="osx"></a>Is HDT available for OSX?
 There are currently no plans for an OSX version. Check out [HSTracker](https://github.com/bmichotte/HSTracker) by [@bmichotte](https://github.com/bmichotte).
+
+***
+#### <a name="ranked"></a>Ranked games are recorded as Casual.
+Rank and ranked mode detection works based on image recognition, so it's fairly error prone. 
+Most common causes:
+* Make sure Hearthstone is actually set to a resolution in the options menu.
+* Resolutions that causes the game to have black bars on any side don't work.
+* Screen dimming software is a possible issue. Here you can try enabling `options (enable advanced) > tracker > settings > alternative screen capture`.
