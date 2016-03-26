@@ -30,6 +30,7 @@
 #### <a name="not-starting"></a>HDT is not starting / crashing at start up. How do I fix this?
 - Do you have Windows Vista or higher and .NET Framework 4.5 or higher? 
 - Try reinstalling / repairing your .NET Framework installation
+- Is there a log entry in the windows event viewer (Windows start menu > control panel > management tool > event viewer > windows log > application)
 
 #### <a name="no-exe"></a>I've extracted the program's zip file, where is the exe?
 - You have probably downloaded the program source code accidentally. Get the latest release at https://github.com/Epix37/Hearthstone-Deck-Tracker/releases/latest.
