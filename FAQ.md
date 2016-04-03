@@ -28,7 +28,8 @@
 - [It's not against the TOS [...]](https://twitter.com/CM_Zeriyah/status/589171381381672960) -Zeriyah
 
 #### <a name="not-starting"></a>HDT is not starting / crashing at start up. How do I fix this?
-- Do you have Windows Vista or higher and .NET Framework 4.5 or higher? 
+- Do you have Windows Vista or higher and .NET Framework 4.5 or higher?
+- Have you extracted all the files? Don't start HDT from a zipped folder.
 - Try reinstalling / repairing your .NET Framework installation
 - Is there a log entry in the windows event viewer (Windows start menu > control panel > management tool > event viewer > windows log > application)
 
