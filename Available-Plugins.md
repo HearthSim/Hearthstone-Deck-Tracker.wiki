@@ -95,3 +95,14 @@
 </td>
 </tr>
 <tr>
+  <td colspan="2">__[HDTimeManager](https://github.com/ericBG/HDTimeManager)__ by [@ericBG](https://github.com/ericBG)</td>
+</tr>
+<tr>
+<td>Provides a simple to use system to monitor the amount of time you spend on Hearthstone and warns you when you are approaching your limit.
+</td>
+  <td>
+* __[Github/Readme](https://github.com/ericBG/HDTimeManager)__
+* __[Download](https://github.com/ericBG/HDTimeManager/releases)__
+</td>
+</tr>
+<tr>
