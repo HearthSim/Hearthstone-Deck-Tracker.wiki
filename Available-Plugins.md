@@ -106,3 +106,13 @@
 </td>
 </tr>
 <tr>
+  <td colspan="2">__[Hearthstone Treasury](https://github.com/arkein/Hearthstone-Treasury)__ by [@arkein](https://github.com/arkein)</td>
+</tr>
+<tr>
+<td>Budget management plugin for Hearthstone Deck Tracker.</td>
+  <td>
+* __[Github/Readme](https://github.com/arkein/Hearthstone-Treasury)__
+* __[Download](https://github.com/arkein/Hearthstone-Treasury/releases)__
+</td>
+</tr>
+<tr>
