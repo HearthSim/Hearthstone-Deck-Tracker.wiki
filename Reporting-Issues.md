@@ -16,14 +16,4 @@ When asked to provide Hearthstone Deck Tracker log files, use the following step
 
 - In the newly opened explorer window open the *Logs* folder
 
-- Open the most recent log file `hdt_log.txt`
-
-- Go to [pastebin.com](http://pastebin.com/) and paste the contents of the file and click *Submit*
-
-![Pastebin paste](http://i.imgur.com/m94ulOY.png)
-
-- A new page is loaded showing the new paste, copy the address of this page
-
-![Patebin url](http://i.imgur.com/GyBQqdB.png)
-
-- Add this address to the [issue](https://github.com/Epix37/Hearthstone-Deck-Tracker/issues) you are commenting on.
+- Attach the most recent log file `hdt_log.txt` to your Github issue
