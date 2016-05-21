@@ -4,7 +4,7 @@ The options menu can be found under `options (advanced) > overlay > streaming`.
 
 ### Getting Started
 1. Start Hearthstone.
-2. Enable `Show capturable overlay window` and `Show while in menu`. You can disable the second again one later on.
+2. Enable `Show capturable overlay window` and `Show while in menu`. You can disable the second one again later on.
 
 #### OBS
 1. In OBS, add a new window capture source (e.g. called "HDT Overlay").
