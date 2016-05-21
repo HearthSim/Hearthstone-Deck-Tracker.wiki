@@ -21,4 +21,4 @@ The options menu can be found under `options (advanced) > overlay > streaming`.
 3. Under `Color > Keying` select `Chroma Key`.
 4. Enable `Legacy Mode` and with the `Eyedrop Tool` select the magenta of the overlay. This should set the first value to around `-142`.
 5. Move the second slider to the right until you see no more magenta.
-6. Start streaming!
+6. Adjust the size and Start streaming!
