@@ -4,7 +4,8 @@ The options menu can be found under `options (advanced) > overlay > streaming`.
 
 ### Getting Started
 1. Start Hearthstone.
-2. Enable `Show capturable overlay window` and `Show while in menu`. You can disable the second one again later on.
+2. Enable `Show capturable overlay window`. 
+3. For the purpose of this setup: make sure `options > overlay > general > hide in menu` is disabled.
 
 #### OBS
 1. In OBS, add a new window capture source (e.g. called "HDT Overlay").
@@ -22,3 +23,6 @@ The options menu can be found under `options (advanced) > overlay > streaming`.
 4. Enable `Legacy Mode` and with the `Eyedrop Tool` select the magenta of the overlay. This should set the first value to around `-142`.
 5. Move the second slider to the right until you see no more magenta.
 6. Adjust the size and Start streaming!
+
+
+*Note: We are not streamers, these instructions are to the best of our knowledge. It is very possible better or easier ways exist. If you know of either (or want to add instructions for other software) feel free to edit this page.*
