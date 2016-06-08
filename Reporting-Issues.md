@@ -1,4 +1,4 @@
-### Log Files
+### HDT Log Files
 
 When reporting an issue it is sometimes useful to upload log or configuration files to help diagnose the problem. Pasting such files directly into an [issue](https://github.com/Epix37/Hearthstone-Deck-Tracker/issues) comment takes up a lot of space and also makes it difficult to read.
 
@@ -17,3 +17,12 @@ When asked to provide Hearthstone Deck Tracker log files, use the following step
 - In the newly opened explorer window open the *Logs* folder
 
 - Attach the most recent log file `hdt_log.txt` to your Github issue
+
+- Are there any crash logs in `<HDT dir>\Crash reports`. Attach the ones created at the time your issue occured
+
+### Windows log files
+
+- Open the windows event viewer (Press `Windows key + R`, input `eventvwr` and confirm)
+- Go to `windows log > application`
+- Filter by the sources `Application Error` and `.NET Runtime`
+- Copy the details of the entries created at the time your issue occured
