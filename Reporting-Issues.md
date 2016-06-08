@@ -1,6 +1,6 @@
 ### Log Files
 
-When reporting an issue it is sometimes useful to upload log or configuration files to help diagnose the problem. Pasting such files directly into an [issue](https://github.com/Epix37/Hearthstone-Deck-Tracker/issues) comment takes up a lot of space and also makes it difficult to read. A common solution is to use a service such as [pastebin.com](http://pastebin.com/) that host text files in much the same way as [imgur](http://www.imgur.com) does for images.
+When reporting an issue it is sometimes useful to upload log or configuration files to help diagnose the problem. Pasting such files directly into an [issue](https://github.com/Epix37/Hearthstone-Deck-Tracker/issues) comment takes up a lot of space and also makes it difficult to read.
 
 When asked to provide Hearthstone Deck Tracker log files, use the following steps:
 
