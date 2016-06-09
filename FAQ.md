@@ -106,6 +106,7 @@ To fix this try the following:
 - Check if the log files are created at `<HearthstoneDir>\Logs` and written to. If there aren't any logs or if the logs are outdated:
   - Unblock Hearthstone in your antivirus programs
   - Exit Hearthstone, delete `%LOCALAPPDATA%\Blizzard\Hearthstone`, start HDT and then start Hearthstone again
+- If you are using the same Hearthstone installation since beta, try reinstalling Hearthstone ([see here](https://github.com/HearthSim/Hearthstone-Deck-Tracker/issues/2594))
 
 ***
 #### <a name="exporting"></a>Exporting is not working properly / missing cards.
