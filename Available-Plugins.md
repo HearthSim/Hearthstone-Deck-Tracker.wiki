@@ -21,7 +21,7 @@
   <td colspan="2">__[End Game](https://github.com/andburn/hdt-plugin-endgame)__ by [@andburn](https://github.com/andburn)</td>
 </tr>
 <tr>
-<td>Takes end game screenshots automatically.
+<td>Adds extra functionality to the built-in end of game note window. Including, victory/defeat screenshots and opponent deck archetypes.
 </td>
   <td>
 * __[Github/Readme](https://github.com/andburn/hdt-plugin-endgame)__
