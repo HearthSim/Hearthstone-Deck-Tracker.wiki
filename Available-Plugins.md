@@ -116,14 +116,3 @@
 </td>
 </tr>
 <tr>
-<tr>
-  <td colspan="2">__[MetaDetector](https://github.com/AdnanC/HDT.Plugins.MetaDetector)__ by [@AdnanC](https://github.com/AdnanC)</td>
-</tr>
-<tr>
-<td>It will still try to detect opponent's deck if that is something you are interested in.</td>
-  <td>
-* __[Github/Readme](https://github.com/AdnanC/HDT.Plugins.MetaDetector)__
-* __[Download](https://github.com/AdnanC/HDT.Plugins.MetaDetector/releases)__
-</td>
-</tr>
-<tr>
