@@ -121,7 +121,7 @@
 <tr>
 <td>Displays the number of draws remaining before each player dies from fatigue</td>
   <td>
-* __[Github/Readme](https://github.com/arealchriscasey/TroubleAtTheMill/)__
+* __[Github/Readme](https://github.com/realchriscasey/TroubleAtTheMill/)__
 * __[Download](https://github.com/realchriscasey/TroubleAtTheMill/releases)__
 </td>
 </tr>
