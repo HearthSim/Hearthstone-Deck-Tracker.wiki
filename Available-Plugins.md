@@ -72,7 +72,7 @@
 * __[Github/Readme](https://github.com/Epix37/HDT-TwitchPlugin)__
 * __[Download](https://github.com/Epix37/HDT-TwitchPlugin/releases)__
 </td>
-<tr>
+</tr>
 <tr>
   <td colspan="2">__[Battlecry](https://github.com/falconmick/BattleCryPluggin)__ by [@falconmick](https://github.com/falconmick/)</td>
 </tr>
@@ -116,3 +116,13 @@
 </td>
 </tr>
 <tr>
+  <td colspan="2">__[Trouble at the Mill](https://github.com/realchriscasey/TroubleAtTheMill/)__ by [@realchriscasey](https://github.com/realchriscasey)</td>
+</tr>
+<tr>
+<td>Displays the number of draws remaining before each player dies from fatigue</td>
+  <td>
+* __[Github/Readme](https://github.com/arealchriscasey/TroubleAtTheMill/)__
+* __[Download](https://github.com/realchriscasey/TroubleAtTheMill/releases)__
+</td>
+</tr>
+</table>
