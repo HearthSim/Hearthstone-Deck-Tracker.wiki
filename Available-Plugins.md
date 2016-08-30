@@ -125,4 +125,3 @@
 * __[Download](https://github.com/realchriscasey/TroubleAtTheMill/releases)__
 </td>
 </tr>
-<tr>
