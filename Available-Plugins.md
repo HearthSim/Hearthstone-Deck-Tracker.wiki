@@ -63,14 +63,14 @@
 </td>
 </tr>
 <tr>
-  <td colspan="2">__[Twitch.tv chat commands (BETA)](https://github.com/Epix37/HDT-TwitchPlugin)__ by [@Epix37](https://github.com/Epix37)</td>
+  <td colspan="2">__[Twitch.tv chat commands (BETA)](https://github.com/azeier/HDT-TwitchPlugin)__ by [@azeier](https://github.com/azeier)</td>
 </tr>
 <tr>
-<td>Allows HDT to respond to commands in your twitch.tv channel. Full list of commands [here](https://github.com/Epix37/HDT-TwitchPlugin/wiki/Commands).   (This plugin is intended for streamers, not viewers)
+<td>Allows HDT to respond to commands in your twitch.tv channel. Full list of commands [here](https://github.com/azeier/HDT-TwitchPlugin/wiki/Commands).   (This plugin is intended for streamers, not viewers)
 </td>
   <td>
-* __[Github/Readme](https://github.com/Epix37/HDT-TwitchPlugin)__
-* __[Download](https://github.com/Epix37/HDT-TwitchPlugin/releases)__
+* __[Github/Readme](https://github.com/azeier/HDT-TwitchPlugin)__
+* __[Download](https://github.com/azeier/HDT-TwitchPlugin/releases)__
 </td>
 </tr>
 <tr>
