@@ -125,3 +125,13 @@
 * __[Download](https://github.com/realchriscasey/TroubleAtTheMill/releases)__
 </td>
 </tr>
+<tr>
+  <td colspan="2">__[MetaStats](https://github.com/AdnanC/HDT.Plugins.MetaStats)__ by [@AdnanC](https://github.com/AdnanC)</td>
+</tr>
+<tr>
+<td>Collecting Hearthstone Game data to get an accurate picture of current Meta.</td>
+  <td>
+* __[Github/Readme](https://github.com/AdnanC/HDT.Plugins.MetaStats)__
+* __[Download](https://github.com/AdnanC/HDT.Plugins.MetaStats/releases)__
+</td>
+</tr>
