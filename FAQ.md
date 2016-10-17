@@ -4,6 +4,7 @@
 * [HDT is not starting / crashing at start up. How do I fix this?](#not-starting)
 * [Why is my game so choppy / FPS so low after using HDT?](#performance)
 * [Is HDT available for OSX?](#osx)
+* [I can't find the shortcut after installation.](#shortcut)
 
 ### Decks
 * [What is the difference between an Active and Selected deck?](#active-deck)
@@ -140,3 +141,17 @@ Most common causes:
 * Make sure Hearthstone is actually set to a resolution in the options menu.
 * Resolutions that causes the game to have black bars on any side don't work.
 * Screen dimming software is a possible issue. Here you can try enabling `options (enable advanced) > tracker > settings > alternative screen capture`.
+
+***
+#### <a name="shortcut"></a>I can't find the shortcut after installation.
+Some computers have a problem creating the shortcut, this is an issue with the installer library [Squirrel/Squirrel.Windows#509](https://github.com/Squirrel/Squirrel.Windows/issues/509).
+
+You will need to create your own shortcut with the following target (replace *<User>* with your windows username):
+```
+C:\Users\<User>\AppData\Local\HearthstoneDeckTracker\Update.exe --processStart "HearthstoneDeckTracker.exe"
+```
+
+Alternatively, press `WINDOWS + R` and enter:
+```
+C:\Users\<User>\AppData\Local\HearthstoneDeckTracker\Update.exe --createShortcut="HearthstoneDeckTracker.exe" --shortcut-locations="Desktop"
+```
