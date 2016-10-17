@@ -146,7 +146,7 @@ Most common causes:
 #### <a name="shortcut"></a>I can't find the shortcut after installation.
 Some computers have a problem creating the shortcut, this is an issue with the installer library [Squirrel/Squirrel.Windows#509](https://github.com/Squirrel/Squirrel.Windows/issues/509).
 
-You will need to create your own shortcut with the following target (replace *<User>* with your windows username):
+You will need to create your own shortcut with the following target (replace *&lt;User&gt;* with your windows username):
 ```
 C:\Users\<User>\AppData\Local\HearthstoneDeckTracker\Update.exe --processStart "HearthstoneDeckTracker.exe"
 ```
