@@ -12,7 +12,6 @@
 * [Exporting is not working properly / missing cards.](#exporting)
 
 ### Stats
-* [Ranked games are recorded as Casual.](#ranked)
 * [How can I add games manually?](#add-game)
 * [Why are my games and/or stats not being displayed/saved?](#games-stats)
 * [I'm getting no stats displayed on the deck list screen, even though I have games recorded.](#no-stats)
@@ -133,14 +132,6 @@ To fix this try the following:
 ***
 #### <a name="osx"></a>Is HDT available for OSX?
 There are currently no plans for an OSX version. Check out [HSTracker](https://github.com/bmichotte/HSTracker) by [@bmichotte](https://github.com/bmichotte).
-
-***
-#### <a name="ranked"></a>Ranked games are recorded as Casual.
-Rank and ranked mode detection works based on image recognition, so it's fairly error prone. 
-Most common causes:
-* Make sure Hearthstone is actually set to a resolution in the options menu.
-* Resolutions that causes the game to have black bars on any side don't work.
-* Screen dimming software is a possible issue. Here you can try enabling `options (enable advanced) > tracker > settings > alternative screen capture`.
 
 ***
 #### <a name="shortcut"></a>I can't find the shortcut after installation.
