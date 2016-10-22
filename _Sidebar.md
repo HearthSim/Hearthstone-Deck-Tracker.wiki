@@ -4,5 +4,6 @@
 - __Plugins__  
   - [__Available Plugins__](https://github.com/Epix37/Hearthstone-Deck-Tracker/wiki/Available-Plugins)
   - [__Creating Plugins__](https://github.com/Epix37/Hearthstone-Deck-Tracker/wiki/Creating-Plugins)
+  - [__Basic Plugin tutorial__](https://github.com/HearthSim/Hearthstone-Deck-Tracker/wiki/Basic-plugin-creation-tutorial)
 - [__Reporting Issues__](https://github.com/Epix37/Hearthstone-Deck-Tracker/wiki/Reporting-Issues)
 - [__Streaming Instructions__](https://github.com/HearthSim/Hearthstone-Deck-Tracker/wiki/Streaming-Instructions)
