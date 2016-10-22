@@ -18,7 +18,9 @@ When asked to provide Hearthstone Deck Tracker log files, use the following step
 
 - Attach the most recent log file `hdt_log.txt` to your Github issue
 
-- Are there any crash logs in `<HDT dir>\Crash reports`. Attach the ones created at the time your issue occured
+### HDT crash logs
+
+- Are there any crash logs in `<HDT directory>\Crash reports` (where `<HDT directory>` is the directory containing `HearthstoneDeckTracker.exe`)? Attach the ones created at the time your issue occured.
 
 ### Windows log files
 
