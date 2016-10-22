@@ -67,11 +67,16 @@
 
 ***
 #### <a name="add-game"></a>How can I add games manually?
-- Go to `STATS > GAMES & STATISTICS`
-- Select the *DECK* and *GAMES* tabs
-- Then click on *ADD NEW GAME*
-
- ![Add Game](http://i.imgur.com/BSpNRZ1.png)
+- Constructed
+    - Set the deck you want to add a game to as active
+    - Go to `STATS > CONSTRUCTED`
+    - Select `Matches`
+    - Then click on *ADD NEW GAME TO ACTIVE DECK*
+- Arena
+    - Go to `STATS > ARENA`
+    - Select `Runs & matches`
+    - Select the run you want to add a game to
+    - Then click on *ADD GAME*
 
 ***
 #### <a name="tag-filter"></a>Decks I create are not showing up or disappear when I apply a tag.
