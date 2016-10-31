@@ -34,7 +34,7 @@
 - Is there a log entry in the windows event viewer (Windows start menu > control panel > management tool > event viewer > windows log > application)
 
 #### <a name="no-exe"></a>I've extracted the program's zip file, where is the exe?
-- You have probably downloaded the program source code accidentally. Get the latest release at https://github.com/HearthSim/Hearthstone-Deck-Tracker/releases/latest.
+- You have probably downloaded the program source code accidentally. Get the [latest release here](https://hsdecktracker.net/download/) (or get the [old, portable installer here](https://github.com/HearthSim/Hearthstone-Deck-Tracker/releases/latest)).
 - If this doesn't solve the problem, your anti-virus software has likely deleted the Hearthstone Deck Tracker exe file for some reason. Check your anti-virus settings. 
 
 #### <a name="only-drawn"></a>The overlay is only showing the cards that have been played, what about those left in my deck?
