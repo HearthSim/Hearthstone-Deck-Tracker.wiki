@@ -5,6 +5,7 @@
 * [Why is my game so choppy / FPS so low after using HDT?](#performance)
 * [Is HDT available for OSX?](#osx)
 * [I can't find the shortcut after installation.](#shortcut)
+* [Problems caused by other programs in combination with HDT](#other-programs)
 
 ### Decks
 * [What is the difference between an Active and Selected deck?](#active-deck)
@@ -32,6 +33,11 @@
 - Have you extracted all the files? Don't start HDT from a zipped folder.
 - Try reinstalling / repairing your .NET Framework installation
 - Is there a log entry in the windows event viewer (Windows start menu > control panel > management tool > event viewer > windows log > application)
+
+#### <a name="other-programs"></a>Problems caused by other programs in combination with HDT
+- Crashes
+  - RadeonPro (see [here](https://github.com/HearthSim/Hearthstone-Deck-Tracker/issues/2932))
+  - Raptr / AMD Gaming Evolved (see [here](https://github.com/HearthSim/Hearthstone-Deck-Tracker/issues/2822))
 
 #### <a name="no-exe"></a>I've extracted the program's zip file, where is the exe?
 - You have probably downloaded the program source code accidentally. Get the [latest release here](https://hsdecktracker.net/download/) (or get the [old, portable installer here](https://github.com/HearthSim/Hearthstone-Deck-Tracker/releases/latest)).
