@@ -7,6 +7,18 @@
 
 <table>
 <tr>
+  <td colspan="2">__[Graveyard](https://github.com/RedHatter/Graveyard)__ by [@RedHatter](https://github.com/RedHatter)</td>
+</tr>
+<tr>
+<td>
+Displays minions that have died this game. Includes specialized views in addition to a full graveyard: deathrattle minions for N'Zoth decks, resurect chance for Resurect Priest, and Murloc minions with a damage calculator for Anyfin Can Happen.
+</td>
+  <td>
+* __[Github/Readme](https://github.com/RedHatter/Graveyard)__
+* __[Download](https://github.com/RedHatter/Graveyard/releases)__
+</td>
+</tr>
+<tr>
   <td colspan="2">__[Arena Helper](https://github.com/rembound/Arena-Helper)__ by [@rembound](https://github.com/rembound)</td>
 </tr>
 <tr>
