@@ -19,6 +19,18 @@ Displays minions that have died this game. Includes specialized views in additio
 </td>
 </tr>
 <tr>
+  <td colspan="2">__[Export to web](https://github.com/judge2020/Export-To-Web-HDT)__ by [@judge2020](https://github.com/judge2020)</td>
+</tr>
+<tr>
+<td>
+Allows exporting the active deck to online deck websites like HearthPwn. Use by going to the plugins menu at the top.
+</td>
+  <td>
+* __[Github/Readme](https://github.com/judge2020/Export-To-Web-HDT)__
+* __[Download](https://github.com/judge2020/Export-To-Web-HDT/releases/latest)__
+</td>
+</tr>
+<tr>
   <td colspan="2">__[Arena Helper](https://github.com/rembound/Arena-Helper)__ by [@rembound](https://github.com/rembound)</td>
 </tr>
 <tr>
