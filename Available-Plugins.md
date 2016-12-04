@@ -5,7 +5,7 @@
 4. Enable the plugin in `Options -> Tracker -> Plugins`. 
 5. __If the plugin does not show up in that list, right click the '[PLUGINNAME].dll', go into Properties and click "Unblock" at the bottom.__
 
-The following table is sorted by recent commit date. The lower in the list the older, however that does not necessarily mean it will not work with the current version of HDT. When editing this page update the ordering it if you have time.
+The following table is sorted by recent commit date. The lower in the list the older, however that does not necessarily mean it will not work with the current version of HDT. When editing this page update the ordering if you have time.
 <table>
 <tr> 
   <td colspan="2">__[Export to web](https://github.com/judge2020/Export-To-Web-HDT)__ by [@judge2020](https://github.com/judge2020)</td>
