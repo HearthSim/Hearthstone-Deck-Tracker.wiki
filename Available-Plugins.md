@@ -23,7 +23,7 @@ Displays minions that have died this game. Includes specialized views in additio
 </tr>
 <tr>
 <td>
-Allows exporting the active deck to online deck websites like HearthPwn. Use by going to the plugins menu at the top.
+Allows exporting the selected deck to online deck websites like HearthPwn. Use by going to the plugins menu at the top.
 </td>
   <td>
 * __[Github/Readme](https://github.com/judge2020/Export-To-Web-HDT)__
