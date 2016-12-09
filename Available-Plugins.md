@@ -5,8 +5,20 @@
 4. Enable the plugin in `Options -> Tracker -> Plugins`. 
 5. __If the plugin does not show up in that list, right click the '[PLUGINNAME].dll', go into Properties and click "Unblock" at the bottom.__
 
-The following table is sorted by recent commit date. The lower in the list the older, however that does not necessarily mean it will not work with the current version of HDT. When editing this page update the ordering if you have time.
+The following table is sorted by recent commit date. When editing this page update the ordering if you have time.
 <table>
+<tr> 
+  <td colspan="2">__[HDT voice control](https://github.com/judge2020/HDT-Voice)__ by [@topher-au](https://github.com/topher-au) & maintained by [@judge2020](https://github.com/judge2020)</td>
+</tr>
+<tr>
+<td>
+adds voice controls to control what happens in Hearthstone. Please read the [dependencies](https://github.com/topher-au/HDT-Voice/blob/master/README.md#requirements-and-download) if there are problems installing
+</td>
+  <td>
+* __[Github/Readme](https://github.com/topher-au/HDT-Voice/blob/master/README.md#requirements-and-download)__
+* __[Download](https://github.com/judge2020/HDT-Voice/releases/latest)__
+</td>
+</tr>
 <tr> 
   <td colspan="2">__[Export to web](https://github.com/judge2020/Export-To-Web-HDT)__ by [@judge2020](https://github.com/judge2020)</td>
 </tr>
