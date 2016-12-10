@@ -16,7 +16,7 @@ The following table is sorted by recent commit date. When editing this page upda
 </td>
   <td>
 * __[Github/Readme](https://github.com/HDT-community/Hearthstone-Collection-Tracker)__
-* __[Download]https://github.com/HDT-community/Hearthstone-Collection-Tracker/releases/latest)__
+* __[Download](https://github.com/HDT-community/Hearthstone-Collection-Tracker/releases/latest)__
 </td>
 </tr>
 <tr> 
