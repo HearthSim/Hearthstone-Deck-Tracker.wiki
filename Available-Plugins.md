@@ -9,26 +9,26 @@ The following table is sorted by recent commit date. When editing this page upda
 <table>
 
 <tr>
-  <td colspan="2">__[Hearthstone-Collection-Tracker](https://github.com/HDT-community/Hearthstone-Collection-Tracker)__ by [@ko-vasilev](https://github.com/ko-vasilev) & maintained by the HDT community</td>
+  <td colspan="2">__[Hearthstone-Collection-Tracker](https://github.com/HearthSim/Hearthstone-Collection-Tracker)__ by [@ko-vasilev](https://github.com/ko-vasilev) & maintained by the community</td>
 </tr>
 <tr>
 <td>Allows you to import your Hearthstone collection to Hearthstone Deck Tracker, shows which type of pack will give you the biggest probability of opening missing cards and warns you when you create a deck that contains missing cards.
 </td>
   <td>
-* __[Github/Readme](https://github.com/HDT-community/Hearthstone-Collection-Tracker)__
-* __[Download](https://github.com/HDT-community/Hearthstone-Collection-Tracker/releases/latest)__
+* __[Github/Readme](https://github.com/HearthSim/Hearthstone-Collection-Tracker)__
+* __[Download](https://github.com/HearthSim/Hearthstone-Collection-Tracker/releases/latest)__
 </td>
 </tr>
 <tr> 
-  <td colspan="2">__[HDT voice control](https://github.com/HDT-community/HDT-Voice)__ by [@topher-au](https://github.com/topher-au) & maintained by the HDT community</td>
+  <td colspan="2">__[HDT voice control](https://github.com/HearthSim/HDT-Voice)__ by [@topher-au](https://github.com/topher-au) & maintained by the community</td>
 </tr>
 <tr>
 <td>
-adds voice controls to control what happens in Hearthstone. Please read the [dependencies](https://github.com/HDT-community/HDT-Voice#requirements-and-download) if there are problems installing
+adds voice controls to control what happens in Hearthstone. Please read the [dependencies](https://github.com/HearthSim/HDT-Voice#requirements-and-download) if there are problems installing
 </td>
   <td>
-* __[Github/Readme](https://github.com/HDT-community/HDT-Voice)__
-* __[Download](https://github.com/HDT-community/HDT-Voice/releases/latest)__
+* __[Github/Readme](https://github.com/HearthSim/HDT-Voice)__
+* __[Download](https://github.com/HearthSim/HDT-Voice/releases/latest)__
 </td>
 </tr>
 <tr> 
