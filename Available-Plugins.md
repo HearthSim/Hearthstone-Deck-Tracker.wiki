@@ -7,16 +7,28 @@
 
 The following table is sorted by recent commit date. When editing this page update the ordering if you have time.
 <table>
+
+<tr>
+  <td colspan="2">__[Hearthstone-Collection-Tracker](https://github.com/HDT-community/Hearthstone-Collection-Tracker)__ by [@ko-vasilev](https://github.com/ko-vasilev) & maintained by the HDT community</td>
+</tr>
+<tr>
+<td>Allows you to import your Hearthstone collection to Hearthstone Deck Tracker, shows which type of pack will give you the biggest probability of opening missing cards and warns you when you create a deck that contains missing cards.
+</td>
+  <td>
+* __[Github/Readme](https://github.com/HDT-community/Hearthstone-Collection-Tracker)__
+* __[Download]https://github.com/HDT-community/Hearthstone-Collection-Tracker/releases/latest)__
+</td>
+</tr>
 <tr> 
-  <td colspan="2">__[HDT voice control](https://github.com/judge2020/HDT-Voice)__ by [@topher-au](https://github.com/topher-au) & maintained by [@judge2020](https://github.com/judge2020)</td>
+  <td colspan="2">__[HDT voice control](https://github.com/HDT-community/HDT-Voice)__ by [@topher-au](https://github.com/topher-au) & maintained by the HDT community</td>
 </tr>
 <tr>
 <td>
-adds voice controls to control what happens in Hearthstone. Please read the [dependencies](https://github.com/topher-au/HDT-Voice/blob/master/README.md#requirements-and-download) if there are problems installing
+adds voice controls to control what happens in Hearthstone. Please read the [dependencies](https://github.com/HDT-community/HDT-Voice#requirements-and-download) if there are problems installing
 </td>
   <td>
-* __[Github/Readme](https://github.com/topher-au/HDT-Voice/blob/master/README.md#requirements-and-download)__
-* __[Download](https://github.com/judge2020/HDT-Voice/releases/latest)__
+* __[Github/Readme](https://github.com/HDT-community/HDT-Voice)__
+* __[Download](https://github.com/HDT-community/HDT-Voice/releases/latest)__
 </td>
 </tr>
 <tr> 
@@ -126,18 +138,6 @@ Displays minions that have died this game. Includes specialized views in additio
   <td>
 * __[Github/Readme](https://github.com/realchriscasey/TroubleAtTheMill/)__
 * __[Download](https://github.com/realchriscasey/TroubleAtTheMill/releases)__
-</td>
-</tr>
-
-<tr>
-  <td colspan="2">__[Hearthstone-Collection-Tracker](https://github.com/ko-vasilev/Hearthstone-Collection-Tracker)__ by [@ko-vasilev](https://github.com/ko-vasilev)</td>
-</tr>
-<tr>
-<td>Allows you to import your Hearthstone collection to Hearthstone Deck Tracker, shows which type of pack will give you the biggest probability of opening missing cards and warns you when you create a deck that contains missing cards.
-</td>
-  <td>
-* __[Github/Readme](https://github.com/ko-vasilev/Hearthstone-Collection-Tracker)__
-* __[Download](https://github.com/ko-vasilev/Hearthstone-Collection-Tracker/releases)__
 </td>
 </tr>
 <tr>
