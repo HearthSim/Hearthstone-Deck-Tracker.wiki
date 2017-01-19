@@ -4,8 +4,15 @@
 1. Create new Class Library
 2. Add a reference to `Hearthstone Deck Tracker.exe`
 3. Implement Plugins.IPlugin (you can have multiple plugins in a single library)
-4. ?
+4. Sell as lakefront property
 5. Profit. (Also: place "YourPlugin.dll" in HDT/Plugins or a subfolder of that)
+
+### Required handling for turning off plugins
+
+* If you manually hook into stuff, such as non-game event stuff, please handle not executing code when the plugin is disabled.
+* an easy way to implement this is a global `bool` variable that is turned `false` with the OnUnload function and requiring that variable to be true when executing code.
+
+---
 
 If you want to set the build path directly to HDT/Plugins(/YourPlugin), make sure to set the "Copy Local" property of the `System.Windows.Interactivity` reference in your project to "False".
 
