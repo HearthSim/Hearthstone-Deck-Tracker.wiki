@@ -14,6 +14,16 @@
 
 ---
 
+## Including dependencies
+
+In your project you may have other dependencies. To properly handle them:
+
+* **MahApps.Metro**: If you end up using this, **make sure** you use V1.1.2. The latest version may be incompatible with the one HDT uses (1.1.2)
+* If you include any dependencies that HDT already uses, **DO NOT** include them with your plugin. This includes MahApps.metro (see [here](https://github.com/HearthSim/Hearthstone-Deck-Tracker/blob/master/Hearthstone%20Deck%20Tracker/packages.config))
+* **When distributing your app**: distribute in the form of a ZIP file. HDT will load these as well as your plugin.
+
+---
+
 If you want to set the build path directly to HDT/Plugins(/YourPlugin), make sure to set the "Copy Local" property of the `System.Windows.Interactivity` reference in your project to "False".
 
 ### IPlugin: (the maybe not so obvious things)
