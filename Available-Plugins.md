@@ -9,17 +9,6 @@ The following table is sorted by recent commit date. When editing this page upda
 <table>
 
 <tr>
-  <td colspan="2">__[Advisor](https://github.com/djdookie/Advisor)__ by [@Dookie](https://github.com/djdookie)</td>
-</tr>
-<tr>
-<td>Tries to guess the opponent's deck while playing and shows it's supposed deck and cards left.</td>
-<td>
-* __[Github/Readme](https://github.com/djdookie/Advisor)__
-* __[Download](https://github.com/djdookie/Advisor/releases/latest)__
-</td>
-</tr>
-
-<tr>
   <td colspan="2">__[Hearthstone-Collection-Tracker](https://github.com/HearthSim/Hearthstone-Collection-Tracker)__ by [@ko-vasilev](https://github.com/ko-vasilev) & maintained by the community</td>
 </tr>
 <tr>
@@ -30,7 +19,6 @@ The following table is sorted by recent commit date. When editing this page upda
 * __[Download](https://github.com/HearthSim/Hearthstone-Collection-Tracker/releases/latest)__
 </td>
 </tr>
-
 <tr> 
   <td colspan="2">__[HDT voice control](https://github.com/HearthSim/HDT-Voice)__ by [@topher-au](https://github.com/topher-au) & maintained by the community</td>
 </tr>
@@ -43,7 +31,6 @@ adds voice controls to control what happens in Hearthstone. Please read the [dep
 * __[Download](https://github.com/HearthSim/HDT-Voice/releases/latest)__
 </td>
 </tr>
-
 <tr> 
   <td colspan="2">__[Export to web](https://github.com/judge2020/Export-To-Web-HDT)__ by [@judge2020](https://github.com/judge2020)</td>
 </tr>
@@ -56,7 +43,6 @@ Allows exporting the selected deck to online deck websites like HearthPwn. Use b
 * __[Download](https://github.com/judge2020/Export-To-Web-HDT/releases/latest)__
 </td>
 </tr>
-
 <tr>
   <td colspan="2">__[Arena Helper](https://github.com/rembound/Arena-Helper)__ by [@rembound](https://github.com/rembound)</td>
 </tr>
@@ -68,7 +54,6 @@ Allows exporting the selected deck to online deck websites like HearthPwn. Use b
 * __[Download](https://github.com/rembound/Arena-Helper/releases)__
 </td>
 </tr>
-
 <tr>
   <td colspan="2">__[Graveyard](https://github.com/RedHatter/Graveyard)__ by [@RedHatter](https://github.com/RedHatter)</td>
 </tr>
@@ -81,7 +66,6 @@ Displays minions that have died this game. Includes specialized views in additio
 * __[Download](https://github.com/RedHatter/Graveyard/releases)__
 </td>
 </tr>
-
 <tr>
   <td colspan="2">__[Battlecry](https://github.com/falconmick/BattleCryPluggin)__ by [@falconmick](https://github.com/falconmick/)</td>
 </tr>
@@ -92,7 +76,6 @@ Displays minions that have died this game. Includes specialized views in additio
 * __[Download](https://github.com/falconmick/BattleCryPluggin/releases/)__
 </td>
 </tr>
-
 <tr>
   <td colspan="2">__[End Game](https://github.com/andburn/hdt-plugin-endgame)__ by [@andburn](https://github.com/andburn)</td>
 </tr>
@@ -104,7 +87,6 @@ Displays minions that have died this game. Includes specialized views in additio
 * __[Download](https://github.com/andburn/hdt-plugin-endgame/releases)__
 </td>
 </tr>
-
 <tr>
   <td colspan="2">__[Stats Converter](https://github.com/andburn/hdt-plugin-statsconverter)__ by [@andburn](https://github.com/andburn)</td>
 </tr>
@@ -116,7 +98,6 @@ Displays minions that have died this game. Includes specialized views in additio
 * __[Download](https://github.com/andburn/hdt-plugin-statsconverter/releases)__
 </td>
 </tr>
-
 <tr>
   <td colspan="2">__[Twitch.tv chat commands (BETA)](https://github.com/azeier/HDT-TwitchPlugin)__ by [@azeier](https://github.com/azeier)</td>
 </tr>
@@ -128,7 +109,6 @@ Displays minions that have died this game. Includes specialized views in additio
 * __[Download](https://github.com/azeier/HDT-TwitchPlugin/releases)__
 </td>
 </tr>
-
 <tr>
   <td colspan="2">__[MetaStats](https://github.com/AdnanC/HDT.Plugins.MetaStats)__ by [@AdnanC](https://github.com/AdnanC)</td>
 </tr>
@@ -139,7 +119,6 @@ Displays minions that have died this game. Includes specialized views in additio
 * __[Download](https://github.com/AdnanC/HDT.Plugins.MetaStats/releases)__
 </td>
 </tr>
-
 <tr>
   <td colspan="2">__[Hearth Arena Uploader](https://github.com/riQQ/Hearth-Arena-Uploader)__ by [@riQQ](https://github.com/riQQ)</td>
 </tr>
@@ -151,7 +130,6 @@ Displays minions that have died this game. Includes specialized views in additio
 * __[Download](https://github.com/riQQ/Hearth-Arena-Uploader/releases)__
 </td>
 </tr>
-
 <tr>
   <td colspan="2">__[Trouble at the Mill](https://github.com/realchriscasey/TroubleAtTheMill/)__ by [@realchriscasey](https://github.com/realchriscasey)</td>
 </tr>
@@ -162,7 +140,6 @@ Displays minions that have died this game. Includes specialized views in additio
 * __[Download](https://github.com/realchriscasey/TroubleAtTheMill/releases)__
 </td>
 </tr>
-
 <tr>
   <td colspan="2">__[Hearthstone Treasury](https://github.com/arkein/Hearthstone-Treasury)__ by [@arkein](https://github.com/arkein)</td>
 </tr>
@@ -185,7 +162,6 @@ Displays minions that have died this game. Includes specialized views in additio
 * __[Download](https://github.com/ericBG/AnyfinCalculator/releases)__
 </td>
 </tr>
-
 <tr>
   <td colspan="2">__[HDTimeManager](https://github.com/ericBG/HDTimeManager)__ by [@ericBG](https://github.com/ericBG)</td>
 </tr>
