@@ -1,13 +1,23 @@
-### How to install Plugins:
-1. Download your chosen plugin below.
+## How to install Plugins:
+ * Download your chosen plugin below.
+
+### Method 1: drag and drop
+
+1. Open Options -> Tracker -> Plugins
+2. Drag the downloaded plugin .**dll** or .**zip** file into the plugins window
+3. restart HDT
+4. 4. Enable the plugin in `Options -> Tracker -> Plugins`. 
+
+### Method 2: Manual
 2. Extract the file(s) into `Hearthstone Deck Tracker/Plugins` or click `Options -> Tracker -> Plugins -> Plugins Folder`. Make sure to keep the structure of the downloaded archive intact.  
 3. (Re-)start HDT.
 4. Enable the plugin in `Options -> Tracker -> Plugins`. 
 5. __If the plugin does not show up in that list, right click the '[PLUGINNAME].dll', go into Properties and click "Unblock" at the bottom.__
 
-The following table is sorted by recent commit date. When editing this page update the ordering if you have time.
-<table>
 
+## Available plugins
+
+<table>
 <tr>
   <td colspan="2">__[Hearthstone-Collection-Tracker](https://github.com/HearthSim/Hearthstone-Collection-Tracker)__ by [@ko-vasilev](https://github.com/ko-vasilev) & maintained by the community</td>
 </tr>
