@@ -107,53 +107,37 @@ As you probably see, visual studio red lines the text and gives you a bunch of e
 If you can do that on your own, great! go on ahead. If that's a slightly daunting task, you can go ahead and copy and paste the following and change the details:
 
 ```c#
-public string Author
-        {
-            get { return "Author name"; }
-        }
+	    public void OnLoad()
+	    {
+		    //when it's loaded upon each restart/turned on by the user
+	    }
 
-        public string ButtonText
-        {
-            get { return "Settings"; }
-        }
+	    public void OnUnload()
+	    {
+		    // handle unloading here. HDT does not literally unload the assembly
+	    }
 
-        public string Description
-        {
-            get { return "example text"; }
-        }
+	    public void OnButtonPress()
+	    {
+		    //when user presses the menu button
+	    }
 
-        public MenuItem MenuItem
-        {
-            get { return null; }
-        }
+	    public void OnUpdate()
+	    {
+		    // called every ~100ms
+	    }
 
-        public string Name
-        {
-            get { return "Plugin Name"; }
-        }
+	    public string Name => "PLUGIN NAME";
 
-        public void OnButtonPress()
-        {
-        }
+	    public string Description => "DESCRIPTION";
 
-        public void OnLoad()
-        {
-            
-        }
+		public string ButtonText => "BUTTON TEXT";
 
-        public void OnUnload()
-        {
-            
-        }
+		public string Author => "AUTHOR";
 
-        public void OnUpdate()
-        {
-        }
+		public Version Version => new Version(0, 0, 1);
 
-        public Version Version
-        {
-            get { return new Version(0, 0, 1); }
-        }
+		public MenuItem MenuItem => null;
 ``` 
 Now it shouldn't throw any errors, but before we go we need to get our two functions, `GameStart and `TurnStart` called when the game starts and when the turn starts.
 
