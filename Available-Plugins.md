@@ -171,9 +171,7 @@ Displays minions that have died this game. Includes specialized views in additio
 * <strong><a href="https://github.com/arkein/Hearthstone-Treasury">Github/Readme</a></strong> <br>
 * <strong><a href="https://github.com/arkein/Hearthstone-Treasury/releases">Download</a></strong> <br>
 </td> 
-</tr></tbody></table><p></p>
-
-<p> <br>
+</tr>
   <strong><a href="https://github.com/ericBG/AnyfinCalculator">AnyfinCalculator</a></strong> by <a href="https://github.com/ericBG">@ericBG</a> <br>
  <br>
  <br>
@@ -195,3 +193,4 @@ Provides a simple to use system to monitor the amount of time you spend on Heart
 * <strong><a href="https://github.com/ericBG/HDTimeManager/releases">Download</a></strong> <br>
  <br>
 </p>
+</tbody></table>
