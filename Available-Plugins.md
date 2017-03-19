@@ -19,7 +19,7 @@
 
 <table>
 <tr>
-  <td colspan="2">__[Hearthstone-Collection-Tracker](https://github.com/HearthSim/Hearthstone-Collection-Tracker)__ by [@ko-vasilev](https://github.com/ko-vasilev) & maintained by the community</td>
+  <td colspan="2">[Hearthstone-Collection-Tracker](https://github.com/HearthSim/Hearthstone-Collection-Tracker) by [@ko-vasilev](https://github.com/ko-vasilev) & maintained by the community</td>
 </tr>
 <tr>
 <td>Allows you to import your Hearthstone collection to Hearthstone Deck Tracker, shows which type of pack will give you the biggest probability of opening missing cards and warns you when you create a deck that contains missing cards.
