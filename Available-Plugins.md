@@ -37,7 +37,7 @@
 <td>Allows you to import your Hearthstone collection to Hearthstone Deck Tracker, shows which type of pack will give you the biggest probability of opening missing cards and warns you when you create a deck that contains missing cards. <br>
 </td> 
   <td> <br>
-* <strong><a href="https://github.com/HearthSim/Hearthstone-Collection-Tracker">Github/Readme</a></strong> <br>
+* <strong><a href="https://github.com/HearthSim/Hearthstone-Collection-Tracker">Readme</a></strong> <br>
 * <strong><a href="https://github.com/HearthSim/Hearthstone-Collection-Tracker/releases/latest">Download</a></strong> <br>
 </td> 
 </tr> 
@@ -49,7 +49,7 @@
 adds voice controls to control what happens in Hearthstone. Please read the <a href="https://github.com/HearthSim/HDT-Voice#requirements-and-download">dependencies</a> if there are problems installing <br>
 </td> 
   <td> <br>
-* <strong><a href="https://github.com/HearthSim/HDT-Voice">Github/Readme</a></strong> <br>
+* <strong><a href="https://github.com/HearthSim/HDT-Voice">Readme</a></strong> <br>
 * <strong><a href="https://github.com/HearthSim/HDT-Voice/releases/latest">Download</a></strong> <br>
 </td> 
 </tr> 
@@ -61,7 +61,7 @@ adds voice controls to control what happens in Hearthstone. Please read the <a h
 Allows exporting the selected deck to online deck websites like HearthPwn. Use by going to the plugins menu at the top. <br>
 </td> 
   <td> <br>
-* <strong><a href="https://github.com/judge2020/Export-To-Web-HDT">Github/Readme</a></strong> <br>
+* <strong><a href="https://github.com/judge2020/Export-To-Web-HDT">Readme</a></strong> <br>
 * <strong><a href="https://github.com/judge2020/Export-To-Web-HDT/releases/latest">Download</a></strong> <br>
 </td> 
 </tr> 
@@ -72,7 +72,7 @@ Allows exporting the selected deck to online deck websites like HearthPwn. Use b
 <td>Tries to visually detect your arena heroes and card choices. Detected cards are displayed alongside the value of the card as specified in ADWCTA’s Arena Tier List. The created deck may be then saved to Hearthstone Deck Tracker. <br>
 </td> 
   <td> <br>
-* <strong><a href="https://github.com/rembound/Arena-Helper">Github/Readme</a></strong> <br>
+* <strong><a href="https://github.com/rembound/Arena-Helper">Readme</a></strong> <br>
 * <strong><a href="https://github.com/rembound/Arena-Helper/releases">Download</a></strong> <br>
 </td> 
 </tr> 
@@ -84,7 +84,7 @@ Allows exporting the selected deck to online deck websites like HearthPwn. Use b
 Displays minions that have died this game. Includes specialized views in addition to a full graveyard: deathrattle minions for N’Zoth decks, resurect chance for Resurect Priest, and Murloc minions with a damage calculator for Anyfin Can Happen. <br>
 </td> 
   <td> <br>
-* <strong><a href="https://github.com/RedHatter/Graveyard">Github/Readme</a></strong> <br>
+* <strong><a href="https://github.com/RedHatter/Graveyard">Readme</a></strong> <br>
 * <strong><a href="https://github.com/RedHatter/Graveyard/releases">Download</a></strong> <br>
 </td> 
 </tr> 
@@ -94,7 +94,7 @@ Displays minions that have died this game. Includes specialized views in additio
 <tr><td>Allows the user to bind sound effects to battlecrys ingame. By default when Mysterious Challenger is played, it will play ‘AND HIS NAME IS JOHN CENA’ after the Challenger says ‘Who am I?’ <br>
 </td> 
   <td> <br>
-* <strong><a href="https://github.com/falconmick/BattleCryPluggin">Github/Readme</a></strong> <br>
+* <strong><a href="https://github.com/falconmick/BattleCryPluggin">Readme</a></strong> <br>
 * <strong><a href="https://github.com/falconmick/BattleCryPluggin/releases/">Download</a></strong> <br>
 </td> 
  
@@ -105,7 +105,7 @@ Displays minions that have died this game. Includes specialized views in additio
 <td>Adds extra functionality to the built-in end of game note window. Including, victory/defeat screenshots and opponent deck archetypes. <br>
 </td> 
   <td> <br>
-* <strong><a href="https://github.com/andburn/hdt-plugin-endgame">Github/Readme</a></strong> <br>
+* <strong><a href="https://github.com/andburn/hdt-plugin-endgame">Readme</a></strong> <br>
 * <strong><a href="https://github.com/andburn/hdt-plugin-endgame/releases">Download</a></strong> <br>
 </td> 
 </tr> 
@@ -116,7 +116,7 @@ Displays minions that have died this game. Includes specialized views in additio
 <td>Import and export game statistics to and from HDT. <br>
 </td> 
   <td> <br>
-* <strong><a href="https://github.com/andburn/hdt-plugin-statsconverter">Github/Readme</a></strong> <br>
+* <strong><a href="https://github.com/andburn/hdt-plugin-statsconverter">Readme</a></strong> <br>
 * <strong><a href="https://github.com/andburn/hdt-plugin-statsconverter/releases">Download</a></strong> <br>
 </td> 
 </tr> 
@@ -127,7 +127,7 @@ Displays minions that have died this game. Includes specialized views in additio
 <td>Allows HDT to respond to commands in your twitch.tv channel. Full list of commands <a href="https://github.com/azeier/HDT-TwitchPlugin/wiki/Commands">here</a>.   (This plugin is intended for streamers, not viewers) <br>
 </td> 
   <td> <br>
-* <strong><a href="https://github.com/azeier/HDT-TwitchPlugin">Github/Readme</a></strong> <br>
+* <strong><a href="https://github.com/azeier/HDT-TwitchPlugin">Readme</a></strong> <br>
 * <strong><a href="https://github.com/azeier/HDT-TwitchPlugin/releases">Download</a></strong> <br>
 </td> 
 </tr> 
@@ -137,7 +137,7 @@ Displays minions that have died this game. Includes specialized views in additio
 <tr> 
 <td>Collecting Hearthstone Game data to get an accurate picture of current Meta.</td> 
   <td> <br>
-* <strong><a href="https://github.com/AdnanC/HDT.Plugins.MetaStats">Github/Readme</a></strong> <br>
+* <strong><a href="https://github.com/AdnanC/HDT.Plugins.MetaStats">Readme</a></strong> <br>
 * <strong><a href="https://github.com/AdnanC/HDT.Plugins.MetaStats/releases">Download</a></strong> <br>
 </td> 
 </tr> 
@@ -148,7 +148,7 @@ Displays minions that have died this game. Includes specialized views in additio
 <td>Allows you to upload Arena runs to Hearth Arena. <br>
 </td> 
   <td> <br>
-* <strong><a href="https://github.com/riQQ/Hearth-Arena-Uploader">Github/Readme</a></strong> <br>
+* <strong><a href="https://github.com/riQQ/Hearth-Arena-Uploader">Readme</a></strong> <br>
 * <strong><a href="https://github.com/riQQ/Hearth-Arena-Uploader/releases">Download</a></strong> <br>
 </td> 
 </tr> 
@@ -158,7 +158,7 @@ Displays minions that have died this game. Includes specialized views in additio
 <tr> 
 <td>Displays the number of draws remaining before each player dies from fatigue</td> 
   <td> <br>
-* <strong><a href="https://github.com/realchriscasey/TroubleAtTheMill/">Github/Readme</a></strong> <br>
+* <strong><a href="https://github.com/realchriscasey/TroubleAtTheMill/">Readme</a></strong> <br>
 * <strong><a href="https://github.com/realchriscasey/TroubleAtTheMill/releases">Download</a></strong> <br>
 </td> 
 </tr> 
@@ -168,7 +168,7 @@ Displays minions that have died this game. Includes specialized views in additio
 <tr> 
 <td>Budget management plugin for Hearthstone Deck Tracker.</td> 
   <td> <br>
-* <strong><a href="https://github.com/arkein/Hearthstone-Treasury">Github/Readme</a></strong> <br>
+* <strong><a href="https://github.com/arkein/Hearthstone-Treasury">Readme</a></strong> <br>
 * <strong><a href="https://github.com/arkein/Hearthstone-Treasury/releases">Download</a></strong> <br>
 </td> 
 </tr></tbody></table>
