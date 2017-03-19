@@ -29,8 +29,7 @@
 
 
 <h2 id="available-plugins">Available plugins</h2>
-
-<p></p><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><table> 
+<table> 
 <tbody><tr> 
   <td colspan="2"><a href="https://github.com/HearthSim/Hearthstone-Collection-Tracker">Hearthstone Collection Tracker</a> by <a href="https://github.com/ko-vasilev">@ko-vasilev</a> &amp; maintained by the community</td> 
 </tr> 
