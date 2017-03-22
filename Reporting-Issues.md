@@ -20,7 +20,9 @@ When asked to provide Hearthstone Deck Tracker log files, use the following step
 
 ### HDT crash logs
 
-- Are there any crash logs in `<HDT directory>\Crash reports` (where `<HDT directory>` is the directory containing `HearthstoneDeckTracker.exe`)? Attach the ones created at the time your issue occured.
+- Are there any crash logs in `<HDT directory>\Crash reports` (where `<HDT directory>` is the directory containing `HearthstoneDeckTracker.exe`)? Attach the ones created at the time your issue occurred.
+
+Note: The directory for an installer-based HDT is at `%appdata%\..\Local\HearthstoneDeckTracker` (paste that in a RUN box (Win+R)) and the folder is `app-x.x.x` (choose the latest version).
 
 ### Windows log files
 
