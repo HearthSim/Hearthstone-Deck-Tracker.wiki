@@ -199,6 +199,18 @@
       </ul>
   </td>
   </tr>
+  <tr>
+    <td colspan="2"><strong><a href="https://github.com/antfu/FaceOnly">FaceOnly</a></strong> by <a href="https://github.com/antfu">@antfu</a></td>
+  </tr>
+  <tr>
+  <td>Covers your opponent's minions so that you can focus on FACE.</td>
+    <td>
+      <ul>
+        <li><a href="https://github.com/antfu/FaceOnly">Github/Readme</a></li>
+        <li><a href="https://github.com/antfu/FaceOnly/releases">Download</a></li>
+      </ul>
+  </td>
+  </tr>
   </tbody>
 </table>
 
