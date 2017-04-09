@@ -112,6 +112,8 @@
 ***
 #### <a name="overlay-hidden"></a>Overlay not visible / hidden behind Hearthstone.
 - Try running HDT as admin.
+- If running as admin doesn't work immediately, rebooting seems to help sometimes.
+- For more information see https://github.com/HearthSim/Hearthstone-Deck-Tracker/issues/3143
 
 ***
 #### <a name="not-working"></a>It's not detecting cards I or my opponent play.
