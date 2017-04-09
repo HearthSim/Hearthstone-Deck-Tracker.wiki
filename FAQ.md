@@ -18,6 +18,7 @@
 * [I'm getting no stats displayed on the deck list screen, even though I have games recorded.](#no-stats)
 
 ### Overlay
+* [Overlay not visible / hidden behind Hearthstone](#overlay-hidden)
 * [It's not detecting cards I or my opponent play.](#not-working)
 * [The overlay is only showing the cards that have been played, what about those left in my deck?](#only-drawn)
 * [How is the probability for my opponent holding a card calculated?](#holdingprobability)
@@ -107,6 +108,10 @@
   - **A possible solution** seems to be to set `%USERPROFILE%\AppData\Local\Blizzard` as an exception in Windows Defender. ([source](https://www.reddit.com/r/hearthstone/comments/3hjxg0/does_anyone_experience_problems_with_windows_10/cuafv6n?context=3))
   - If the previous one is not working there is no way around it, if you want to use HDT. The logging was not intended to be used in this way, so there will most likely never be a fix for it.
   - So the only "fix" your FPS issues (you will no longer be able to use HDT): Close Hearthstone and HDT, then run the "HDTUninstaller.exe" found in the same folder. Click `Hearthstone Logging: REMOVE`. After restarting, your game should be back to normal, but running HDT again will re-enable the logging. 
+
+***
+#### <a name="overlay-hidden"></a>Overlay not visible / hidden behind Hearthstone.
+- Try running HDT as admin.
 
 ***
 #### <a name="not-working"></a>It's not detecting cards I or my opponent play.
