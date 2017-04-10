@@ -5,11 +5,11 @@ Based on [OpenGraph syntax](http://ogp.me/), HDT has support for importing decks
 ## Implementation
 ### Required properties
 - `x-hearthstone:deck`:  Name of the deck, HTML encoding is supported
-- `x-hearthstone:deck:cards`: Comma separated list of CardId,, multiple copies need to be listed separately. E.g. `CARD_ID1, CARD_ID1` for two copies
+- `x-hearthstone:deck:cards`: Comma separated list of CardId, multiple copies need to be listed separately. E.g. `CARD_ID1, CARD_ID1` for two copies
 - `x-hearthstone:deck:hero`: **CardId** of the the hero, **NOT** the class name (HERO_01, not Warrior)
 
 ### Optional properties
-- `x-hearthstone:deck:url`: source url of the deck, HDT stored the pasted url when importing if not provided.
+- `x-hearthstone:deck:url`: source url of the deck, HDT stores the pasted url when importing if not provided.
 
 ### Example
 ```
