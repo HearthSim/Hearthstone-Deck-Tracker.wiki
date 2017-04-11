@@ -1,6 +1,6 @@
 # RFC Importing
 
-*Original discussion: #2769*
+*Original discussion: [#2769](https://github.com/HearthSim/Hearthstone-Deck-Tracker/issues/2769)*
 
 Based on [OpenGraph syntax](http://ogp.me/), HDT has support for importing decks from websites via `<meta>` tags.
 
