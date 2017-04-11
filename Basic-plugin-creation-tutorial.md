@@ -20,7 +20,7 @@ Once the project loads up you will be shown the text editor for your main class,
 
 ![2](http://i.imgur.com/l7zqyFY.png)
 
-When in the add reference form, click browse on the right and then click browse at the bottom of the screen. You will need to locate your Hearthstone Deck Tracker installation directory. 
+When in the add reference form, **first** go to "assemblies" and search for `PresentationFramework` and add it. Then click browse on the right and then click browse at the bottom of the screen. You will need to locate your Hearthstone Deck Tracker installation directory. 
 
 If you used the installer it will be at `C:\Users\`*your user*`\AppData\Local\HearthstoneDeckTracker\app-x.x.x\Hearthstone Deck Tracker.exe`
 
@@ -39,6 +39,7 @@ Go back to your class view that you first saw when the project was created, it s
 at the top, under the existing `using`s, type in 
 
 ```c#
+using System.Windows.Controls;
 using Hearthstone_Deck_Tracker.Hearthstone;
 ```
 
