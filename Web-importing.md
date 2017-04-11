@@ -28,4 +28,4 @@
 ## Adding your website to the list
 If you own a website and want to support HDT importing, please have a look at the [RFC Importing page](https://github.com/HearthSim/Hearthstone-Deck-Tracker/wiki/RFC-Importing---Implementation).
 
-If your favorite Hearthstone website does not support HDT importing, feel free to ask them kindly to have a look at the [RFC importing page](https://github.com/HearthSim/Hearthstone-Deck-Tracker/wiki/RFC-Importing---Implementation).
+If your favorite Hearthstone website does not support HDT importing, feel free to ask them kindly to have a look at the [RFC importing page](https://github.com/HearthSim/Hearthstone-Deck-Tracker/wiki/RFC-Importing-Implementation).
