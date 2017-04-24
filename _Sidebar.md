@@ -9,4 +9,4 @@
   - [__Basic Plugin tutorial__](https://github.com/HearthSim/Hearthstone-Deck-Tracker/wiki/Basic-plugin-creation-tutorial)
 - __Web importing__
   - [__Participating websites__](https://github.com/HearthSim/Hearthstone-Deck-Tracker/wiki/Web-importing)
-  - [__Implementation__](https://github.com/HearthSim/Hearthstone-Deck-Tracker/wiki/RFC-Importing---Implementation)
+  - [__Implementation__](hhttps://github.com/HearthSim/Hearthstone-Deck-Tracker/wiki/RFC-Importing-Implementation)
