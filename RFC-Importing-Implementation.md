@@ -29,6 +29,8 @@ See e.g. www.hearthnews.fr/decks/8081
 
 ### Multiple decks per page
 
+*Currently not support by HDT*
+
 If a page wants to advertise more than one deck, multiple sets of x-hearthstone OG tags can be specified on the page, in order of descending priority. Clients that do not support finding multiple decks at once *should* recognize the first set of tags only.
 
 As per the opengraph spec, when specifying multiple decks, the `deck:hero`, `deck:cards` and `deck:url` properties *must* be specified after their matching `:deck` tag but before the next one. They thus end up looking like multiple blocks of single decks, just like Github does with `og:image`:
