@@ -29,7 +29,7 @@ See e.g. www.hearthnews.fr/decks/8081
 
 ### Multiple decks per page
 
-*Currently not support by HDT*
+*Currently not supported by HDT*
 
 If a page wants to advertise more than one deck, multiple sets of x-hearthstone OG tags can be specified on the page, in order of descending priority. Clients that do not support finding multiple decks at once *should* recognize the first set of tags only.
 
