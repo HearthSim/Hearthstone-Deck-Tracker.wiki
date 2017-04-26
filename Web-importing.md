@@ -9,6 +9,7 @@
 - https://www.hearthnews.fr
 - http://www.vicioussyndicate.com
 - https://www.hearthhead.com
+- https://hearthstonehungary.hu
 
 ## Legacy support
 - https://www.hearthpwn.com
