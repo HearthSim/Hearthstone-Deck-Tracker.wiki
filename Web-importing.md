@@ -1,5 +1,3 @@
-# Web importing
-
 ## Instructions:
 - Copy url of the deck you want to import.
 - Paste url into HDT (`ctrl-v`) or use `IMPORT > FROM WEB`.
