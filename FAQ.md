@@ -16,6 +16,7 @@
 * [How can I add games manually?](#add-game)
 * [Why are my games and/or stats not being displayed/saved?](#games-stats)
 * [I'm getting no stats displayed on the deck list screen, even though I have games recorded.](#no-stats)
+* [How can I reset my stats?](#reset-stats)
 
 ### Overlay
 * [Overlay not visible / hidden behind Hearthstone](#overlay-hidden)
@@ -84,6 +85,11 @@
     - Select `Runs & matches`
     - Select the run you want to add a game to
     - Then click on *ADD GAME*
+
+***
+### <a name="reset-stats"></a>How can I reset my stats?
+- Exit HDT
+- Go to `%AppData%\HearthstoneDeckTracker` and delete `DeckStats.xml` and `DefaultDeckStats.xml`
 
 ***
 #### <a name="tag-filter"></a>Decks I create are not showing up or disappear when I apply a tag.
