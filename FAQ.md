@@ -3,7 +3,7 @@
 * [I've extracted the program's zip file, where is the exe?](#no-exe)
 * [HDT is not starting / crashing at start up. How do I fix this?](#not-starting)
 * [Why is my game so choppy / FPS so low after using HDT?](#performance)
-* [Is HDT available for OSX?](#osx)
+* [Is HDT available for macOS?](#macos)
 * [I can't find the shortcut after installation.](#shortcut)
 * [Problems caused by other programs in combination with HDT](#other-programs)
 
@@ -155,7 +155,7 @@ To fix this try the following:
 [See here](https://github.com/Epix37/Hearthstone-Deck-Tracker/issues/1697#issuecomment-153879995).
 
 ***
-#### <a name="osx"></a>Is HDT available for OSX?
+#### <a name="macos"></a>Is HDT available for macOS?
 There are currently no plans for an OSX version. Check out [HSTracker](https://github.com/bmichotte/HSTracker) by [@bmichotte](https://github.com/bmichotte).
 
 ***
