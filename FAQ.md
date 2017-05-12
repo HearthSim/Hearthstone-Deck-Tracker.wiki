@@ -156,7 +156,7 @@ To fix this try the following:
 
 ***
 #### <a name="macos"></a>Is HDT available for macOS?
-There are currently no plans for an OSX version. Check out [HSTracker](https://github.com/bmichotte/HSTracker) by [@bmichotte](https://github.com/bmichotte).
+There are currently no plans for an macOS version. Check out [HSTracker](https://github.com/bmichotte/HSTracker) by [@bmichotte](https://github.com/bmichotte).
 
 ***
 #### <a name="shortcut"></a>I can't find the shortcut after installation.
