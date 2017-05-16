@@ -34,6 +34,8 @@ OR
 </head>
 ```
 
+The `cards` and `hero` parameters are superceded by the `deckstring` parameter whenever possible. Client implementations SHOULD support both.
+
 
 ### Multiple decks per page
 
