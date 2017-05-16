@@ -12,9 +12,20 @@ Based on [OpenGraph syntax](http://ogp.me/), HDT has support for importing decks
 - `x-hearthstone:deck:url`: source url of the deck, HDT stores the pasted url when importing if not provided.
 
 ### Example
-```
+
+```html
 <head>
+  <meta property="x-hearthstone:deck" content="Patron Warrior"/>
+  <meta property="x-hearthstone:deck:deckstring" content="AAECAR8GxwPJBLsFmQfZB/gIDI0B2AGoArUDhwSSBe0G6wfbCe0JgQr+DAA="/>
+  <meta property="x-hearthstone:deck:url" content="http://www.hearthpwn.com/decks/612030-heroic-crone-1st-attempt"/>
   ...
+</head>
+```
+
+OR
+
+```html
+<head>
   <meta property="x-hearthstone:deck" content="Patron Warrior"/>
   <meta property="x-hearthstone:deck:hero" content="HERO_01"/>
   <meta property="x-hearthstone:deck:cards" content="NEW1_030,NEW1_030,EX1_001,EX1_001,..."/>
@@ -22,7 +33,6 @@ Based on [OpenGraph syntax](http://ogp.me/), HDT has support for importing decks
   ...
 </head>
 ```
-See e.g. www.hearthnews.fr/decks/8081
 
 
 ### Multiple decks per page
