@@ -10,7 +10,6 @@
 ### Decks
 * [What is the difference between an Active and Selected deck?](#active-deck)
 * [Decks I create are not showing up or disappear when I apply a tag.](#tag-filter)
-* [Exporting is not working properly / missing cards.](#exporting)
 
 ### Stats
 * [How can I add games manually?](#add-game)
@@ -132,23 +131,6 @@ To fix this try the following:
   - Unblock Hearthstone in your antivirus programs
   - Exit Hearthstone, delete `%LOCALAPPDATA%\Blizzard\Hearthstone`, start HDT and then start Hearthstone again
 - If you are using the same Hearthstone installation since beta, try reinstalling Hearthstone ([see here](https://github.com/HearthSim/Hearthstone-Deck-Tracker/issues/2594))
-
-***
-#### <a name="exporting"></a>Exporting is not working properly / missing cards.
-* If __about half the cards are missing__ every time:
-  * This is a windows 8 (and above?) touchscreen issue, where the search box jumps around:
-  * ![searchbox](https://cloud.githubusercontent.com/assets/8322638/4337749/6776e8a6-4012-11e4-9219-a66306ca85cf.jpg)
-  * To fix this: Find hearthstone.exe in C:\Program Files (x86), right click, and select Properties. Then go to the Compatibility tab. Check the box for "Run this program in compatability mode for" and select Windows 7. Then restart Hearthstone.
-* If the __first few cards are missing__ most of the time or it gets stuck on the 0-mana filter:
-  * Go to `options > tracker > exporting` (enable `advanced options` at the bottom) and set `Wait 0 seconds before starting` to at least `1`.
-  * In addition to that you may want to try lowering the speed.
-* If __a few random cards are missing__ most of the time:
-  * Go to `options > tracker > exporting` (enable `advanced options` at the bottom) and lower the speed setting.
-* If it just keeps clicking "Deck Helper" check the in-game settings and make sure a resolution is selected.
-* If none of those apply/help:
-  * Make sure a explicit resolution is set in Hearthstone.
-  * Try running HDT as administrator.
-  * Try restarting Hearthstone.
 
 ***
 #### <a name="holdingprobability"></a>How is the probability for my opponent holding a card calculated?
