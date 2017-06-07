@@ -211,6 +211,20 @@
       </ul>
   </td>
   </tr>
+<tr>
+    <td colspan="2"><strong><a href="https://github.com/z33154/hearthstone-autosquelch">AutoSquelch</a></strong> by <a href="https://github.com/ko-vasilev">@ko-vasilev</a> &amp; maintained by <a href="https://github.com/z33154">@z33154</a></td>
+  </tr>
+  <tr>
+  <td>
+  autosquelch those noisy opponents, BM emotes are a thing of the past!
+  </td>
+    <td>
+      <ul>
+        <li><a href="https://github.com/z33154/hearthstone-autosquelch">Github/Readme</a></li>
+        <li><a href="https://github.com/z33154/hearthstone-autosquelch/releases/latest">Download</a></li>
+      </ul>
+  </td>
+  </tr>
   </tbody>
 </table>
 
