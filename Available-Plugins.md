@@ -225,6 +225,23 @@
       </ul>
   </td>
   </tr>
+
+<tr>
+    <td colspan="2"><strong><a href="https://github.com/CLJunge/Spawn.HDT">Dust Utility</a></strong> by <a href="https://github.com/CLJunge">@BlackHalo</a></td>
+  </tr>
+  <tr>
+  <td>
+  Search through your collection for cards that you don't use in any deck in order to disenchant them.
+  </td>
+    <td>
+      <ul>
+        <li><a href="https://github.com/CLJunge/Spawn.HDT">Github/Readme</a></li>
+        <li><a href="https://github.com/CLJunge/Spawn.HDT/releases/latest">Download</a></li>
+      </ul>
+  </td>
+  </tr>
+
+
   </tbody>
 </table>
 
