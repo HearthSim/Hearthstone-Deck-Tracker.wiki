@@ -241,6 +241,21 @@
   </td>
   </tr>
 
+<tr>
+    <td colspan="2"><strong><a href="https://github.com/MGK82/PackTracker">Pack Tracker</a></strong> by <a href="https://github.com/MGK82">@MGK82</a> aka DBqFetti</td>
+  </tr>
+  <tr>
+  <td>
+    Pack Trackeris a plugin that allows you to keep an eye on every pack you open. This allows you to see how many cards of different rarities have dropped over time and also enables you to estimate when your next Epic or Legendary is coming!
+  </td>
+    <td>
+      <ul>
+        <li><a href="https://github.com/MGK82/PackTracker#readme">Github/Readme</a></li>
+        <li><a href="https://github.com/MGK82/PackTracker/releases/latest">Download</a></li>
+      </ul>
+  </td>
+</tr>
+
 
   </tbody>
 </table>
