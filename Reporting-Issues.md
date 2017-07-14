@@ -10,6 +10,8 @@ When asked to provide Hearthstone Deck Tracker log files, use the following step
 
 ![HDT Options](http://i.imgur.com/lUkaWnI.png)
 
+- Enable *Advanced options* at the bottom of the settings menu
+
 - Click *Settings* then *Open Data Folder*
 
 ![HDT Data Folder](http://i.imgur.com/rS7O8Ab.png)
