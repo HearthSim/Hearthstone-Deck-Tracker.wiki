@@ -1,16 +1,20 @@
 ## Pre-write 
 
-To write Hearthstone Deck Tracker plugins it is advised to learn C#, the Windows .net framework programming language. The IDE that is advised to be used is Visual Studio Community 2015. C# is often said to be the easiest and most powerful language for beginners because of the power of Visual Studio as well as it being similar in syntax to scripting languages such as python.
+To write Hearthstone Deck Tracker plugins it is advised to learn C#, the Windows .net framework programming language. The IDE that is advised to be used is Visual Studio Community 2017. C# is often said to be the easiest and most powerful language for beginners because of the power of Visual Studio as well as it being similar in syntax to scripting languages such as python.
 
 ## Getting started:
 
- If you haven't already, download Visual Studio. The community version is free to all and can be found [here](https://www.visualstudio.com/vs/). The baseline install is all we need here.
+ If you haven't already, download Visual Studio. The community version is free to all and can be found [here](https://www.visualstudio.com/vs/).
 
-If you are still a little uncomfortable with the language or Visual Studio, you may want to try [resharper](https://www.jetbrains.com/resharper/), which is an extension to VS which aims to increase the ease of creating C# projects. It's a 30 day free trial, and if you're a student you can get a license for a year and beyond. I will be using it in this tutorial however your experience will not be much different.
+When installing make sure to check:
+
+![net](https://i.imgur.com/i4qnXxx.png)
+
+If you are still a little uncomfortable with the language or Visual Studio, you may want to try [resharper](https://www.jetbrains.com/resharper/), which is an extension to VS which aims to increase the ease of creating C# projects. It's a 30-day free trial, and if you're a student you can get a license for a year and beyond. I will be using it in this tutorial, however, your experience will not be much different.
 
 ### 1. Create a new project
 
-Open Visual studio, go to **File -> new -> project**. From here go to **Templates -> Visual C#** and find the class library in the center form. At the bottom of the window create a project name and where to create your project, anywhere is fine. Create the project.
+Open Visual Studio, go to **File -> new -> project**. From here go to **Templates -> Visual C#** and find the class library in the center form. At the bottom of the window create a project name and where to create your project, anywhere is fine. Create the project.
 
 ![1](http://i.imgur.com/uyGmDlP.png)
 
