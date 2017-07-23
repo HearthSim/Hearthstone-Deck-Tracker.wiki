@@ -134,7 +134,7 @@ To fix this try the following:
 
 ***
 #### <a name="holdingprobability"></a>How is the probability for my opponent holding a card calculated?
-[See here](https://github.com/Epix37/Hearthstone-Deck-Tracker/issues/1697#issuecomment-153879995).
+The probability of your opponent having a particular card in their hand next turn is based solely on the number of cards left in their deck and already in their hand. [See here](https://github.com/Epix37/Hearthstone-Deck-Tracker/issues/1697#issuecomment-153879995).
 
 ***
 #### <a name="macos"></a>Is HDT available for macOS?
