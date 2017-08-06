@@ -227,7 +227,7 @@
   </tr>
 
 <tr>
-    <td colspan="2"><strong><a href="https://github.com/CLJunge/Spawn.HDT">Dust Utility</a></strong> by <a href="https://github.com/CLJunge">@BlackHalo</a></td>
+    <td colspan="2"><strong><a href="https://github.com/CLJunge/Spawn.HDT">Dust Utility</a></strong> by <a href="https://github.com/CLJunge">@CLJunge</a></td>
   </tr>
   <tr>
   <td>
