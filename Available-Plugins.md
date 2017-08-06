@@ -231,7 +231,7 @@
   </tr>
   <tr>
   <td>
-  Search through your collection for cards that aren't being used in any deck in order to disenchant them.
+  Search through your collection for cards that aren't being used in any deck in order to see which can be disenchanted.
   </td>
     <td>
       <ul>
