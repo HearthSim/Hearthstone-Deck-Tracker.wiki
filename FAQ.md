@@ -39,6 +39,10 @@
 - Crashes
   - RadeonPro (see [here](https://github.com/HearthSim/Hearthstone-Deck-Tracker/issues/2932))
   - Raptr / AMD Gaming Evolved (see [here](https://github.com/HearthSim/Hearthstone-Deck-Tracker/issues/2822))
+- Impaired functionality
+  - HearthArena Companion - Overwolf
+    - Overlay doesn't show up
+    - Overlay doesn't track cards
 
 #### <a name="no-exe"></a>I've extracted the program's zip file, where is the exe?
 - You have probably downloaded the program source code accidentally. Get the [latest release here](https://hsdecktracker.net/download/) (or get the [old, portable installer here](https://github.com/HearthSim/Hearthstone-Deck-Tracker/releases/latest)).
