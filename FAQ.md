@@ -127,7 +127,7 @@
 ***
 #### <a name="not-working"></a>It's not detecting cards I or my opponent play.
 To fix this try the following:
-- Restart Hearthstone.
+- Restart Hearthstone and HDT. 
 - If the problem persists: See **[here](https://github.com/Epix37/Hearthstone-Deck-Tracker/wiki/Setting-up-the-log.config)** on how to manually set up the log.config.
 - Problem still persists: Make sure the Hearthstone path is set correctly. `options > tracker > settings > set hearthstone path` (There were user reports of this not working, to manually do this: Close HDT, go to `%AppData%/HearthstoneDeckTracker` (Win+R, paste), open the `config.xml` with any texteditor and look for `<HearthstoneDirectory>...</HearthstoneDirectory>`. Set this to the correct path.
   - The correct path is the one used in the Battle.net app options (`Battle.net icon > Settings > Game Install/Update > Game Installation > Hearthstone`)
