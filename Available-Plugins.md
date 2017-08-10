@@ -246,7 +246,7 @@
   </tr>
   <tr>
   <td>
-    Pack Trackeris a plugin that allows you to keep an eye on every pack you open. This allows you to see how many cards of different rarities have dropped over time and also enables you to estimate when your next Epic or Legendary is coming!
+    Pack Tracker is a plugin that allows you to keep an eye on every pack you open. This allows you to see how many cards of different rarities have dropped over time and also enables you to estimate when your next Epic or Legendary is coming!
   </td>
     <td>
       <ul>
