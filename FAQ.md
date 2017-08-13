@@ -23,6 +23,8 @@
 * [The overlay is only showing the cards that have been played, what about those left in my deck?](#only-drawn)
 * [How is the probability for my opponent holding a card calculated?](#holdingprobability)
 
+### Plugins
+* [Installed plugins don't show up in the list](#plugins-not-working)
 
 ***
 #### <a name="blizzard"></a>Is Blizzard okay with this?
@@ -157,3 +159,7 @@ Alternatively, press `WINDOWS + R` and enter:
 ```
 C:\Users\<User>\AppData\Local\HearthstoneDeckTracker\Update.exe --createShortcut="HearthstoneDeckTracker.exe" --shortcut-locations="Desktop"
 ```
+
+***
+#### <a name="plugins-not-working"></a>Installed plugins don't show up in the list
+- Make sure the downloaded archive contains dll files. If it doesn't, you probably downloaded the source code. Use the release tab of a github project to download the correct files.
