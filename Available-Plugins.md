@@ -111,11 +111,12 @@
       </ul>
   </td>
 
-  </tr><tr>
+  </tr>
+  <tr>
     <td colspan="2"><strong><a href="https://github.com/andburn/hdt-plugin-endgame">End Game</a></strong> by <a href="https://github.com/andburn">@andburn</a></td>
   </tr>
   <tr>
-  <td>Adds extra functionality to the built-in end of game note window. Including, victory/defeat screenshots and opponent deck archetypes.
+  <td>Helps keep track of your opponents deck types after a game.
   </td>
     <td>
       <ul>
@@ -252,6 +253,18 @@
       <ul>
         <li><a href="https://github.com/MGK82/PackTracker#readme">Github/Readme</a></li>
         <li><a href="https://github.com/MGK82/PackTracker/releases/latest">Download</a></li>
+      </ul>
+  </td>
+</tr>
+<tr>
+    <td colspan="2"><strong><a href="https://github.com/andburn/hdt-plugin-victoryshot">Victory Shot</a></strong> by <a href="https://github.com/andburn">@andburn</a></td>
+  </tr>
+  <tr>
+  <td>For those wanting to take a screenshot of the victory/defeat screen at the end of a match.</td>
+    <td>
+      <ul>
+        <li><a href="https://github.com/andburn/hdt-plugin-victoryshot">Github/Readme</a></li>
+        <li><a href="https://github.com/andburn/hdt-plugin-victoryshot/releases">Download</a></li>
       </ul>
   </td>
 </tr>
