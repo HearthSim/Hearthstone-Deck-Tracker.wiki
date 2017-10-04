@@ -9,18 +9,18 @@
 
 ### Required handling for turning off plugins
 
-* If you manually hook into stuff, such as non-game event stuff, please handle not executing code when the plugin is disabled.
+* If you manually hook into non-HDT events, please handle not executing code when the plugin is disabled.
 * an easy way to implement this is a global `bool` variable that is turned `false` with the OnUnload function and requiring that variable to be true when executing code.
 
 ---
 
 ## Including dependencies
 
-In your project you may have other dependencies. To properly handle them:
+In your project, you may have other dependencies. To properly handle them:
 
-* **MahApps.Metro**: If you end up using this, **make sure** you use V1.1.2. The latest version may be incompatible with the one HDT uses (1.1.2)
-* If you include any dependencies that HDT already uses, **DO NOT** include them with your plugin. This includes MahApps.metro (see [here](https://github.com/HearthSim/Hearthstone-Deck-Tracker/blob/master/Hearthstone%20Deck%20Tracker/packages.config))
-* **When distributing your app**: distribute in the form of a ZIP file. HDT will load these as well as your plugin.
+* **MahApps.Metro**: If you're using this, it's recommended to use v1.5.0 for HDT compatibility.
+* If you include any dependencies that HDT already uses, **DO NOT** include them with your plugin. This includes MahApps.metro (see [here](https://github.com/HearthSim/Hearthstone-Deck-Tracker/blob/master/Hearthstone%20Deck%20Tracker/packages.config) for a list)
+* **When distributing your app**: Distribute in the form of a ZIP file. HDT will load these as well as your plugin.
 
 ---
 
