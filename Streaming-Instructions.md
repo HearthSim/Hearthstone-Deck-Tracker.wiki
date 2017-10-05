@@ -20,9 +20,8 @@ The options menu related to streaming can be found under **`options (advanced) >
 3. Rightclick the `HDT Overlay` source you just added and select `Filters`.
 4. Add a new `Chroma Key` filter.
 5. Set the `Key Color Type` to `Magenta` (default background color set above), `Similarity` to `350`, `Smoothness` to `80` and `Key Color Spill Reduction` to `1`. You may have to adjust these values a bit.
-6. Close the Filter window, adjust the overlay size withinin the composition view and start streaming!
-
-> Disable `Capture Cursor` within the settings of your Hearthstone source. Not doing so will cause the cursor to show up beneath the overlay.
+6. Disable `Capture Cursor` within the settings of your Hearthstone source. Not doing so will cause the cursor to show up beneath the overlay.
+7. Close the Filter window, adjust the overlay size withinin the composition view and start streaming!
 
 #### XSplit Broadcaster
 1. Start XPlit Broadcaster
@@ -35,13 +34,11 @@ The options menu related to streaming can be found under **`options (advanced) >
 5. Adjust the second slider until you get the best result.
 6. Adjust the overlay size within the composition view and start streaming!
 
-> Disable `Show Mouse` within the settings of your HearthStone source. Not doing so will cause the cursor to show up beneath the overlay.
+> The HearthStone window contents pass through the overlay source automatically. It should not be necessary to setup a separate source for HearthStone underneath the overlay.
 
 ## Notes
 
 * We are not streamers, these instructions are to the best of our knowledge. It is very possible better or easier ways exist. If you know of either (or want to add instructions for other software) feel free to edit this page.
-
-* The HearthStone window contents will pass through the overlay window. It's not (always) necessary to have a separate HearthStone source underneath the capturable overlay source.
 
 * It's possible the HearthStone game window contains a solid magenta color, caused by the overlay. Clicking within the game window once removes that color.
 
