@@ -37,6 +37,7 @@
 - Try reinstalling / repairing your .NET Framework installation
 - Try reinstalling / updating your graphics card driver
 - Is there a log entry in the windows event viewer (Windows start menu > control panel > management tool > event viewer > windows log > application)
+- See [Problems caused by other programs in combination with HDT](#other-programs)
 
 #### <a name="other-programs"></a>Problems caused by other programs in combination with HDT
 - Crashes
