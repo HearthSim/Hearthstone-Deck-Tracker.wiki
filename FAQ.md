@@ -35,6 +35,7 @@
 - Do you have Windows Vista or higher and .NET Framework 4.5 or higher?
 - Have you extracted all the files? Don't start HDT from a zipped folder.
 - Try reinstalling / repairing your .NET Framework installation
+- Try reinstalling / updating your graphics card driver
 - Is there a log entry in the windows event viewer (Windows start menu > control panel > management tool > event viewer > windows log > application)
 
 #### <a name="other-programs"></a>Problems caused by other programs in combination with HDT
