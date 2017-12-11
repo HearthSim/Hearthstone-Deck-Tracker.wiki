@@ -6,6 +6,7 @@
 * [Is HDT available for macOS?](#macos)
 * [I can't find the shortcut after installation.](#shortcut)
 * [Problems caused by other programs in combination with HDT](#other-programs)
+* [The main window doesn't show up, but the overlay is working](#main-window)
 
 ### Decks
 * [What is the difference between an Active and Selected deck?](#active-deck)
@@ -165,3 +166,9 @@ C:\Users\<User>\AppData\Local\HearthstoneDeckTracker\Update.exe --createShortcut
 ***
 #### <a name="plugins-not-working"></a>Installed plugins don't show up in the list
 - Make sure the downloaded archive contains dll files. If it doesn't, you probably downloaded the source code. Use the release tab of a github project to download the correct files.
+
+
+***
+#### <a name="main-window"></a>The main window doesn't show up, but the overlay is working
+- Right click the HDT icon in the system tray (bottom right of the windows task bar) and click `Show`
+- Open the file `%appdata%\HearthstoneDeckTracker\config.xml` with a text editor and check the elements `TrackerWindowLeft` and `TrackerWindowTop`. If they are big or negative, close HDT, set them to zero and start again.
