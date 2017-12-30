@@ -45,6 +45,7 @@
   - RadeonPro (see [here](https://github.com/HearthSim/Hearthstone-Deck-Tracker/issues/2932))
   - Raptr / AMD Gaming Evolved (see [here](https://github.com/HearthSim/Hearthstone-Deck-Tracker/issues/2822))
   - MSI Afterburner (see [here](https://github.com/HearthSim/Hearthstone-Deck-Tracker/issues/2676))
+  - RivaTuner
 - Impaired functionality
   - HearthArena Companion - Overwolf
     - Overlay doesn't show up
