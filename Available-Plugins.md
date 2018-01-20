@@ -274,7 +274,7 @@
   </tr>
   <tr>
   <td>
-  Restores the Hearthstone Deck Tracker configuration after each HDT update to preserve all plugin settings.
+  Restores the Hearthstone Deck Tracker configuration after each HDT update to preserve all settings of plugins that don't use their own config file.
   </td>
     <td>
       <ul>
