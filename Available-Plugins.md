@@ -269,6 +269,21 @@
   </td>
 </tr>
 
+<tr>
+    <td colspan="2"><strong><a href="https://github.com/CLJunge/Spawn.HDT.HDTConfig">HDT Config</a></strong> by <a href="https://github.com/CLJunge">@CLJunge</a></td>
+  </tr>
+  <tr>
+  <td>
+  Restores the Hearthstone Deck Tracker configuration after each HDT update to preserve all plugin settings.
+  </td>
+    <td>
+      <ul>
+        <li><a href="https://github.com/CLJunge/Spawn.HDT.HDTConfig">Github/Readme</a></li>
+        <li><a href="https://github.com/CLJunge/Spawn.HDT.HDTConfig/releases/latest">Download</a></li>
+      </ul>
+  </td>
+  </tr>
+
   </tbody>
 </table>
 
