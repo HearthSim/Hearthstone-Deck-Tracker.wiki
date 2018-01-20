@@ -278,8 +278,8 @@
   </td>
     <td>
       <ul>
-        <li><a href="https://github.com/CLJunge/Spawn.HDT.DustUtility">Github/Readme</a></li>
-        <li><a href="https://github.com/CLJunge/Spawn.HDT.DustUtility/releases/latest">Download</a></li>
+        <li><a href="https://github.com/CLJunge/Spawn.HDT.HDTConfig">Github/Readme</a></li>
+        <li><a href="https://github.com/CLJunge/Spawn.HDT.HDTConfig/releases/latest">Download</a></li>
       </ul>
   </td>
   </tr>
