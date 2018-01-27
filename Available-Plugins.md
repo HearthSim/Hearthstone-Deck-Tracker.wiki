@@ -213,7 +213,7 @@
   </td>
   </tr>
 <tr>
-    <td colspan="2"><strong><a href="https://github.com/z33154/hearthstone-autosquelch">AutoSquelch</a></strong> by <a href="https://github.com/ko-vasilev">@ko-vasilev</a> &amp; maintained by <a href="https://github.com/z33154">@z33154</a></td>
+    <td colspan="2"><strong><a href="https://github.com/ko-vasilev/hearthstone-autosquelch">AutoSquelch</a></strong> by <a href="https://github.com/ko-vasilev">@ko-vasilev</a> &amp; maintained by <a href="https://github.com/z33154">@z33154</a></td>
   </tr>
   <tr>
   <td>
@@ -221,8 +221,8 @@
   </td>
     <td>
       <ul>
-        <li><a href="https://github.com/z33154/hearthstone-autosquelch">Github/Readme</a></li>
-        <li><a href="https://github.com/z33154/hearthstone-autosquelch/releases/latest">Download</a></li>
+        <li><a href="https://github.com/ko-vasilev/hearthstone-autosquelch">Github/Readme</a></li>
+        <li><a href="https://github.com/ko-vasilev/hearthstone-autosquelch/releases/latest">Download</a></li>
       </ul>
   </td>
   </tr>
