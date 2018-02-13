@@ -113,6 +113,7 @@
 - Make sure you are not filtering out stats, for example if *Mode* is set to *Ranked* all Arena decks show *No Stats*.
 
  ![Imgur](http://i.imgur.com/dtkVP1R.png)
+- See also [Decks I create are not showing up or disappear when I apply a tag.](#tag-filter)
 
 ***
 #### <a name="performance"></a>Why is my game so choppy / FPS so low after using HDT?
