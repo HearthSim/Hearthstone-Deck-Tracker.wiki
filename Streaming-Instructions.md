@@ -36,9 +36,12 @@ The options menu related to streaming can be found under **`options (advanced) >
 
 > The HearthStone window contents pass through the overlay source automatically. It should not be necessary to setup a separate source for HearthStone underneath the overlay.
 
-## Notes
+### Notes
 
 * We are not streamers, these instructions are to the best of our knowledge. It is very possible better or easier ways exist. If you know of either (or want to add instructions for other software) feel free to edit this page.
 
 * It's possible the HearthStone game window contains a solid magenta color, caused by the overlay. Clicking within the game window once removes that color.
 
+## Twitch Extension Setup
+
+Please see [Setup guide here](https://hsdecktracker.net/twitch/setup/).
