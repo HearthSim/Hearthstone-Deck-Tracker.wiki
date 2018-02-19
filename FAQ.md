@@ -27,6 +27,9 @@
 ### Plugins
 * [Installed plugins don't show up in the list](#plugins-not-working)
 
+### HSReplay.net
+* [How do I claim my HSReplay.net account?](#claim-account)
+
 ***
 #### <a name="blizzard"></a>Is Blizzard okay with this?
 - [any app that duplicates what you can do with a pencil and paper already is fine.](https://twitter.com/bdbrode/status/511151446038179840) -Ben Brode
@@ -175,3 +178,12 @@ C:\Users\<User>\AppData\Local\HearthstoneDeckTracker\Update.exe --createShortcut
 #### <a name="main-window"></a>The main window doesn't show up, but the overlay is working
 - Right click the HDT icon in the system tray (bottom right of the windows task bar) and click `Show`
 - Open the file `%appdata%\HearthstoneDeckTracker\config.xml` with a text editor and check the elements `TrackerWindowLeft` and `TrackerWindowTop`. If they are big or negative, close HDT, set them to zero and start again.
+
+
+***
+#### <a name="claim-account"></a>How do I claim my HSReplay.net account?
+
+- Open the "Replays" menu, then click "Claim Account"
+- Alternatively, go in Options -> Replays -> Claim Account
+
+![Claim HSReplay.net account ](https://hsreplay.net/static/images/claim-account.1f62e1fc87d9.png)
