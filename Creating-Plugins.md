@@ -34,7 +34,7 @@ If you want to set the build path directly to HDT/Plugins(/YourPlugin), make sur
 ### Basics: API
 * `API.GameEvents`: All sorts of draw, play, game start/end events.
 * `API.DeckManagerEvents`: Events related to deck creation, deletion, etc. 
-* These will be more added over time.
+* More will be added over time.
 
 ### Basics: Where to start
 * Depends on what you are looking to do I guess, but none the less:
