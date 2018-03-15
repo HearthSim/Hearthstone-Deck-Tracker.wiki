@@ -41,6 +41,7 @@ If you want to set the build path directly to HDT/Plugins(/YourPlugin), make sur
 * Most of the information you need you will be able to get from the `Hearthstone.Game` class.
 * `Hearthstone.Game.Entities` has information about everything in a game, from card locations (hand, board) to health and what card a card was last affected by. You may want to have a look at `Enums.Hearthstone.GAME_TAG`for this.
 * The Debug Window: access via `options > tracker > logging > debugwindow` (you may have to enable `show log` in `options > tracker > settings`). This window displays the properties of `Game` and contents of `Game.Entities` live.
+** The Advanced Options Checkbox (located in the lower Left corner) must be checked in-order to see the logging options
 
 ### Basics: Example
 * A simple plugin to help you get started is available [here](https://github.com/andburn/hdt-plugin-example). It shows the names of the cards in the players hand in the center of the overlay.
