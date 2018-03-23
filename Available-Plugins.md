@@ -32,19 +32,6 @@
 <table>
   <tbody>
   <tr>
-    <td colspan="2"><strong><a href="https://github.com/HearthSim/Hearthstone-Collection-Tracker">Hearthstone Collection Tracker</a></strong> by <a href="https://github.com/ko-vasilev">@ko-vasilev</a> &amp; maintained by the community</td>
-  </tr>
-  <tr>
-  <td>Allows you to import your Hearthstone collection to Hearthstone Deck Tracker, shows which type of pack will give you the biggest probability of opening missing cards and warns you when you create a deck that contains missing cards.
-  </td>
-    <td>
-      <ul>
-        <li><a href="https://github.com/HearthSim/Hearthstone-Collection-Tracker">Github/Readme</a></li>
-        <li><a href="https://github.com/HearthSim/Hearthstone-Collection-Tracker/releases/latest">Download</a></li>
-      </ul>
-  </td>
-  </tr>
-  <tr>
     <td colspan="2"><strong><a href="https://github.com/HearthSim/HDT-Voice">HDT voice control</a></strong> by <a href="https://github.com/topher-au">@topher-au</a> &amp; maintained by the community</td>
   </tr>
   <tr>
@@ -55,20 +42,6 @@
       <ul>
         <li><a href="https://github.com/HearthSim/HDT-Voice">Github/Readme</a></li>
         <li><a href="https://github.com/HearthSim/HDT-Voice/releases/latest">Download</a></li>
-      </ul>
-  </td>
-  </tr>
-  <tr>
-    <td colspan="2"><strong><a href="https://github.com/judge2020/Export-To-Web-HDT">Export to web</a></strong> by <a href="https://github.com/judge2020">@judge2020</a></td>
-  </tr>
-  <tr>
-  <td>
-  Allows exporting the selected deck to online deck websites like HearthPwn. Use by going to the plugins menu at the top.
-  </td>
-    <td>
-      <ul>
-        <li><a href="https://github.com/judge2020/Export-To-Web-HDT">Github/Readme</a></li>
-        <li><a href="https://github.com/judge2020/Export-To-Web-HDT/releases/latest">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -283,7 +256,39 @@
       </ul>
   </td>
   </tr>
-
   </tbody>
 </table>
 
+#### Outdated plugins
+
+The following plugins have been replaced by native functionality in HDT or Hearthstone, but you can still use them!
+
+<table>
+  <tr>
+    <td colspan="2"><strong><a href="https://github.com/HearthSim/Hearthstone-Collection-Tracker">Hearthstone Collection Tracker</a></strong> by <a href="https://github.com/ko-vasilev">@ko-vasilev</a> &amp; maintained by the community</td>
+  </tr>
+  <tr>
+  <td>Allows you to import your Hearthstone collection to Hearthstone Deck Tracker, shows which type of pack will give you the biggest probability of opening missing cards and warns you when you create a deck that contains missing cards. *(Collection tracking is now available on https://hsreplay.net)*
+  </td>
+    <td>
+      <ul>
+        <li><a href="https://github.com/HearthSim/Hearthstone-Collection-Tracker">Github/Readme</a></li>
+        <li><a href="https://github.com/HearthSim/Hearthstone-Collection-Tracker/releases/latest">Download</a></li>
+      </ul>
+  </td>
+  </tr>
+  <tr>
+    <td colspan="2"><strong><a href="https://github.com/judge2020/Export-To-Web-HDT">Export to web</a></strong> by <a href="https://github.com/judge2020">@judge2020</a></td>
+  </tr>
+  <tr>
+  <td>
+  Allows exporting the selected deck to online deck websites like HearthPwn. Use by going to the plugins menu at the top. *(Replaced by deckstring imports)*
+  </td>
+    <td>
+      <ul>
+        <li><a href="https://github.com/judge2020/Export-To-Web-HDT">Github/Readme</a></li>
+        <li><a href="https://github.com/judge2020/Export-To-Web-HDT/releases/latest">Download</a></li>
+      </ul>
+  </td>
+  </tr>
+</table>
