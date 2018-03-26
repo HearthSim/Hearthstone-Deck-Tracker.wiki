@@ -10,13 +10,14 @@ When installing make sure to check:
 
 ![net](https://i.imgur.com/i4qnXxx.png)
 
-If you are still a little uncomfortable with the language or Visual Studio, you may want to try [resharper](https://www.jetbrains.com/resharper/), which is an extension to VS which aims to increase the ease of creating C# projects. It's a 30-day free trial, and if you're a student you can get a license for a year and beyond. I will be using it in this tutorial, however, your experience will not be much different.
+<!-- (Commented out as it's pretty irrelevant) If you are still a little uncomfortable with the language or Visual Studio, you may want to try [resharper](https://www.jetbrains.com/resharper/), which is an extension to VS which aims to increase the ease of creating C# projects. It's a 30-day free trial, and if you're a student you can get a license for a year and beyond. I will be using it in this tutorial, however, your experience will not be much different.
+-->
 
 ### 1. Create a new project
 
-Open Visual Studio, go to **File -> new -> project**. From here go to **Templates -> Visual C#** and find the class library in the center form. At the bottom of the window create a project name and where to create your project, anywhere is fine. Create the project.
+Open Visual Studio, go to **File -> new -> project**. From here go to **Templates -> Visual C#** and find `Class Library (.NET Framework)`. At the bottom of the window choose your project name and where to store the files then create the project.
 
-![1](http://i.imgur.com/uyGmDlP.png)
+![1](https://judge.sh/V4VEkwhE.png)
 
 ### 2. Referencing Hearthstone Deck Tracker within your project
 
@@ -26,7 +27,9 @@ Once the project loads up you will be shown the text editor for your main class,
 
 When in the add reference form, **first** go to "assemblies" and search for `PresentationFramework` and add it. Then click browse on the right and then click browse at the bottom of the screen. You will need to locate your Hearthstone Deck Tracker installation directory. 
 
-If you used the installer it will be at `C:\Users\`*your user*`\AppData\Local\HearthstoneDeckTracker\app-x.x.x\Hearthstone Deck Tracker.exe`
+If you used the installer, you can locate the exe by typing `%localappdata%\HearthstoneDeckTracker` in the address bar, clicking the latest `app-1.x.x` folder and selecting `HearthstoneDeckTracker.exe`.
+
+![3](https://judge.sh/SrYTDP54.png)
 
 When you locate that and open it in Visual Studio, make sure to checkmark it so it's added as a reference.
 
@@ -64,7 +67,7 @@ using Hearthstone_Deck_Tracker.LogReader;
 
 Before we get to implementing this, let's create a dummy function so we can reference it later.
 
-If you haven't already made some changes, your class file should look something like (with the different namespace name) 
+If you haven't already made some changes, your class file should look something like this (with a different namespace) 
 
 ```c#
 ...
@@ -78,7 +81,7 @@ namespace HDT_Plugin_example
 }
 
 ```
-inside the two brackets that are under `Class1`, create  internal static void functions `GameStart` and `TurnStart` TurnStart having ActivePlayer property), it should look like this in the end: 
+create the functions `GameStart()` and `TurnStart(ActivePlayer x)` in your class
 
 ```c#
 public class Class1
@@ -99,7 +102,7 @@ To allow HDT to use, find, and display your plugin in the Plugins section of the
 You can do this in one of two ways, creating another class file, or simply creating another class within your already-existing class file. I will only be covering using the same class file, for simplicity sake.
 
 
-To create another class within, under the first close bracket for `Class1` start typing out: (replace Chass1Plugin with the name you want to give it)
+To create another class within, under the first close bracket for `Class1` start typing out: (replace Class1Plugin with the name you want to give it)
 
 ```c#
 public class Class1Plugin : IPlugin
@@ -107,42 +110,43 @@ public class Class1Plugin : IPlugin
         
     }
 ```
-As you probably see, visual studio red lines the text and gives you a bunch of errors, this is because we haven't fully implemented the class yet. You will need to create the functions `onLoad`, `OnUnload`, `OnButtonPress`, `OnUpdate`, and then the variables (strings) `name`, `Description`, `ButtonText`, `Author`, Version `Version`, and System.Windows.Controls.MenuItem `MenuItem`. 
+As you probably see, visual studio red lines the text and gives you a bunch of errors, this is because we haven't fully implemented the class yet. You will need to create the functions `onLoad`, `OnUnload`, `OnButtonPress`, `OnUpdate`, the string variables `name`, `Description`, `ButtonText`, `Author`, Version `Version`, and System.Windows.Controls.MenuItem `MenuItem`. 
 
 If you can do that on your own, great! go on ahead. If that's a slightly daunting task, you can go ahead and copy and paste the following and change the details:
 
 ```c#
-	    public void OnLoad()
-	    {
-		    //when it's loaded upon each restart/turned on by the user
-	    }
+public void OnLoad()
+{
+    // Triggered upon startup and when the user ticks the plugin on
+}
 
-	    public void OnUnload()
-	    {
-		    // handle unloading here. HDT does not literally unload the assembly
-	    }
+public void OnUnload()
+{
+    // Triggered when the user unticks the plugin, however, HDT does not completely unload the plugin.
+    // see https://git.io/vxEcH
+}
 
-	    public void OnButtonPress()
-	    {
-		    //when user presses the menu button
-	    }
+public void OnButtonPress()
+{
+    // Triggered when the user clicks your button in the plugin list
+}
 
-	    public void OnUpdate()
-	    {
-		    // called every ~100ms
-	    }
+public void OnUpdate()
+{
+    // called every ~100ms
+}
 
-	    public string Name => "PLUGIN NAME";
+public string Name => "PLUGIN NAME";
 
-	    public string Description => "DESCRIPTION";
+public string Description => "DESCRIPTION";
 
-		public string ButtonText => "BUTTON TEXT";
+public string ButtonText => "BUTTON TEXT";
 
-		public string Author => "AUTHOR";
+public string Author => "AUTHOR";
 
-		public Version Version => new Version(0, 0, 1);
+public Version Version => new Version(0, 0, 1);
 
-		public MenuItem MenuItem => null;
+public MenuItem MenuItem => null;
 ``` 
 Now it shouldn't throw any errors, but before we go we need to get our two functions, `GameStart and `TurnStart` called when the game starts and when the turn starts.
 
