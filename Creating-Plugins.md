@@ -45,5 +45,14 @@ If you want to set the build path directly to HDT/Plugins(/YourPlugin), make sur
    * The Advanced Options Checkbox (located in the lower Left corner) must be checked in-order to see the logging options.
 * Log Files : Clicking "Open AppData Folder", also located under `options > tracker > settings`, will open an explorer window to the directory containing the HDT config.xml file and default logging directory.
 
+#### Additional Development Tips:
+* To help save some time in the development process, you can create a Post-Build event to copy the plug-in to your HDT plug-in folder like;
+
+       copy "$(TargetDir)YourProjectNameGoesHere.*" "YourTrackerPathGoesHere\Plugins"
+   * **Remember** to remove this command if/before you check into Git.
+* Don't forget that if you do use the post-build event indicated above, or just copy over all the resulting project build files, you can run the HDT app, then in VS use the attach to process command and debug your code live.
+   * You should do this in a solo game, so there is no timer (or human opponent) and you can take your time to drill down into the code.
+   * If a plug-in crashes at start-up, it will be disabled/unloaded.
+
 ### Basics: Example
 * A simple plugin to help you get started is available [here](https://github.com/andburn/hdt-plugin-example). It shows the names of the cards in the players hand in the center of the overlay.
