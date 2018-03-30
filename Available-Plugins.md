@@ -112,31 +112,6 @@
   </td>
   </tr>
   <tr>
-    <td colspan="2"><strong><a href="https://github.com/azeier/HDT-TwitchPlugin">Twitch.tv chat commands (BETA)</a></strong> by <a href="https://github.com/azeier">@azeier</a></td>
-  </tr>
-  <tr>
-  <td>Allows HDT to respond to commands in your twitch.tv channel. Full list of commands <a href="https://github.com/azeier/HDT-TwitchPlugin/wiki/Commands">here</a>.   (This plugin is intended for streamers, not viewers)
-  </td>
-    <td>
-      <ul>
-        <li><a href="https://github.com/azeier/HDT-TwitchPlugin">Github/Readme</a></li>
-        <li><a href="https://github.com/azeier/HDT-TwitchPlugin/releases">Download</a></li>
-      </ul>
-  </td>
-  </tr>
-  <tr>
-    <td colspan="2"><strong><a href="https://github.com/AdnanC/HDT.Plugins.MetaStats">MetaStats</a></strong> by <a href="https://github.com/AdnanC">@AdnanC</a></td>
-  </tr>
-  <tr>
-  <td>Collecting Hearthstone Game data to get an accurate picture of current Meta.</td>
-    <td>
-      <ul>
-        <li><a href="https://github.com/AdnanC/HDT.Plugins.MetaStats">Github/Readme</a></li>
-        <li><a href="https://github.com/AdnanC/HDT.Plugins.MetaStats/releases">Download</a></li>
-      </ul>
-  </td>
-  </tr>
-  <tr>
     <td colspan="2"><strong><a href="https://github.com/riQQ/Hearth-Arena-Uploader">Hearth Arena Uploader</a></strong> by <a href="https://github.com/riQQ">@riQQ</a></td>
   </tr>
   <tr>
