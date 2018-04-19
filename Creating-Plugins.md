@@ -48,7 +48,7 @@ If you want to set the build path directly to HDT/Plugins(/YourPlugin), make sur
 #### Additional Development Tips:
 * To help save some time in the development process, you can create a Post-Build event to copy the plug-in to your HDT plug-in folder like;
 
-       copy "$(TargetDir)YourProjectNameGoesHere.*" "YourTrackerPathGoesHere\Plugins"
+       copy "$(TargetDir)$(ProjectName).*" "YourTrackerPathGoesHere\Plugins"
    * **Remember** to remove this command if/before you check into Git.
 * Don't forget that if you do use the post-build event indicated above, or just copy over all the resulting project build files, you can run the HDT app, then in VS use the attach to process command and debug your code live.
    * You should do this in a solo game, so there is no timer (or human opponent) and you can take your time to drill down into the code.
