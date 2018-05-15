@@ -32,6 +32,20 @@
 <table>
   <tbody>
   <tr>
+    <td colspan="2"><strong><a href="https://github.com/HearthSim/Hearthstone-Collection-Tracker">Hearthstone Collection Tracker</a></strong> by <a href="https://github.com/ko-vasilev">@ko-vasilev</a> &amp; maintained by the community</td>
+  </tr>
+  <tr>
+  <td>Allows you to import your Hearthstone collection to Hearthstone Deck Tracker, shows which type of pack will give you the biggest probability of opening missing cards and warns you when you create a deck that contains missing cards. <br><br><strong>Note</strong><br>
+Collection tracking is now available on <a href="https://hsreplay.net">https://hsreplay.net</a>. Uploading your collection to HSReplay is supported natively by HDT without requiring this or another plugin. Hearthstone Collection Tracker does however have some additional features.
+  </td>
+    <td>
+      <ul>
+        <li><a href="https://github.com/HearthSim/Hearthstone-Collection-Tracker">Github/Readme</a></li>
+        <li><a href="https://github.com/HearthSim/Hearthstone-Collection-Tracker/releases/latest">Download</a></li>
+      </ul>
+  </td>
+  </tr>
+  <tr>
     <td colspan="2"><strong><a href="https://github.com/HearthSim/HDT-Voice">HDT voice control</a></strong> by <a href="https://github.com/topher-au">@topher-au</a> &amp; maintained by the community</td>
   </tr>
   <tr>
@@ -239,19 +253,6 @@
 The following plugins have been replaced by native functionality in HDT or Hearthstone, but you can still use them!
 
 <table>
-  <tr>
-    <td colspan="2"><strong><a href="https://github.com/HearthSim/Hearthstone-Collection-Tracker">Hearthstone Collection Tracker</a></strong> by <a href="https://github.com/ko-vasilev">@ko-vasilev</a> &amp; maintained by the community</td>
-  </tr>
-  <tr>
-  <td>Allows you to import your Hearthstone collection to Hearthstone Deck Tracker, shows which type of pack will give you the biggest probability of opening missing cards and warns you when you create a deck that contains missing cards. *(Collection tracking is now available on https://hsreplay.net)*
-  </td>
-    <td>
-      <ul>
-        <li><a href="https://github.com/HearthSim/Hearthstone-Collection-Tracker">Github/Readme</a></li>
-        <li><a href="https://github.com/HearthSim/Hearthstone-Collection-Tracker/releases/latest">Download</a></li>
-      </ul>
-  </td>
-  </tr>
   <tr>
     <td colspan="2"><strong><a href="https://github.com/judge2020/Export-To-Web-HDT">Export to web</a></strong> by <a href="https://github.com/judge2020">@judge2020</a></td>
   </tr>
