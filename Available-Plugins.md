@@ -230,21 +230,6 @@ Collection tracking is now available on <a href="https://hsreplay.net">https://h
       </ul>
   </td>
 </tr>
-
-<tr>
-    <td colspan="2"><strong><a href="https://github.com/CLJunge/Spawn.HDT.HDTConfig">HDT Config</a></strong> by <a href="https://github.com/CLJunge">@CLJunge</a></td>
-  </tr>
-  <tr>
-  <td>
-  Restores the Hearthstone Deck Tracker configuration after each HDT update to preserve all settings of plugins that don't use their own config file.
-  </td>
-    <td>
-      <ul>
-        <li><a href="https://github.com/CLJunge/Spawn.HDT.HDTConfig">Github/Readme</a></li>
-        <li><a href="https://github.com/CLJunge/Spawn.HDT.HDTConfig/releases/latest">Download</a></li>
-      </ul>
-  </td>
-  </tr>
   </tbody>
 </table>
 
