@@ -34,3 +34,8 @@ Note: The directory for an installer-based HDT is at `%appdata%\..\Local\Hearths
 - Go to `windows log > application`
 - Filter by the sources `Application Error` and `.NET Runtime`
 - Copy the details of the entries created at the time your issue occured
+
+### Setup log files
+
+- `%localappdata%\SquirrelTemp\SquirrelSetup.log`
+- `%localappdata%\HearthstoneDeckTracker\SquirrelSetup.log`
