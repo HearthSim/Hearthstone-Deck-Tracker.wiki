@@ -194,7 +194,7 @@ Collection tracking is now available on <a href="https://hsreplay.net">https://h
   </tr>
   <tr>
   <td>
-  Search through your collection for cards that aren't being used in any deck in order to see which can be disenchanted.
+  A utility plugin to provide easier collection and dust management.
   </td>
     <td>
       <ul>
