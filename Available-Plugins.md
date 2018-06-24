@@ -194,7 +194,7 @@ Collection tracking is now available on <a href="https://hsreplay.net">https://h
   </tr>
   <tr>
   <td>
-  A utility plugin to provide easier collection and dust management.
+  A utility plugin to provide easier dust and collection management.
   </td>
     <td>
       <ul>
