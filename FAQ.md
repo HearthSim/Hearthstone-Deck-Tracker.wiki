@@ -172,6 +172,7 @@ C:\Users\<User>\AppData\Local\HearthstoneDeckTracker\Update.exe --createShortcut
 ***
 #### <a name="plugins-not-working"></a>Installed plugins don't show up in the list
 - Make sure the downloaded archive contains dll files. If it doesn't, you probably downloaded the source code. Use the release tab of a github project to download the correct files.
+- Make sure you extracted the archive
 
 
 ***
