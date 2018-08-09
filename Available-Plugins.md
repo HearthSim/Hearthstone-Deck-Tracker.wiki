@@ -1,9 +1,10 @@
 <h2 id="how-to-install-plugins">How to install Plugins:</h2>
 
 <ul>
-<li>Download your chosen plugin below.</li>
+<li>Download your chosen plugin below. Use the releases tab as marked in the screenshot below.</li>
 </ul>
 
+![where to find the download](https://user-images.githubusercontent.com/3404787/43923241-78458c4a-9c21-11e8-8dc6-76ecbef7d80a.png)
 
 
 <h3 id="method-1-drag-and-drop">Method 1: drag and drop</h3>
