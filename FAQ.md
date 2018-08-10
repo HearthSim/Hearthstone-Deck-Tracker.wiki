@@ -44,13 +44,12 @@
 - See [Problems caused by other programs in combination with HDT](#other-programs)
 
 #### <a name="other-programs"></a>Problems caused by other programs in combination with HDT
-- Crashes
+- Crashes / Freezes
   - RadeonPro (see [here](https://github.com/HearthSim/Hearthstone-Deck-Tracker/issues/2932))
   - Raptr / AMD Gaming Evolved (see [here](https://github.com/HearthSim/Hearthstone-Deck-Tracker/issues/2822))
   - MSI Afterburner (see [here](https://github.com/HearthSim/Hearthstone-Deck-Tracker/issues/2676))
   - RivaTuner
-- Freezes
-  - NVIDIA GeForce Experience
+  - NVIDIA GeForce Experience ShadowPlay (see [here](https://github.com/HearthSim/Hearthstone-Deck-Tracker/issues/3752)
 - Impaired functionality
   - HearthArena Companion - Overwolf
     - Overlay doesn't show up
