@@ -163,7 +163,7 @@ There are also many other game events as you can see by looking through the Game
 that is basically it, you now have a proper plugin that calls the functions TurnStart when a turn starts and GameStart when a new game starts. You can do most anything .net has to offer, from creating on-screen counters to simply playing a sound. 
 
 
-##5 building the plugin and loading it into HDT
+## 5. Building the plugin and loading it into HDT
 
 At the top of the IDE there is a toolbar, go across and find the build tab. click build solution and if there are no errors it should give you a location of your plugin
 
