@@ -231,6 +231,18 @@ Collection tracking is now available on <a href="https://hsreplay.net">https://h
       </ul>
   </td>
 </tr>
+<tr>
+    <td colspan="2"><strong><a href="https://github.com/PyroGenesis/Hearthstone-Quest-Tracker">Hearthstone Quest Tracker</a></strong> by <a href="https://github.com/PyroGenesis">@PyroGenesis</a></td>
+  </tr>
+  <tr>
+  <td>Hearthstone does not track Daily Quests from within a match. This plugin attempts to fix that. Useful for when you play to complete quests. This plugin does this by allowing you to set and keep track of progress in your daily quests by tracking played cards.</td>
+    <td>
+      <ul>
+        <li><a href="https://github.com/PyroGenesis/Hearthstone-Quest-Tracker">Github/Readme</a></li>
+        <li><a href="https://github.com/PyroGenesis/Hearthstone-Quest-Tracker/releases">Download</a></li>
+      </ul>
+  </td>
+</tr>
   </tbody>
 </table>
 
