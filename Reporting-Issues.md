@@ -6,6 +6,8 @@ When asked to provide Hearthstone Deck Tracker log files, use the following step
 
 - Try and replicate the [issue](https://github.com/Epix37/Hearthstone-Deck-Tracker/issues) you are having
 
+- Default log file location (installed version): `%appdata%\HearthstoneDeckTracker\Logs`, if there aren't any logs continue with the next steps.
+
 - Then go to options
 
 ![HDT Options](http://i.imgur.com/bH8WcOn.png)
