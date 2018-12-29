@@ -243,6 +243,20 @@ Collection tracking is now available on <a href="https://hsreplay.net">https://h
       </ul>
   </td>
 </tr>
+
+<tr>
+    <td colspan="2"><strong><a href="https://github.com/VeXHarbinger/DrawPool">Drawpool</a></strong> by <a href="https://github.com/VeXHarbinger">@VeXHarbinger</a></td>
+  </tr>
+  <tr>
+  <td>Shows the pool of possible _known_ cards that could be drawn by the Elven Minstrel and/or Witchwood Piper.</td>
+    <td>
+      <ul>
+        <li><a href="https://github.com/VeXHarbinger/DrawPool">Github/Readme</a></li>
+        <li><a href="https://github.com/VeXHarbinger/DrawPool/releases">Download</a></li>
+      </ul>
+  </td>
+</tr>
+
   </tbody>
 </table>
 
