@@ -17,6 +17,7 @@
 * [Why are my games and/or stats not being displayed/saved?](#games-stats)
 * [I'm getting no stats displayed on the deck list screen, even though I have games recorded.](#no-stats)
 * [How can I reset my stats?](#reset-stats)
+* [How can I transfer my stats to another computer?](#transfer-stats)
 
 ### Overlay
 * [Overlay not visible / hidden behind Hearthstone](#overlay-hidden)
@@ -105,6 +106,11 @@
 ### <a name="reset-stats"></a>How can I reset my stats?
 - Exit HDT
 - Go to `%AppData%\HearthstoneDeckTracker` and delete `DeckStats.xml` and `DefaultDeckStats.xml`
+
+***
+### <a name="transfer-stats"></a>How can I transfer my stats to another computer
+- Exit HDT
+- Copy the folder `%AppData%\HearthstoneDeckTracker` to the other computer
 
 ***
 #### <a name="tag-filter"></a>Decks I create are not showing up or disappear when I apply a tag.
