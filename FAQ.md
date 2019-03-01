@@ -43,6 +43,7 @@
 - Try reinstalling / updating your graphics card driver
 - Is there a log entry in the windows event viewer (Windows start menu > control panel > management tool > event viewer > windows log > application)
 - See [Problems caused by other programs in combination with HDT](#other-programs)
+- If you have .NET Framework 4.7.2 installed, check this [workaround](https://github.com/HearthSim/Hearthstone-Deck-Tracker/issues/3662#issuecomment-390460159)
 
 #### <a name="other-programs"></a>Problems caused by other programs in combination with HDT
 - Crashes / Freezes
