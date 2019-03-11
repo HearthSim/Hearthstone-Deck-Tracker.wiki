@@ -52,6 +52,7 @@
   - MSI Afterburner (see [here](https://github.com/HearthSim/Hearthstone-Deck-Tracker/issues/2676))
   - RivaTuner
   - NVIDIA GeForce Experience ShadowPlay (see [here](https://github.com/HearthSim/Hearthstone-Deck-Tracker/issues/3752))
+  - ASUS GPU Tweak II OSD (see [here](https://github.com/HearthSim/Hearthstone-Deck-Tracker/issues/3875#issuecomment-471475071))
 - Impaired functionality
   - HearthArena Companion - Overwolf
     - Overlay doesn't show up
