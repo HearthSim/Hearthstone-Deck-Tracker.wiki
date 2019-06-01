@@ -257,6 +257,21 @@ Collection tracking is now available on <a href="https://hsreplay.net">https://h
   </td>
 </tr>
 
+<tr>
+    <td colspan="2"><strong><a href="https://github.com/CLJunge/Spawn.HDT.DeckCodeBot">Deck Bot</a></strong> by <a href="https://github.com/CLJunge">@CLJunge</a></td>
+  </tr>
+  <tr>
+  <td>
+  A Twitch chat bot that posts the deck of your currently active deck.
+  </td>
+    <td>
+      <ul>
+        <li><a href="https://github.com/CLJunge/Spawn.HDT.DeckCodeBot">Github/Readme</a></li>
+        <li><a href="https://github.com/CLJunge/Spawn.HDT.DeckCodeBot/releases/latest">Download</a></li>
+      </ul>
+  </td>
+  </tr>
+
   </tbody>
 </table>
 
