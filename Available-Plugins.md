@@ -272,6 +272,20 @@ Collection tracking is now available on <a href="https://hsreplay.net">https://h
   </td>
   </tr>
 
+<tr>
+    <td colspan="2"><strong><a href="https://github.com/ronigrr/Hearthstone-Deck-Tracker-Chroma-Experience-">Hearthstone Deck Tracker Chroma Experience</a></strong> by <a href="https://github.com/ronigrr">@ronigrr</a></td>
+  </tr>
+  <tr>
+  <td>
+Hearthstone Deck Tracker Chroma Experience is a plugin you can add to your Hearthstone Deck Tracker and it gives you a visual game experience on your chroma keyboard (maybe other chroma devices in the future).
+  </td>
+    <td>
+      <ul>
+        <li><a href="https://github.com/ronigrr/Hearthstone-Deck-Tracker-Chroma-Experience-">Github/Readme</a></li>
+        <li><a href="https://github.com/ronigrr/Hearthstone-Deck-Tracker-Chroma-Experience-/releases/latest">Download</a></li>
+      </ul>
+  </td>
+  </tr>
   </tbody>
 </table>
 
