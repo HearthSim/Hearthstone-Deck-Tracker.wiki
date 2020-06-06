@@ -1,1 +1,0 @@
-The deck tracker does not properly update bomb count if an augmented elekk shuffles an additional bomb into a player's deck.
