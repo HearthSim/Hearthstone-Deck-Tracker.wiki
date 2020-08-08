@@ -18,7 +18,7 @@
 
 In your project, you may have other dependencies. To properly handle them:
 
-* **MahApps.Metro**: If you're using this, it's recommended to use v1.5.0 for HDT compatibility.
+* **MahApps.Metro**: If you're using this, it's recommended to use v1.6.5 for HDT compatibility.
 * If you include any dependencies that HDT already uses, **DO NOT** include them with your plugin. This includes MahApps.metro (see [here](https://github.com/HearthSim/Hearthstone-Deck-Tracker/blob/master/Hearthstone%20Deck%20Tracker/packages.config) for a list)
 * **When distributing your app**: Distribute in the form of a ZIP file. HDT will load these as well as your plugin.
 
