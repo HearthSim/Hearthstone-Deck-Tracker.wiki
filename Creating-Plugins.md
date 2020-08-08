@@ -3,7 +3,7 @@
 ### Creating a Plugin:
 1. Create new Class Library targeting .NET Framework 4.7.2
 2. Add a reference to `Hearthstone Deck Tracker.exe`
-3. Implement Plugins.IPlugin (you can have multiple plugins in a single library)
+3. Implement `Plugins.IPlugin` and make sure that the implementing class is `public` (you can have multiple plugins in a single library)
 4. Sell as lakefront property
 5. Profit. (Also: place "YourPlugin.dll" in HDT/Plugins or a subfolder of that)
 
