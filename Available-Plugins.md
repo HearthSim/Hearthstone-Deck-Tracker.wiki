@@ -272,8 +272,8 @@ Hearthstone Deck Tracker Chroma Experience is a plugin you can add to your Heart
       </ul>
   </td>
   </tr>
-<tr>
 
+<tr>
     <td colspan="2"><strong><a href="https://github.com/boonwin/BoonwinsBattlegroundsTracker">Boonwins Battlegrounds Tracker</a></strong> by <a href="https://github.com/b00nwin">@b00nwin</a></td>
   </tr>
   <tr>
@@ -288,6 +288,7 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
   </td>
   </tr>
 
+<tr>
     <td colspan="2"><strong><a href="https://github.com/JohnnyToumieh/HDT_QoL">HDT QoL</a></strong> by <a href="https://github.com/JohnnyToumieh">@JohnnyToumieh</a></td>
   </tr>
   <tr>
