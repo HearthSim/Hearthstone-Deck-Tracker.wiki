@@ -177,21 +177,6 @@
   </tr>
 
 <tr>
-    <td colspan="2"><strong><a href="https://github.com/CLJunge/Spawn.HDT.DustUtility">Dust Utility</a></strong> by <a href="https://github.com/CLJunge">@CLJunge</a></td>
-  </tr>
-  <tr>
-  <td>
-  A utility plugin to provide easier dust and collection management.
-  </td>
-    <td>
-      <ul>
-        <li><a href="https://github.com/CLJunge/Spawn.HDT.DustUtility">Github/Readme</a></li>
-        <li><a href="https://github.com/CLJunge/Spawn.HDT.DustUtility/releases/latest">Download</a></li>
-      </ul>
-  </td>
-  </tr>
-
-<tr>
     <td colspan="2"><strong><a href="https://github.com/MGK82/PackTracker">Pack Tracker</a></strong> by <a href="https://github.com/MGK82">@MGK82</a> aka DBqFetti</td>
   </tr>
   <tr>
