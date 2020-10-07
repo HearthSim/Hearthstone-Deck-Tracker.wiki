@@ -323,4 +323,19 @@ Collection tracking is now available on <a href="https://hsreplay.net">https://h
   </td>
   </tr>
   </tr>
+
+<tr>
+    <td colspan="2"><strong><a href="https://github.com/CLJunge/Spawn.HDT.DustUtility">Dust Utility</a></strong> by <a href="https://github.com/CLJunge">@CLJunge</a></td>
+  </tr>
+  <tr>
+  <td>
+  A utility plugin to provide easier dust and collection management.
+  </td>
+    <td>
+      <ul>
+        <li><a href="https://github.com/CLJunge/Spawn.HDT.DustUtility">Github/Readme</a></li>
+        <li><a href="https://github.com/CLJunge/Spawn.HDT.DustUtility/releases/latest">Download</a></li>
+      </ul>
+  </td>
+  </tr>
 </table>
