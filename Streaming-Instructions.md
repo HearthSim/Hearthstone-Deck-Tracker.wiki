@@ -24,7 +24,7 @@ The options menu related to streaming can be found under **`options (advanced) >
 7. Close the Filter window, adjust the overlay size withinin the composition view and start streaming!
 
 #### XSplit Broadcaster
-1. Start XPlit Broadcaster
+1. Start XSplit Broadcaster
 1. Add a new `Screen Capture` source. Select any window.
 2. Right click the source you just added, set `Window Source` to `HDT - Capturable Overlay`.
 3. Enable `Stick to title` and `Show Mouse`.
