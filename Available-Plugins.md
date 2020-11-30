@@ -191,18 +191,6 @@
   </td>
 </tr>
 <tr>
-    <td colspan="2"><strong><a href="https://github.com/andburn/hdt-plugin-victoryshot">Victory Shot</a></strong> by <a href="https://github.com/andburn">@andburn</a></td>
-  </tr>
-  <tr>
-  <td>For those wanting to take a screenshot of the victory/defeat screen at the end of a match.</td>
-    <td>
-      <ul>
-        <li><a href="https://github.com/andburn/hdt-plugin-victoryshot">Github/Readme</a></li>
-        <li><a href="https://github.com/andburn/hdt-plugin-victoryshot/releases">Download</a></li>
-      </ul>
-  </td>
-</tr>
-<tr>
     <td colspan="2"><strong><a href="https://github.com/PyroGenesis/Hearthstone-Quest-Tracker">Hearthstone Quest Tracker</a></strong> by <a href="https://github.com/PyroGenesis">@PyroGenesis</a></td>
   </tr>
   <tr>
