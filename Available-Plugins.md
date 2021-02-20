@@ -260,21 +260,6 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
       </ul>
   </td>
   </tr>
-
-<tr>
-    <td colspan="2"><strong><a href="https://github.com/JohnnyToumieh/HDT_QoL">HDT QoL</a></strong> by <a href="https://github.com/JohnnyToumieh">@JohnnyToumieh</a></td>
-  </tr>
-  <tr>
-  <td>
-HDT QoL is a tool designed to improve on the battlegrounds overlay.
-  </td>
-    <td>
-      <ul>
-        <li><a href="https://github.com/JohnnyToumieh/HDT_QoL">Github/Readme</a></li>
-        <li><a href="https://github.com/JohnnyToumieh/HDT_QoL/releases/latest">Download</a></li>
-      </ul>
-  </td>
-  </tr>
   </tbody>
 </table>
 
