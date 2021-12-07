@@ -260,6 +260,21 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
       </ul>
   </td>
   </tr>
+
+<tr>
+    <td colspan="2"><strong><a href="https://github.com/darksworm/hearthstone-obs-recorder">OBS recorder</a></strong> by <a href="https://github.com/darksworm">@darksworm</a></td>
+  </tr>
+  <tr>
+  <td>
+  Automatically starts and stops recording in OBS with your hearthstone games.
+  </td>
+    <td>
+      <ul>
+        <li><a href="https://github.com/darksworm/hearthstone-obs-recorder/blob/master/README.md">Github/Readme</a></li>
+        <li><a href="https://github.com/darksworm/hearthstone-obs-recorder/releases/latest">Download</a></li>
+      </ul>
+  </td>
+  </tr>
   </tbody>
 </table>
 
@@ -308,21 +323,6 @@ Collection tracking is now available on <a href="https://hsreplay.net">https://h
       <ul>
         <li><a href="https://github.com/CLJunge/Spawn.HDT.DustUtility">Github/Readme</a></li>
         <li><a href="https://github.com/CLJunge/Spawn.HDT.DustUtility/releases/latest">Download</a></li>
-      </ul>
-  </td>
-  </tr>
-
-<tr>
-    <td colspan="2"><strong><a href="https://github.com/darksworm/hearthstone-obs-recorder">OBS recorder</a></strong> by <a href="https://github.com/darksworm">@darksworm</a></td>
-  </tr>
-  <tr>
-  <td>
-  Automatically starts and stops recording in OBS with your hearthstone games.
-  </td>
-    <td>
-      <ul>
-        <li><a href="https://github.com/darksworm/hearthstone-obs-recorder/blob/master/README.md">Github/Readme</a></li>
-        <li><a href="https://github.com/darksworm/hearthstone-obs-recorder/releases/latest">Download</a></li>
       </ul>
   </td>
   </tr>
