@@ -261,7 +261,7 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
   </td>
   </tr>
 
-<tr>
+<tr id="obs-recorder">
     <td colspan="2"><strong><a href="https://github.com/darksworm/hearthstone-obs-recorder">OBS recorder</a></strong> by <a href="https://github.com/darksworm">@darksworm</a></td>
   </tr>
   <tr>
