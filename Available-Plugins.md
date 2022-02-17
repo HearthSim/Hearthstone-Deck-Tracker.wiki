@@ -275,6 +275,21 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
       </ul>
   </td>
   </tr>
+
+<tr id="macaw-tracker">
+    <td colspan="2"><strong><a href="https://github.com/sn0wcat/macaw-tracker">Macaw tracker</a></strong> by <a href="https://github.com/sn0wcat">@sn0wcat</a></td>
+  </tr>
+  <tr>
+  <td>
+    The plugin tracks and displays the last played (repeatable) battlecry card for both players.
+  </td>
+    <td>
+      <ul>
+        <li><a href="https://github.com/sn0wcat/macaw-tracker/blob/master/README.md">Github/Readme</a></li>
+        <li><a href="https://github.com/sn0wcat/macaw-tracker/releases/latest">Download</a></li>
+      </ul>
+  </td>
+  </tr>
   </tbody>
 </table>
 
