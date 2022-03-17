@@ -1,5 +1,11 @@
 # Hearthstone Deck Tracker Wiki
 
+## Installation
+- Requirements:
+  - Windows Vista or higher
+  - .NET Framework 4.5 or higher
+- [Download and run the installer](https://bit.ly/3u3VGnw).
+
 - __General__
   - [__FAQ__](https://github.com/Epix37/Hearthstone-Deck-Tracker/wiki/FAQ)
   - [__Reporting Issues__](https://github.com/Epix37/Hearthstone-Deck-Tracker/wiki/Reporting-Issues)
