@@ -302,6 +302,18 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
         </ul>
     </td>
   </tr>
+  <tr id="hearthstone-quest-overlay">
+      <td colspan="2"><strong><a href="https://github.com/ardittristan/HearthstoneQuestOverlay">Hearthstone Quest Overlay</a></strong> by <a href="https://github.com/ardittristan">@ardittristan</a></td>
+    </tr>
+    <tr>
+    <td>Adds an overlay for daily and weekly tasks just like Mercenaries does.</td>
+      <td>
+        <ul>
+          <li><a href="https://github.com/ardittristan/HearthstoneQuestOverlay">Github/Readme</a></li>
+          <li><a href="https://github.com/ardittristan/HearthstoneQuestOverlay">Download</a></li>
+        </ul>
+    </td>
+  </tr>
   </tbody>
 </table>
 
