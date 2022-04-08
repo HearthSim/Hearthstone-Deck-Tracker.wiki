@@ -46,19 +46,7 @@
       </ul>
   </td>
   </tr>
-  <tr>
-    <td colspan="2"><strong><a href="https://github.com/rembound/Arena-Helper">Arena Helper</a></strong> by <a href="https://github.com/rembound">@rembound</a></td>
-  </tr>
-  <tr>
-  <td>Tries to visually detect your arena heroes and card choices. Detected cards are displayed alongside the value of the card as specified in ADWCTA’s Arena Tier List. The created deck may be then saved to Hearthstone Deck Tracker.
-  </td>
-    <td>
-      <ul>
-        <li><a href="https://github.com/rembound/Arena-Helper">Github/Readme</a></li>
-        <li><a href="https://github.com/rembound/Arena-Helper/releases">Download</a></li>
-      </ul>
-  </td>
-  </tr>
+
   <tr>
     <td colspan="2"><strong><a href="https://github.com/RedHatter/Graveyard">Graveyard</a></strong> by <a href="https://github.com/RedHatter">@RedHatter</a></td>
   </tr>
