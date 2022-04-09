@@ -302,6 +302,19 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
         </ul>
     </td>
   </tr>
+  <tr id="turn-sound">
+      <td colspan="2"><strong><a href="https://github.com/MarvelWild/HdtTurnSound">Turn sound</a></strong> by <a href="https://github.com/MarvelWild">@MarvelWild</a></td>
+    </tr>
+    <tr>
+    <td>Plays sound when your turn starts</td>
+      <td>
+        <ul>
+          <li><a href="https://github.com/MarvelWild/HdtTurnSound">Github/Readme</a></li>
+          <li><a href="https://github.com/MarvelWild/HdtTurnSound/releases">Download</a></li>
+        </ul>
+    </td>
+  </tr>  
+  
   </tbody>
 </table>
 
