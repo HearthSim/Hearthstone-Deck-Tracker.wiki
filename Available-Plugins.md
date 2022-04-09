@@ -307,7 +307,7 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
 
 #### Outdated plugins
 
-The following plugins have been replaced by native functionality in HDT or Hearthstone, but you can still use them!
+The following plugins either need an update to be functional again or they have been replaced by native functionality in HDT or Hearthstone, but are still usable!
 
 <table>
   <tr>
