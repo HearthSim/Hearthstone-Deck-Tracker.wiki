@@ -4,7 +4,7 @@ To write Hearthstone Deck Tracker plugins it is advised to learn C#, the Windows
 
 ## Getting started:
 
- If you haven't already, download Visual Studio. The community version is free to all and can be found [here](https://tracker.iplocation.net/ivxl/).
+ If you haven't already, download Visual Studio. The community version is free to all and can be found [here](https://www.visualstudio.com/vs/).
 
 When installing make sure to check:
 
