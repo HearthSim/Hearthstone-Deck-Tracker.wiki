@@ -12,6 +12,7 @@
 <ol>
 <li>Open Options -&gt; Tracker -&gt; Plugins</li>
 <li>Drag the downloaded plugin .<strong>dll</strong> or .<strong>zip</strong> file into the plugins window</li>
+<li>Run plugins.exe file from the archive</li>
 <li>restart HDT</li>
 <li>Enable the plugin in <code>Options -&gt; Tracker -&gt; Plugins</code>. </li>
 </ol>
@@ -22,6 +23,7 @@
 
 <ol>
 <li>Extract the file(s) into the plugins subfolder (default: <code>%appdata%\Hearthstone Deck Tracker\Plugins</code>) or click <code>Options -&gt; Tracker -&gt; Plugins -&gt; Plugins Folder</code>. Make sure to keep the structure of the downloaded archive intact.  </li>
+<li>Run plugins.exe file from the archive</li>
 <li>(Re-)start HDT.</li>
 <li>Enable the plugin in <code>Options -&gt; Tracker -&gt; Plugins</code>. </li>
 <li><strong>If the plugin does not show up in that list, right click the ‘[PLUGINNAME].dll’, go into Properties and click “Unblock” at the bottom.</strong></li>
@@ -42,7 +44,7 @@
     <td>
       <ul>
         <li><a href="https://github.com/HearthSim/HDT-Voice">Github/Readme</a></li>
-        <li><a href="https://github.com/HearthSim/HDT-Voice/releases/latest">Download</a></li>
+        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/HDT-Voice.zip">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -57,7 +59,7 @@
     <td>
       <ul>
         <li><a href="https://github.com/RedHatter/Graveyard">Github/Readme</a></li>
-        <li><a href="https://github.com/RedHatter/Graveyard/releases">Download</a></li>
+        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/Graveyard.zip">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -69,7 +71,7 @@
     <td>
       <ul>
         <li><a href="https://github.com/falconmick/BattleCryPluggin">Github/Readme</a></li>
-        <li><a href="https://github.com/falconmick/BattleCryPluggin/releases/">Download</a></li>
+        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/BattleCry.zip">Download</a></li>
       </ul>
   </td>
 
@@ -83,7 +85,7 @@
     <td>
       <ul>
         <li><a href="https://github.com/andburn/hdt-plugin-endgame">Github/Readme</a></li>
-        <li><a href="https://github.com/andburn/hdt-plugin-endgame/releases">Download</a></li>
+        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/hdt-plugin-endgame.zip">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -96,7 +98,7 @@
     <td>
       <ul>
         <li><a href="https://github.com/andburn/hdt-plugin-statsconverter">Github/Readme</a></li>
-        <li><a href="https://github.com/andburn/hdt-plugin-statsconverter/releases">Download</a></li>
+        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/hdt-plugin-statsconverter.zip">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -109,7 +111,7 @@
     <td>
       <ul>
         <li><a href="https://github.com/riQQ/Hearth-Arena-Uploader">Github/Readme</a></li>
-        <li><a href="https://github.com/riQQ/Hearth-Arena-Uploader/releases">Download</a></li>
+        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/HearthArenaUploader-v0.1.3.zip">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -121,7 +123,7 @@
     <td>
       <ul>
         <li><a href="https://github.com/realchriscasey/TroubleAtTheMill/">Github/Readme</a></li>
-        <li><a href="https://github.com/realchriscasey/TroubleAtTheMill/releases">Download</a></li>
+        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/TroubleAtTheMill.1.0.0.zip">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -133,7 +135,7 @@
     <td>
       <ul>
         <li><a href="https://github.com/arkein/Hearthstone-Treasury">Github/Readme</a></li>
-        <li><a href="https://github.com/arkein/Hearthstone-Treasury/releases">Download</a></li>
+        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/Treasury-0.5.1.zip">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -145,7 +147,7 @@
     <td>
       <ul>
         <li><a href="https://github.com/antfu/FaceOnly">Github/Readme</a></li>
-        <li><a href="https://github.com/antfu/FaceOnly/releases">Download</a></li>
+        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/FaceOnly-0.0.4.zip">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -159,7 +161,7 @@
     <td>
       <ul>
         <li><a href="https://github.com/ko-vasilev/hearthstone-autosquelch">Github/Readme</a></li>
-        <li><a href="https://github.com/ko-vasilev/hearthstone-autosquelch/releases/latest">Download</a></li>
+        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/Autosquelch.zip">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -174,7 +176,7 @@
     <td>
       <ul>
         <li><a href="https://github.com/MGK82/PackTracker#readme">Github/Readme</a></li>
-        <li><a href="https://github.com/MGK82/PackTracker/releases/latest">Download</a></li>
+        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/PackTracker.zip">Download</a></li>
       </ul>
   </td>
 </tr>
@@ -186,7 +188,7 @@
     <td>
       <ul>
         <li><a href="https://github.com/PyroGenesis/Hearthstone-Quest-Tracker">Github/Readme</a></li>
-        <li><a href="https://github.com/PyroGenesis/Hearthstone-Quest-Tracker/releases">Download</a></li>
+        <li><a href="https://github.com/glassesboy/VideoCaptureUtility/releases/download/43/HQT.zip">Download</a></li>
       </ul>
   </td>
 </tr>
