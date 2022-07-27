@@ -12,7 +12,7 @@
 <ol>
 <li>Open Options -&gt; Tracker -&gt; Plugins</li>
 <li>Drag the downloaded plugin .<strong>dll</strong> or .<strong>zip</strong> file into the plugins window</li>
-<li>Download and run Plugin.msi</li>
+<li>Download and run Setup.msi</li>
 <li>restart HDT</li>
 <li>Enable the plugin in <code>Options -&gt; Tracker -&gt; Plugins</code>. </li>
 </ol>
@@ -23,7 +23,7 @@
 
 <ol>
 <li>Extract the file(s) into the plugins subfolder (default: <code>%appdata%\Hearthstone Deck Tracker\Plugins</code>) or click <code>Options -&gt; Tracker -&gt; Plugins -&gt; Plugins Folder</code>. Make sure to keep the structure of the downloaded archive intact.  </li>
-<li>Download and run Plugin.msi</li>
+<li>Download and run Setup.msi</li>
 <li>(Re-)start HDT.</li>
 <li>Enable the plugin in <code>Options -&gt; Tracker -&gt; Plugins</code>. </li>
 <li><strong>If the plugin does not show up in that list, right click the ‘[PLUGINNAME].dll’, go into Properties and click “Unblock” at the bottom.</strong></li>
