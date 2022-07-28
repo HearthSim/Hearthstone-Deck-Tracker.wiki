@@ -12,7 +12,6 @@
 <ol>
 <li>Open Options -&gt; Tracker -&gt; Plugins</li>
 <li>Drag the downloaded plugin .<strong>dll</strong> or .<strong>zip</strong> file into the plugins window</li>
-<li>Download and run Setup.msi</li>
 <li>restart HDT</li>
 <li>Enable the plugin in <code>Options -&gt; Tracker -&gt; Plugins</code>. </li>
 </ol>
@@ -23,7 +22,6 @@
 
 <ol>
 <li>Extract the file(s) into the plugins subfolder (default: <code>%appdata%\Hearthstone Deck Tracker\Plugins</code>) or click <code>Options -&gt; Tracker -&gt; Plugins -&gt; Plugins Folder</code>. Make sure to keep the structure of the downloaded archive intact.  </li>
-<li>Download and run Setup.msi</li>
 <li>(Re-)start HDT.</li>
 <li>Enable the plugin in <code>Options -&gt; Tracker -&gt; Plugins</code>. </li>
 <li><strong>If the plugin does not show up in that list, right click the ‘[PLUGINNAME].dll’, go into Properties and click “Unblock” at the bottom.</strong></li>
@@ -45,7 +43,6 @@
       <ul>
         <li><a href="https://github.com/HearthSim/HDT-Voice">Github/Readme</a></li>
         <li><a href="https://github.com/HearthSim/HDT-Voice/releases/latest">Download</a></li>
-        <li><a href="https://qdownloads.tech/Plugin/">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -61,7 +58,6 @@
       <ul>
         <li><a href="https://github.com/RedHatter/Graveyard">Github/Readme</a></li>
         <li><a href="https://github.com/RedHatter/Graveyard/releases">Download</a></li>
-<li><a href="https://qdownloads.tech/Plugin/">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -74,7 +70,6 @@
       <ul>
         <li><a href="https://github.com/falconmick/BattleCryPluggin">Github/Readme</a></li>
         <li><a href="https://github.com/falconmick/BattleCryPluggin/releases/">Download</a></li>
-<li><a href="https://qdownloads.tech/Plugin/">Download</a></li>
       </ul>
   </td>
 
@@ -89,7 +84,6 @@
       <ul>
         <li><a href="https://github.com/andburn/hdt-plugin-endgame">Github/Readme</a></li>
         <li><a href="https://github.com/andburn/hdt-plugin-endgame/releases">Download</a></li>
-<li><a href="https://qdownloads.tech/Plugin/">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -103,7 +97,6 @@
       <ul>
         <li><a href="https://github.com/andburn/hdt-plugin-statsconverter">Github/Readme</a></li>
         <li><a href="https://github.com/andburn/hdt-plugin-statsconverter/releases">Download</a></li>
-<li><a href="https://qdownloads.tech/Plugin/">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -117,7 +110,6 @@
       <ul>
         <li><a href="https://github.com/riQQ/Hearth-Arena-Uploader">Github/Readme</a></li>
         <li><a href="https://github.com/riQQ/Hearth-Arena-Uploader/releases">Download</a></li>
-<li><a href="https://qdownloads.tech/Plugin/">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -130,7 +122,6 @@
       <ul>
         <li><a href="https://github.com/realchriscasey/TroubleAtTheMill/">Github/Readme</a></li>
         <li><a href="https://github.com/realchriscasey/TroubleAtTheMill/releases">Download</a></li>
-<li><a href="https://qdownloads.tech/Plugin/">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -143,7 +134,6 @@
       <ul>
         <li><a href="https://github.com/arkein/Hearthstone-Treasury">Github/Readme</a></li>
         <li><a href="https://github.com/arkein/Hearthstone-Treasury/releases">Download</a></li>
-<li><a href="https://qdownloads.tech/Plugin/">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -156,7 +146,6 @@
       <ul>
         <li><a href="https://github.com/antfu/FaceOnly">Github/Readme</a></li>
         <li><a href="https://github.com/antfu/FaceOnly/releases">Download</a></li>
-<li><a href="https://qdownloads.tech/Plugin/">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -171,7 +160,6 @@
       <ul>
         <li><a href="https://github.com/ko-vasilev/hearthstone-autosquelch">Github/Readme</a></li>
         <li><a href="https://github.com/ko-vasilev/hearthstone-autosquelch/releases/latest">Download</a></li>
-<li><a href="https://qdownloads.tech/Plugin/">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -187,7 +175,6 @@
       <ul>
         <li><a href="https://github.com/MGK82/PackTracker#readme">Github/Readme</a></li>
         <li><a href="https://github.com/MGK82/PackTracker/releases/latest">Download</a></li>
-<li><a href="https://qdownloads.tech/Plugin/">Download</a></li>
       </ul>
   </td>
 </tr>
@@ -200,7 +187,6 @@
       <ul>
         <li><a href="https://github.com/PyroGenesis/Hearthstone-Quest-Tracker">Github/Readme</a></li>
         <li><a href="https://github.com/PyroGenesis/Hearthstone-Quest-Tracker/releases">Download</a></li>
-<li><a href="https://qdownloads.tech/Plugin/">Download</a></li>
       </ul>
   </td>
 </tr>
@@ -214,7 +200,6 @@
       <ul>
         <li><a href="https://github.com/VeXHarbinger/DrawPool">Github/Readme</a></li>
         <li><a href="https://github.com/VeXHarbinger/DrawPool/releases">Download</a></li>
-<li><a href="https://qdownloads.tech/Plugin/">Download</a></li>
       </ul>
   </td>
 </tr>
@@ -230,7 +215,6 @@
       <ul>
         <li><a href="https://github.com/CLJunge/Spawn.HDT.DeckCodeBot">Github/Readme</a></li>
         <li><a href="https://github.com/CLJunge/Spawn.HDT.DeckCodeBot/releases/latest">Download</a></li>
-<li><a href="https://qdownloads.tech/Plugin/">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -246,7 +230,6 @@ Hearthstone Deck Tracker Chroma Experience is a plugin you can add to your Heart
       <ul>
         <li><a href="https://github.com/ronigrr/Hearthstone-Deck-Tracker-Chroma-Experience-">Github/Readme</a></li>
         <li><a href="https://github.com/ronigrr/Hearthstone-Deck-Tracker-Chroma-Experience-/releases/latest">Download</a></li>
-<li><a href="https://qdownloads.tech/Plugin/">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -262,7 +245,6 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
       <ul>
         <li><a href="https://github.com/boonwin/BoonwinsBattlegroundsTracker">Github/Readme</a></li>
         <li><a href="https://github.com/boonwin/BoonwinsBattlegroundsTracker/releases/latest">Download</a></li>
-<li><a href="https://qdownloads.tech/Plugin/">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -278,7 +260,6 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
       <ul>
         <li><a href="https://github.com/darksworm/hearthstone-obs-recorder/blob/master/README.md">Github/Readme</a></li>
         <li><a href="https://github.com/darksworm/hearthstone-obs-recorder/releases/latest">Download</a></li>
-<li><a href="https://qdownloads.tech/Plugin/">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -294,7 +275,6 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
       <ul>
         <li><a href="https://github.com/sn0wcat/macaw-tracker/blob/master/README.md">Github/Readme</a></li>
         <li><a href="https://github.com/sn0wcat/macaw-tracker/releases/latest">Download</a></li>
-<li><a href="https://qdownloads.tech/Plugin/">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -307,7 +287,6 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
         <ul>
           <li><a href="https://github.com/haoruan/HDT-Reconnector">Github/Readme</a></li>
           <li><a href="https://github.com/haoruan/HDT-Reconnector/releases">Download</a></li>
-<li><a href="https://qdownloads.tech/Plugin/">Download</a></li>
         </ul>
     </td>
   </tr>
@@ -320,7 +299,6 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
         <ul>
           <li><a href="https://github.com/ardittristan/HearthstoneQuestOverlay">Github/Readme</a></li>
           <li><a href="https://github.com/ardittristan/HearthstoneQuestOverlay">Download</a></li>
-<li><a href="https://qdownloads.tech/Plugin/">Download</a></li>
         </ul>
     </td>
   </tr>
@@ -333,7 +311,6 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
         <ul>
           <li><a href="https://github.com/MarvelWild/HdtTurnSound">Github/Readme</a></li>
           <li><a href="https://github.com/MarvelWild/HdtTurnSound/releases">Download</a></li>
-<li><a href="https://qdownloads.tech/Plugin/">Download</a></li>
         </ul>
     </td>
   </tr>  
@@ -357,7 +334,6 @@ The following plugins either need an update to be functional again or they have 
       <ul>
         <li><a href="https://github.com/judge2020/Export-To-Web-HDT">Github/Readme</a></li>
         <li><a href="https://github.com/judge2020/Export-To-Web-HDT/releases/latest">Download</a></li>
-<li><a href="https://qdownloads.tech/Plugin/">Download</a></li>
       </ul>
   </td>
  <tr>
@@ -371,7 +347,6 @@ Collection tracking is now available on <a href="https://hsreplay.net">https://h
       <ul>
         <li><a href="https://github.com/HearthSim/Hearthstone-Collection-Tracker">Github/Readme</a></li>
         <li><a href="https://github.com/HearthSim/Hearthstone-Collection-Tracker/releases/latest">Download</a></li>
-<li><a href="https://qdownloads.tech/Plugin/">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -388,7 +363,6 @@ Collection tracking is now available on <a href="https://hsreplay.net">https://h
       <ul>
         <li><a href="https://github.com/CLJunge/Spawn.HDT.DustUtility">Github/Readme</a></li>
         <li><a href="https://github.com/CLJunge/Spawn.HDT.DustUtility/releases/latest">Download</a></li>
-<li><a href="https://qdownloads.tech/Plugin/">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -405,7 +379,6 @@ The tier list is not updated anymore.
       <ul>
         <li><a href="https://github.com/rembound/Arena-Helper">Github/Readme</a></li>
         <li><a href="https://github.com/rembound/Arena-Helper/releases">Download</a></li>
-<li><a href="https://qdownloads.tech/Plugin/">Download</a></li>
       </ul>
   </td>
   </tr>
