@@ -21,7 +21,7 @@
 <h3 id="method-2-manual">Method 2: Manual</h3>
 
 <ol>
-<li>Extract the file(s) into the plugins subfolder (default: <code>%appdata%\Hearthstone Deck Tracker\Plugins</code>) or click <code>Options -&gt; Tracker -&gt; Plugins -&gt; Plugins Folder</code>. Make sure to keep the structure of the downloaded archive intact.  </li>
+<li>Extract the file(s) into the plugins subfolder (default: <code>%appdata%\HearthstoneDeckTracker\Plugins</code>) or click <code>Options -&gt; Tracker -&gt; Plugins -&gt; Plugins Folder</code>. Make sure to keep the structure of the downloaded archive intact.  </li>
 <li>(Re-)start HDT.</li>
 <li>Enable the plugin in <code>Options -&gt; Tracker -&gt; Plugins</code>. </li>
 <li><strong>If the plugin does not show up in that list, right click the ‘[PLUGINNAME].dll’, go into Properties and click “Unblock” at the bottom.</strong></li>
