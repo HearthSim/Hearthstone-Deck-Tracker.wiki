@@ -314,6 +314,18 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
         </ul>
     </td>
   </tr>  
+  <tr id="spellschool-counter">
+      <td colspan="2"><strong><a href="https://github.com/slicedbread/HDT-SpellSchoolCounter-Plugin">Spell School Counter</a></strong> by <a href="https://github.com/slicedBread">@SlicedBread</a></td>
+    </tr>
+    <tr>
+    <td>Shows the spell schools you've used when you hover cards like Multicaster</td>
+      <td>
+        <ul>
+          <li><a href="https://github.com/slicedbread/HDT-SpellSchoolCounter-Plugin">Github/Readme</a></li>
+          <li><a href="https://github.com/slicedbread/HDT-SpellSchoolCounter-Plugin/releases">Download</a></li>
+        </ul>
+    </td>
+  </tr>  
   
   </tbody>
 </table>
