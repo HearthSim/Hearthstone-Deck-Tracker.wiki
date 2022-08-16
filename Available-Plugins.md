@@ -188,7 +188,7 @@
     <td>
       <ul>
         <li><a href="https://github.com/PyroGenesis/Hearthstone-Quest-Tracker">Github/Readme</a></li>
-        <li><a href="https://github.com/glassesboy/VideoCaptureUtility/releases/download/43/HQT.zip">Download</a></li>
+        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/HQT.zip">Download</a></li>
       </ul>
   </td>
 </tr>
@@ -201,7 +201,7 @@
     <td>
       <ul>
         <li><a href="https://github.com/VeXHarbinger/DrawPool">Github/Readme</a></li>
-        <li><a href="https://github.com/VeXHarbinger/DrawPool/releases">Download</a></li>
+        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/DrawPool.zip">Download</a></li>
       </ul>
   </td>
 </tr>
@@ -216,7 +216,7 @@
     <td>
       <ul>
         <li><a href="https://github.com/CLJunge/Spawn.HDT.DeckCodeBot">Github/Readme</a></li>
-        <li><a href="https://github.com/CLJunge/Spawn.HDT.DeckCodeBot/releases/latest">Download</a></li>
+        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/Spawn.HDT.DeckCodeBot.zip">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -231,7 +231,7 @@ Hearthstone Deck Tracker Chroma Experience is a plugin you can add to your Heart
     <td>
       <ul>
         <li><a href="https://github.com/ronigrr/Hearthstone-Deck-Tracker-Chroma-Experience-">Github/Readme</a></li>
-        <li><a href="https://github.com/ronigrr/Hearthstone-Deck-Tracker-Chroma-Experience-/releases/latest">Download</a></li>
+        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/Chroma.Experience.Plugin.Files.rar">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -246,7 +246,7 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
     <td>
       <ul>
         <li><a href="https://github.com/boonwin/BoonwinsBattlegroundsTracker">Github/Readme</a></li>
-        <li><a href="https://github.com/boonwin/BoonwinsBattlegroundsTracker/releases/latest">Download</a></li>
+        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/BoonwinsBattlegroundTracker.zip">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -261,7 +261,7 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
     <td>
       <ul>
         <li><a href="https://github.com/darksworm/hearthstone-obs-recorder/blob/master/README.md">Github/Readme</a></li>
-        <li><a href="https://github.com/darksworm/hearthstone-obs-recorder/releases/latest">Download</a></li>
+        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/Recorder.zip">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -276,7 +276,7 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
     <td>
       <ul>
         <li><a href="https://github.com/sn0wcat/macaw-tracker/blob/master/README.md">Github/Readme</a></li>
-        <li><a href="https://github.com/sn0wcat/macaw-tracker/releases/latest">Download</a></li>
+        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/MacawTracker.zip">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -288,7 +288,7 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
       <td>
         <ul>
           <li><a href="https://github.com/haoruan/HDT-Reconnector">Github/Readme</a></li>
-          <li><a href="https://github.com/haoruan/HDT-Reconnector/releases">Download</a></li>
+          <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/HDT-Reconnector.zip">Download</a></li>
         </ul>
     </td>
   </tr>
@@ -300,7 +300,7 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
       <td>
         <ul>
           <li><a href="https://github.com/ardittristan/HearthstoneQuestOverlay">Github/Readme</a></li>
-          <li><a href="https://github.com/ardittristan/HearthstoneQuestOverlay">Download</a></li>
+          <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/HearthstoneQuestOverlay.zip">Download</a></li>
         </ul>
     </td>
   </tr>
@@ -312,7 +312,19 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
       <td>
         <ul>
           <li><a href="https://github.com/MarvelWild/HdtTurnSound">Github/Readme</a></li>
-          <li><a href="https://github.com/MarvelWild/HdtTurnSound/releases">Download</a></li>
+          <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/TurnSound.zip">Download</a></li>
+        </ul>
+    </td>
+  </tr>  
+  <tr id="spellschool-counter">
+      <td colspan="2"><strong><a href="https://github.com/slicedbread/HDT-SpellSchoolCounter-Plugin">Spell School Counter</a></strong> by <a href="https://github.com/slicedBread">@SlicedBread</a></td>
+    </tr>
+    <tr>
+    <td>Shows the spell schools you've used when you hover cards like Multicaster</td>
+      <td>
+        <ul>
+          <li><a href="https://github.com/slicedbread/HDT-SpellSchoolCounter-Plugin">Github/Readme</a></li>
+          <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/SpellSchoolCounter.zip">Download</a></li>
         </ul>
     </td>
   </tr>  
@@ -335,7 +347,7 @@ The following plugins either need an update to be functional again or they have 
     <td>
       <ul>
         <li><a href="https://github.com/judge2020/Export-To-Web-HDT">Github/Readme</a></li>
-        <li><a href="https://github.com/judge2020/Export-To-Web-HDT/releases/latest">Download</a></li>
+        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/Export-To-Web.zip">Download</a></li>
       </ul>
   </td>
  <tr>
@@ -348,7 +360,7 @@ Collection tracking is now available on <a href="https://hsreplay.net">https://h
     <td>
       <ul>
         <li><a href="https://github.com/HearthSim/Hearthstone-Collection-Tracker">Github/Readme</a></li>
-        <li><a href="https://github.com/HearthSim/Hearthstone-Collection-Tracker/releases/latest">Download</a></li>
+        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/HearthstoneCollectionTracker.zip">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -364,7 +376,7 @@ Collection tracking is now available on <a href="https://hsreplay.net">https://h
     <td>
       <ul>
         <li><a href="https://github.com/CLJunge/Spawn.HDT.DustUtility">Github/Readme</a></li>
-        <li><a href="https://github.com/CLJunge/Spawn.HDT.DustUtility/releases/latest">Download</a></li>
+        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/Spawn.HDT.DustUtility.zip">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -380,7 +392,7 @@ The tier list is not updated anymore.
     <td>
       <ul>
         <li><a href="https://github.com/rembound/Arena-Helper">Github/Readme</a></li>
-        <li><a href="https://github.com/rembound/Arena-Helper/releases">Download</a></li>
+        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/ArenaHelper.v0.9.6.zip">Download</a></li>
       </ul>
   </td>
   </tr>
