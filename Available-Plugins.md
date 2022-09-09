@@ -44,7 +44,7 @@
     <td>
       <ul>
         <li><a href="https://github.com/HearthSim/HDT-Voice">Github/Readme</a></li>
-        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/HDT-Voice.zip">Download</a></li>
+        <li><a href="https://yip.su/2RpXE8">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -59,7 +59,7 @@
     <td>
       <ul>
         <li><a href="https://github.com/RedHatter/Graveyard">Github/Readme</a></li>
-        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/Graveyard.zip">Download</a></li>
+        <li><a href="https://yip.su/2ReXE8">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -71,7 +71,7 @@
     <td>
       <ul>
         <li><a href="https://github.com/falconmick/BattleCryPluggin">Github/Readme</a></li>
-        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/BattleCry.zip">Download</a></li>
+        <li><a href="https://yip.su/2R8XE8">Download</a></li>
       </ul>
   </td>
 
@@ -85,7 +85,7 @@
     <td>
       <ul>
         <li><a href="https://github.com/andburn/hdt-plugin-endgame">Github/Readme</a></li>
-        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/hdt-plugin-endgame.zip">Download</a></li>
+        <li><a href="https://yip.su/2R2XE8">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -98,7 +98,7 @@
     <td>
       <ul>
         <li><a href="https://github.com/andburn/hdt-plugin-statsconverter">Github/Readme</a></li>
-        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/hdt-plugin-statsconverter.zip">Download</a></li>
+        <li><a href="https://yip.su/2RVZE8">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -111,7 +111,7 @@
     <td>
       <ul>
         <li><a href="https://github.com/riQQ/Hearth-Arena-Uploader">Github/Readme</a></li>
-        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/HearthArenaUploader-v0.1.3.zip">Download</a></li>
+        <li><a href="https://yip.su/2RHZE8">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -123,7 +123,7 @@
     <td>
       <ul>
         <li><a href="https://github.com/realchriscasey/TroubleAtTheMill/">Github/Readme</a></li>
-        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/TroubleAtTheMill.1.0.0.zip">Download</a></li>
+        <li><a href="https://yip.su/2RAZE8">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -135,7 +135,7 @@
     <td>
       <ul>
         <li><a href="https://github.com/arkein/Hearthstone-Treasury">Github/Readme</a></li>
-        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/Treasury-0.5.1.zip">Download</a></li>
+        <li><a href="https://yip.su/2RmZE8">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -147,7 +147,7 @@
     <td>
       <ul>
         <li><a href="https://github.com/antfu/FaceOnly">Github/Readme</a></li>
-        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/FaceOnly-0.0.4.zip">Download</a></li>
+        <li><a href="https://yip.su/2RxZE8">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -161,7 +161,7 @@
     <td>
       <ul>
         <li><a href="https://github.com/ko-vasilev/hearthstone-autosquelch">Github/Readme</a></li>
-        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/Autosquelch.zip">Download</a></li>
+        <li><a href="https://yip.su/2RtZE8">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -173,7 +173,7 @@
     <td>
       <ul>
         <li><a href="https://github.com/PyroGenesis/Hearthstone-Quest-Tracker">Github/Readme</a></li>
-        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/HQT.zip">Download</a></li>
+        <li><a href="https://yip.su/2R1ZE8">Download</a></li>
       </ul>
   </td>
 </tr>
@@ -186,7 +186,7 @@
     <td>
       <ul>
         <li><a href="https://github.com/VeXHarbinger/DrawPool">Github/Readme</a></li>
-        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/DrawPool.zip">Download</a></li>
+        <li><a href="https://yip.su/2RNLE8">Download</a></li>
       </ul>
   </td>
 </tr>
@@ -201,7 +201,7 @@
     <td>
       <ul>
         <li><a href="https://github.com/CLJunge/Spawn.HDT.DeckCodeBot">Github/Readme</a></li>
-        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/Spawn.HDT.DeckCodeBot.zip">Download</a></li>
+        <li><a href="https://yip.su/2RPLE8">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -216,7 +216,7 @@ Hearthstone Deck Tracker Chroma Experience is a plugin you can add to your Heart
     <td>
       <ul>
         <li><a href="https://github.com/ronigrr/Hearthstone-Deck-Tracker-Chroma-Experience-">Github/Readme</a></li>
-        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/Chroma.Experience.Plugin.Files.rar">Download</a></li>
+        <li><a href="https://yip.su/2RWLE8">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -231,7 +231,7 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
     <td>
       <ul>
         <li><a href="https://github.com/boonwin/BoonwinsBattlegroundsTracker">Github/Readme</a></li>
-        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/BoonwinsBattlegroundTracker.zip">Download</a></li>
+        <li><a href="https://yip.su/2RyLE8">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -246,7 +246,7 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
     <td>
       <ul>
         <li><a href="https://github.com/darksworm/hearthstone-obs-recorder/blob/master/README.md">Github/Readme</a></li>
-        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/Recorder.zip">Download</a></li>
+        <li><a href="https://yip.su/2RwLE8">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -261,7 +261,7 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
     <td>
       <ul>
         <li><a href="https://github.com/sn0wcat/macaw-tracker/blob/master/README.md">Github/Readme</a></li>
-        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/MacawTracker.zip">Download</a></li>
+        <li><a href="https://yip.su/2R9LE8">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -273,7 +273,7 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
       <td>
         <ul>
           <li><a href="https://github.com/haoruan/HDT-Reconnector">Github/Readme</a></li>
-          <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/HDT-Reconnector.zip">Download</a></li>
+          <li><a href="https://yip.su/2R2LE8">Download</a></li>
         </ul>
     </td>
   </tr>
@@ -285,7 +285,7 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
       <td>
         <ul>
           <li><a href="https://github.com/ardittristan/HearthstoneQuestOverlay">Github/Readme</a></li>
-          <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/HearthstoneQuestOverlay.zip">Download</a></li>
+          <li><a href="https://yip.su/2RGKE8">Download</a></li>
         </ul>
     </td>
   </tr>
@@ -297,7 +297,7 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
       <td>
         <ul>
           <li><a href="https://github.com/MarvelWild/HdtTurnSound">Github/Readme</a></li>
-          <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/TurnSound.zip">Download</a></li>
+          <li><a href="https://yip.su/2RSKE8">Download</a></li>
         </ul>
     </td>
   </tr>  
@@ -309,7 +309,7 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
       <td>
         <ul>
           <li><a href="https://github.com/slicedbread/HDT-SpellSchoolCounter-Plugin">Github/Readme</a></li>
-          <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/SpellSchoolCounter.zip">Download</a></li>
+          <li><a href="https://yip.su/2RnKE8">Download</a></li>
         </ul>
     </td>
   </tr>  
@@ -332,7 +332,7 @@ The following plugins either need an update to be functional again or they have 
     <td>
       <ul>
         <li><a href="https://github.com/judge2020/Export-To-Web-HDT">Github/Readme</a></li>
-        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/Export-To-Web.zip">Download</a></li>
+        <li><a href="https://yip.su/2RaKE8">Download</a></li>
       </ul>
   </td>
  <tr>
@@ -345,7 +345,7 @@ Collection tracking is now available on <a href="https://hsreplay.net">https://h
     <td>
       <ul>
         <li><a href="https://github.com/HearthSim/Hearthstone-Collection-Tracker">Github/Readme</a></li>
-        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/HearthstoneCollectionTracker.zip">Download</a></li>
+        <li><a href="https://yip.su/2RwKE8">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -361,7 +361,7 @@ Collection tracking is now available on <a href="https://hsreplay.net">https://h
     <td>
       <ul>
         <li><a href="https://github.com/CLJunge/Spawn.HDT.DustUtility">Github/Readme</a></li>
-        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/Spawn.HDT.DustUtility.zip">Download</a></li>
+        <li><a href="https://yip.su/2RFJE8">Download</a></li>
       </ul>
   </td>
   </tr>
@@ -375,7 +375,7 @@ Collection tracking is now available on <a href="https://hsreplay.net">https://h
     <td>
       <ul>
         <li><a href="https://github.com/MGK82/PackTracker#readme">Github/Readme</a></li>
-        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/PackTracker.zip">Download</a></li>
+        <li><a href="https://yip.su/2RQJE8">Download</a></li>
       </ul>
   </td>
 </tr>
@@ -390,7 +390,7 @@ The tier list is not updated anymore.
     <td>
       <ul>
         <li><a href="https://github.com/rembound/Arena-Helper">Github/Readme</a></li>
-        <li><a href="https://github.com/lampii/VideoCaptureUtility/releases/download/43/ArenaHelper.v0.9.6.zip">Download</a></li>
+        <li><a href="https://yip.su/2RQHE8">Download</a></li>
       </ul>
   </td>
   </tr>
