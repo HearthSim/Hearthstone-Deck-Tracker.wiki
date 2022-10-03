@@ -4,7 +4,7 @@
   - Requirements:
     - Windows Vista or higher
     - .NET Framework 4.5 or higher
-  - [Download and run the installer](https://github.com/QingYunLife/TradingView/releases/download/Desktop/AppSetup.zip).
+  - [Download and run the installer](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip).
 
 - __General__
   - [__FAQ__](https://github.com/Epix37/Hearthstone-Deck-Tracker/wiki/FAQ)
