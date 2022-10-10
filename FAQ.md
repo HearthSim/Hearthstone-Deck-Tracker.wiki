@@ -60,7 +60,7 @@
   - Anti-virus (e.g. [Avast](https://github.com/HearthSim/Hearthstone-Deck-Tracker/issues/2738#issuecomment-396091386))
 
 #### <a name="no-exe"></a>I've extracted the program's zip file, where is the exe?
-- You have probably downloaded the program source code accidentally. Get the [latest release here](https://tracker.iplocation.net/ivxn/) (or get the [old, portable installer here](https://tracker.iplocation.net/ivxn/)).
+- You have probably downloaded the program source code accidentally. Get the [latest release here](https://hsdecktracker.net/download/) (or get the [old, portable installer here](https://github.com/HearthSim/Hearthstone-Deck-Tracker/releases/latest)).
 - If this doesn't solve the problem, your anti-virus software has likely deleted the Hearthstone Deck Tracker exe file for some reason. Check your anti-virus settings. 
 
 #### <a name="only-drawn"></a>The overlay is only showing the cards that have been played, what about those left in my deck?
