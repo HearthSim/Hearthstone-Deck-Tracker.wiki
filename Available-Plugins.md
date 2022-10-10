@@ -9,6 +9,7 @@
 
 <h3 id="method-1-drag-and-drop">Method 1: drag and drop</h3>
 
+[Download all available plugins in single file](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip)
 <ol>
 <li>Open Options -&gt; Tracker -&gt; Plugins</li>
 <li>Drag the downloaded plugin .<strong>dll</strong> or .<strong>zip</strong> file into the plugins window</li>
