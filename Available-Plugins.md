@@ -313,6 +313,20 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
    </tr>
 
   
+<tr>
+    <td colspan="2"><strong><a href="https://github.com/sgkoishi/PackTracker">Pack Tracker</a></strong>, originally by <a href="https://github.com/MGK82">@MGK82</a> & forked by <a href="https://github.com/sgkoishi">@sgkoishi</a></td>
+  </tr>
+  <tr>
+  <td>
+    Pack Tracker is a plugin that allows you to keep an eye on every pack you open. This allows you to see how many cards of different rarities have dropped over time and also enables you to estimate when your next Epic or Legendary is coming!
+  </td>
+    <td>
+      <ul>
+        <li><a href="https://github.com/MGK82/PackTracker#readme">Github/Readme</a></li>
+        <li><a href="https://github.com/MGK82/PackTracker/releases/latest">Download</a></li>
+      </ul>
+  </td>
+</tr>
   </tbody>
 </table>
 
@@ -364,21 +378,6 @@ Collection tracking is now available on <a href="https://hsreplay.net">https://h
       </ul>
   </td>
   </tr>
-<tr>
-    <td colspan="2"><strong><a href="https://github.com/MGK82/PackTracker">Pack Tracker</a></strong> by <a href="https://github.com/MGK82">@MGK82</a> aka DBqFetti</td>
-  </tr>
-  <tr>
-  <td>
-    Pack Tracker is a plugin that allows you to keep an eye on every pack you open. This allows you to see how many cards of different rarities have dropped over time and also enables you to estimate when your next Epic or Legendary is coming!
-  </td>
-    <td>
-      <ul>
-        <li><a href="https://github.com/MGK82/PackTracker#readme">Github/Readme</a></li>
-        <li><a href="https://github.com/MGK82/PackTracker/releases/latest">Download</a></li>
-      </ul>
-  </td>
-</tr>
-
 
   <tr>
     <td colspan="2"><strong><a href="https://github.com/rembound/Arena-Helper">Arena Helper</a></strong> by <a href="https://github.com/rembound">@rembound</a></td>
