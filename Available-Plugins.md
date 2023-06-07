@@ -322,8 +322,8 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
   </td>
     <td>
       <ul>
-        <li><a href="https://github.com/MGK82/PackTracker#readme">Github/Readme</a></li>
-        <li><a href="https://github.com/MGK82/PackTracker/releases/latest">Download</a></li>
+        <li><a href="https://github.com/sgkoishi/PackTracker#readme">Github/Readme</a></li>
+        <li><a href="https://github.com/sgkoishi/PackTracker/releases/latest">Download</a></li>
       </ul>
   </td>
 </tr>
