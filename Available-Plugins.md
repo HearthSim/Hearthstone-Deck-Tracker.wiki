@@ -263,18 +263,6 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
       </ul>
   </td>
   </tr>
-  <tr id="reconnector">
-      <td colspan="2"><strong><a href="https://github.com/haoruan/HDT-Reconnector">Reconnector</a></strong> by <a href="https://github.com/haoruan">@haoruan</a></td>
-    </tr>
-    <tr>
-    <td>Allows you to quickly disconnect and reconnect to the game.</td>
-      <td>
-        <ul>
-          <li><a href="https://github.com/haoruan/HDT-Reconnector">Github/Readme</a></li>
-          <li><a href="https://github.com/haoruan/HDT-Reconnector/releases">Download</a></li>
-        </ul>
-    </td>
-  </tr>
   <tr id="hearthstone-quest-overlay">
       <td colspan="2"><strong><a href="https://github.com/ardittristan/HearthstoneQuestOverlay">Hearthstone Quest Overlay</a></strong> by <a href="https://github.com/ardittristan">@ardittristan</a></td>
     </tr>
