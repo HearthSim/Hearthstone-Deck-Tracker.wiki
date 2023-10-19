@@ -287,20 +287,7 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
         </ul>
     </td>
   </tr>
-  <tr id="spellschool-counter">
-      <td colspan="2"><strong><a href="https://github.com/slicedbread/HDT-SpellSchoolCounter-Plugin">Spell School Counter</a></strong> by <a href="https://github.com/slicedBread">@SlicedBread</a></td>
-    </tr>
-    <tr>
-    <td>Shows the spell schools you've used when you hover cards like Multicaster</td>
-      <td>
-        <ul>
-          <li><a href="https://github.com/slicedbread/HDT-SpellSchoolCounter-Plugin">Github/Readme</a></li>
-          <li><a href="https://github.com/slicedbread/HDT-SpellSchoolCounter-Plugin/releases">Download</a></li>
-         </ul>
-     </td>
-   </tr>
-
-  
+ 
 <tr>
     <td colspan="2"><strong><a href="https://github.com/sgkoishi/PackTracker">Pack Tracker</a></strong>, originally by <a href="https://github.com/MGK82">@MGK82</a> & forked by <a href="https://github.com/sgkoishi">@sgkoishi</a></td>
   </tr>
@@ -315,6 +302,18 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
       </ul>
   </td>
 </tr>
+  <tr>
+      <td colspan="2"><strong><a href="https://github.com/ipluchino/HDT-Spell-School-Tracker-Plugin">Spell School Tracker</a></strong> by <a href="https://github.com/ipluchino">@ipluchino</a></td>
+    </tr>
+    <tr>
+    <td>Displays a list of all currently unique casted spell schools.</td>
+      <td>
+        <ul>
+          <li><a href="https://github.com/ipluchino/HDT-Spell-School-Tracker-Plugin">Github/Readme</a></li>
+          <li><a href="https://github.com/ipluchino/HDT-Spell-School-Tracker-Plugin/releases">Download</a></li>
+         </ul>
+     </td>
+   </tr>
   </tbody>
 </table>
 
@@ -382,4 +381,16 @@ The tier list is not updated anymore.
       </ul>
   </td>
   </tr>
+ <tr id="spellschool-counter">
+      <td colspan="2"><strong><a href="https://github.com/slicedbread/HDT-SpellSchoolCounter-Plugin">Spell School Counter</a></strong> by <a href="https://github.com/slicedBread">@SlicedBread</a></td>
+    </tr>
+    <tr>
+    <td>Shows the spell schools you've used when you hover cards like Multicaster</td>
+      <td>
+        <ul>
+          <li><a href="https://github.com/slicedbread/HDT-SpellSchoolCounter-Plugin">Github/Readme</a></li>
+          <li><a href="https://github.com/slicedbread/HDT-SpellSchoolCounter-Plugin/releases">Download</a></li>
+         </ul>
+     </td>
+   </tr>
 </table>
