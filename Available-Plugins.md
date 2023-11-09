@@ -314,6 +314,18 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
          </ul>
      </td>
    </tr>
+   <tr>
+      <td colspan="2"><strong><a href="https://github.com/Mouchoir/HDTAnomalyDisplay">HDT Anomaly Display Plugin</a></strong> by <a href="https://github.com/Mouchoir">@Mouchoir</a></td>
+    </tr>
+   <tr>
+    <td> Display the Battlegrounds anomaly on your Hearthstone Deck Tracker overlay.</td>
+      <td>
+        <ul>
+          <li><a href="https://github.com/Mouchoir/HDTAnomalyDisplay">Github/Readme</a></li>
+          <li><a href="https://github.com/Mouchoir/HDTAnomalyDisplay/releases">Download</a></li>
+         </ul>
+     </td>
+   </tr>
   </tbody>
 </table>
 
