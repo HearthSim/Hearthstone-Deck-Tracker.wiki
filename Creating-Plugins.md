@@ -1,6 +1,6 @@
 (v0.10.0+, plugins are still a work in progress)
 
-### Creating a Plugin:
+### Creating a Plugin
 1. Create new Class Library targeting .NET Framework 4.7.2
 2. Add a reference to `Hearthstone Deck Tracker.exe`
 3. Implement `Plugins.IPlugin` and make sure that the implementing class is `public` (you can have multiple plugins in a single library)
@@ -11,6 +11,11 @@
 
 * If you manually hook into non-HDT events, please handle not executing code when the plugin is disabled.
 * an easy way to implement this is a global `bool` variable that is turned `false` with the OnUnload function and requiring that variable to be true when executing code.
+
+### Template
+
+<a href="https://github.com/VeXHarbinger">@VeXHarbinger</a> has created an <a href="https://github.com/VeXHarbinger/HDTPluginTemplate">HDT Plug-in Template</a></strong>, that can be used to jump start your development of your own plug-in for the Hearthstone Deck Tracker.  Once you create a new HDT Plug-in project, you should be 100% ready to build and run it with the default functionality.<br />
+<strong>Note:<strong/> You should [download/install this from the VS Marketplace](https://marketplace.visualstudio.com/items?itemName=HFTC.HDT-PluginTemplate-HFTC), not Github. The GitHub .sln builds the VS VSIX plug-in for Visual Studio.</td>.
 
 ---
 
