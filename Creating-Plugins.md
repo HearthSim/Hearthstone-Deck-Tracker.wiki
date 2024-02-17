@@ -1,5 +1,3 @@
-(v0.10.0+, plugins are still a work in progress)
-
 ### Creating a Plugin
 1. Create new Class Library targeting .NET Framework 4.7.2
 2. Add a reference to `Hearthstone Deck Tracker.exe`
