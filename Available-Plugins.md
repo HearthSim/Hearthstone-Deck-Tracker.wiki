@@ -326,6 +326,18 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
          </ul>
      </td>
    </tr>
+   <tr>
+      <td colspan="2"><strong><a href="https://github.com/Mouchoir/HDTBuddyDisplay">HDT Buddy Display Plugin</a></strong> by <a href="https://github.com/Mouchoir">@Mouchoir</a></td>
+    </tr>
+   <tr>
+    <td>Overlay information about "buddies" directly onto your stream.</td>
+      <td>
+        <ul>
+          <li><a href="https://github.com/Mouchoir/HDTBuddyDisplay">Github/Readme</a></li>
+          <li><a href="https://github.com/Mouchoir/HDTBuddyDisplay/releases">Download</a></li>
+         </ul>
+     </td>
+   </tr>
   </tbody>
 </table>
 
