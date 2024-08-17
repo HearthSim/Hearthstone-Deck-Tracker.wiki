@@ -326,8 +326,8 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
          </ul>
      </td>
    </tr>
-   <tr>
-      <td colspan="2"><strong><a href="https://github.com/Mouchoir/HDTBuddyDisplay">HDT Buddy Display Plugin</a></strong> by <a href="https://github.com/Mouchoir">@Mouchoir</a></td>
+ <tr>
+   <td colspan="2"><strong><a href="https://github.com/Mouchoir/HDTBuddyDisplay">HDT Buddy Display Plugin</a></strong> by <a href="https://github.com/Mouchoir">@Mouchoir</a></td>
     </tr>
    <tr>
     <td>Overlay information about "buddies" directly onto your stream.</td>
@@ -335,6 +335,18 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
         <ul>
           <li><a href="https://github.com/Mouchoir/HDTBuddyDisplay">Github/Readme</a></li>
           <li><a href="https://github.com/Mouchoir/HDTBuddyDisplay/releases">Download</a></li>
+         </ul>
+     </td>
+   </tr>
+ <tr>
+      <td colspan="2"><strong><a href="https://github.com/IBM5100o/HDT_BGrank">HDT_BGrank</a></strong> by <a href="https://github.com/IBM5100o">@IBM5100o</a></td>
+    </tr>
+   <tr>
+    <td>See the MMR of your opponents in Battlegrounds, based on the official leaderboards.</td>
+      <td>
+        <ul>
+          <li><a href="https://github.com/IBM5100o/HDT_BGrank">Github/Readme</a></li>
+          <li><a href="https://github.com/IBM5100o/HDT_BGrank/releases">Download</a></li>
          </ul>
      </td>
    </tr>
