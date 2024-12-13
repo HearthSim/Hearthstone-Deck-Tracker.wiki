@@ -353,6 +353,8 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
   </tbody>
 </table>
 
+Want to see your plugin here? Let us know over [on Discord](https://discord.com/invite/hearthsim-devs).
+
 #### Outdated plugins
 
 The following plugins either need an update to be functional again or they have been replaced by native functionality in HDT or Hearthstone, but are still usable!
