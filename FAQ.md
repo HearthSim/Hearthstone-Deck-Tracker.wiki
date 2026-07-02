@@ -1,8 +1,8 @@
 Note: this is a generic FAQ for Hearthstone Deck Tracker. If you'd like to see feature-specific items, also check out the following pages:
-- [Mulligan G-V2](https://hsreplay.net/mulligan-gv2/)
-- [Arenasmith](https://hsreplay.net/arenasmith/)
-- [Battlegrounds Overlay](https://hsreplay.net/battlegrounds/overlay/)
-- [Battlegrounds Subscription (Tier7)](https://hsreplay.net/battlegrounds/tier7/)
+- [Mulligan G-V2](https://hsreplay.net/mulligan-gv2/#faq)
+- [Arenasmith](https://hsreplay.net/arenasmith/#faq)
+- [Battlegrounds Overlay](https://hsreplay.net/battlegrounds/overlay/#faq)
+- [Battlegrounds Subscription (Tier7)](https://hsreplay.net/battlegrounds/tier7/#faq)
 
 ### General
 * [Is Blizzard okay with this?](#blizzard)
