@@ -353,7 +353,7 @@ Boonwins Battlegrounds Tracker is mainly a tool for streamers to show your audie
   </tbody>
 </table>
 
-Want to see your plugin here? Let us know over [on Discord](https://discord.com/invite/hearthsim-devs).
+Want to see your plugin here? Let us know via a [Feature Request](https://github.com/HearthSim/Hearthstone-Deck-Tracker/issues/new/choose).
 
 #### Outdated plugins
 
