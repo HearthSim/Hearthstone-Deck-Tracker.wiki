@@ -7,7 +7,7 @@ Note: this is a generic FAQ for Hearthstone Deck Tracker. If you'd like to see f
 ### General
 * [Is Blizzard okay with this?](#blizzard)
 * [I've extracted the program's zip file, where is the exe?](#no-exe)
-* [HDT is not starting / crashing at start up. How do I fix this?](#not-starting)
+* [HDT is not starting. How do I fix this?](#not-starting)
 * [Why is my game so choppy / FPS so low after using HDT?](#performance)
 * [Is HDT available for macOS?](#macos)
 * [I can't find the shortcut after installation.](#shortcut)
@@ -42,9 +42,8 @@ Note: this is a generic FAQ for Hearthstone Deck Tracker. If you'd like to see f
 - [any app that duplicates what you can do with a pencil and paper already is fine.](https://twitter.com/bdbrode/status/511151446038179840) -Ben Brode
 - [It's not against the TOS [...]](https://twitter.com/CM_Zeriyah/status/589171381381672960) -Zeriyah
 
-#### <a name="not-starting"></a>HDT is not starting / crashing at start up. How do I fix this?
-- Do you have Windows Vista or higher and .NET Framework 4.5 or higher?
-- Have you extracted all the files? Don't start HDT from a zipped folder.
+#### <a name="not-starting"></a>HDT is not starting. How do I fix this?
+- Do you have Windows 10 or higher and .NET Framework 4.5 or higher?
 - Try reinstalling / repairing your .NET Framework installation
 - Try reinstalling / updating your graphics card driver
 - Is there a log entry in the windows event viewer (Windows start menu > control panel > management tool > event viewer > windows log > application)
