@@ -2,7 +2,7 @@ Note: this is a generic FAQ for Hearthstone Deck Tracker. If you'd like to see f
 - [Mulligan G-V2](https://hsreplay.net/mulligan-gv2/#faq)
 - [Arenasmith](https://hsreplay.net/arenasmith/#faq)
 - [Battlegrounds Overlay](https://hsreplay.net/battlegrounds/overlay/#faq)
-- [Battlegrounds Subscription (Tier7)](https://hsreplay.net/battlegrounds/tier7/#faq)
+- [Tier7](https://hsreplay.net/battlegrounds/tier7/#faq)
 
 ### General
 * [Is Blizzard okay with this?](#blizzard)
