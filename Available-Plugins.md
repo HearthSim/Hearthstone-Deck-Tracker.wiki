@@ -1,3 +1,11 @@
+
+
+## Deprecation Notice
+
+From **November 30th 2026** onwards Hearthstone Deck Tracker will no longer support plugins. [Learn more](https://help.hearthsim.net/en/articles/18470784-what-s-changing-about-plugins-in-hdt).
+
+***
+
 <h2 id="how-to-install-plugins">How to install Plugins:</h2>
 
 <ul>
