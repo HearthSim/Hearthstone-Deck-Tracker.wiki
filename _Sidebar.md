@@ -2,5 +2,4 @@
 - [__Reporting Issues__](https://github.com/Epix37/Hearthstone-Deck-Tracker/wiki/Reporting-Issues)
 - [__The Overlay__](https://github.com/Epix37/Hearthstone-Deck-Tracker/wiki/Overlay)
 - [__Streaming Instructions__](https://github.com/HearthSim/Hearthstone-Deck-Tracker/wiki/Streaming-Instructions)
-- [__Plugins__](https://github.com/Epix37/Hearthstone-Deck-Tracker/wiki/Available-Plugins)
 - [__Web importing__](https://github.com/HearthSim/Hearthstone-Deck-Tracker/wiki/Web-importing)
